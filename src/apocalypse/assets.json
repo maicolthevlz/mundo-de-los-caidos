@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "complete": true,
+  "frames": {
+    "giant_idle": {
+      "file": "assets/apocalypse/giant_idle.png",
+      "w": 1253,
+      "h": 1187,
+      "px": 626.5,
+      "py": 1175,
+      "scale": 0.7566638005159071,
+      "source": "hercules-colossus"
+    },
+    "giant_anticipate": {
+      "file": "assets/apocalypse/giant_anticipate.png",
+      "w": 619,
+      "h": 599,
+      "px": 309.5,
+      "py": 587,
+      "scale": 1.5304347826086957,
+      "source": "giant-actions"
+    },
+    "giant_slam": {
+      "file": "assets/apocalypse/giant_slam.png",
+      "w": 624,
+      "h": 516,
+      "px": 312.0,
+      "py": 504,
+      "scale": 1.5304347826086957,
+      "source": "giant-actions"
+    },
+    "giant_recover": {
+      "file": "assets/apocalypse/giant_recover.png",
+      "w": 613,
+      "h": 506,
+      "px": 306.5,
+      "py": 494,
+      "scale": 1.5304347826086957,
+      "source": "giant-actions"
+    },
+    "giant_run": {
+      "file": "assets/apocalypse/giant_run.png",
+      "w": 670,
+      "h": 562,
+      "px": 335.0,
+      "py": 550,
+      "scale": 1.5304347826086957,
+      "source": "giant-actions"
+    },
+    "giant_run_alt": {
+      "file": "assets/apocalypse/giant_run_alt.png",
+      "w": 610,
+      "h": 531,
+      "px": 305.0,
+      "py": 519,
+      "scale": 1.7357001972386588,
+      "source": "giant-ending"
+    },
+    "giant_hit": {
+      "file": "assets/apocalypse/giant_hit.png",
+      "w": 609,
+      "h": 538,
+      "px": 304.5,
+      "py": 526,
+      "scale": 1.7357001972386588,
+      "source": "giant-ending"
+    },
+    "giant_dying": {
+      "file": "assets/apocalypse/giant_dying.png",
+      "w": 705,
+      "h": 515,
+      "px": 352.5,
+      "py": 503,
+      "scale": 1.140529531568228,
+      "source": "giant-defeat"
+    },
+    "giant_death": {
+      "file": "assets/apocalypse/giant_death.png",
+      "w": 1470,
+      "h": 358,
+      "px": 735.0,
+      "py": 346,
+      "scale": 1.140529531568228,
+      "source": "giant-defeat"
+    },
+    "head": {
+      "file": "assets/apocalypse/head.png",
+      "w": 431,
+      "h": 459,
+      "px": 215.5,
+      "py": 447,
+      "scale": 1,
+      "source": "giant-parts"
+    },
+    "torso": {
+      "file": "assets/apocalypse/torso.png",
+      "w": 533,
+      "h": 520,
+      "px": 266.5,
+      "py": 508,
+      "scale": 1,
+      "source": "giant-parts"
+    },
+    "upper_arm": {
+      "file": "assets/apocalypse/upper_arm.png",
+      "w": 338,
+      "h": 452,
+      "px": 169.0,
+      "py": 440,
+      "scale": 1,
+      "source": "giant-parts"
+    },
+    "forearm": {
+      "file": "assets/apocalypse/forearm.png",
+      "w": 314,
+      "h": 502,
+      "px": 157.0,
+      "py": 490,
+      "scale": 1,
+      "source": "giant-parts"
+    },
+    "open_arm": {
+      "file": "assets/apocalypse/open_arm.png",
+      "w": 483,
+      "h": 515,
+      "px": 241.5,
+      "py": 503,
+      "scale": 1,
+      "source": "giant-parts"
+    },
+    "legs": {
+      "file": "assets/apocalypse/legs.png",
+      "w": 541,
+      "h": 512,
+      "px": 270.5,
+      "py": 500,
+      "scale": 1,
+      "source": "giant-parts"
+    },
+    "carry_0": {
+      "file": "assets/apocalypse/carry_0.png",
+      "w": 463,
+      "h": 410,
+      "px": 177,
+      "py": 395,
+      "scale": 0.9807692307692307,
+      "source": "carry-poses",
+      "hand": {
+        "x": 354,
+        "y": 320
+      }
+    },
+    "carry_1": {
+      "file": "assets/apocalypse/carry_1.png",
+      "w": 417,
+      "h": 544,
+      "px": 217,
+      "py": 529,
+      "scale": 0.9807692307692307,
+      "source": "carry-poses",
+      "hand": {
+        "x": 263,
+        "y": 35
+      }
+    },
+    "carry_2": {
+      "file": "assets/apocalypse/carry_2.png",
+      "w": 373,
+      "h": 646,
+      "px": 193,
+      "py": 635,
+      "scale": 0.9807692307692307,
+      "source": "carry-poses",
+      "hand": {
+        "x": 196,
+        "y": 32
+      }
+    },
+    "carry_3": {
+      "file": "assets/apocalypse/carry_3.png",
+      "w": 590,
+      "h": 608,
+      "px": 239,
+      "py": 599,
+      "scale": 0.9807692307692307,
+      "source": "carry-poses",
+      "hand": {
+        "x": 479,
+        "y": 66
+      }
+    },
+    "transform_0": {
+      "file": "assets/apocalypse/transform_0.png",
+      "w": 514,
+      "h": 453,
+      "px": 257.0,
+      "py": 441,
+      "scale": 1.3601236476043277,
+      "source": "transform"
+    },
+    "transform_1": {
+      "file": "assets/apocalypse/transform_1.png",
+      "w": 565,
+      "h": 492,
+      "px": 282.5,
+      "py": 480,
+      "scale": 1.3601236476043277,
+      "source": "transform"
+    },
+    "transform_2": {
+      "file": "assets/apocalypse/transform_2.png",
+      "w": 597,
+      "h": 648,
+      "px": 298.5,
+      "py": 636,
+      "scale": 1.3601236476043277,
+      "source": "transform"
+    },
+    "transform_3": {
+      "file": "assets/apocalypse/transform_3.png",
+      "w": 669,
+      "h": 671,
+      "px": 334.5,
+      "py": 659,
+      "scale": 1.3601236476043277,
+      "source": "transform"
+    },
+    "car_intact": {
+      "file": "assets/apocalypse/car_intact.png",
+      "w": 878,
+      "h": 371,
+      "px": 439.0,
+      "py": 359,
+      "scale": 0.4918032786885246,
+      "source": "car"
+    },
+    "car_damage": {
+      "file": "assets/apocalypse/car_damage.png",
+      "w": 877,
+      "h": 358,
+      "px": 438.5,
+      "py": 346,
+      "scale": 0.4918032786885246,
+      "source": "car"
+    },
+    "car_break": {
+      "file": "assets/apocalypse/car_break.png",
+      "w": 876,
+      "h": 387,
+      "px": 438.0,
+      "py": 375,
+      "scale": 0.4918032786885246,
+      "source": "car"
+    },
+    "car_wreck": {
+      "file": "assets/apocalypse/car_wreck.png",
+      "w": 877,
+      "h": 333,
+      "px": 438.5,
+      "py": 321,
+      "scale": 0.4918032786885246,
+      "source": "car"
+    },
+    "post_intact": {
+      "file": "assets/apocalypse/post_intact.png",
+      "w": 266,
+      "h": 520,
+      "px": 133.0,
+      "py": 508,
+      "scale": 1,
+      "source": "street-objects"
+    },
+    "column_intact": {
+      "file": "assets/apocalypse/column_intact.png",
+      "w": 357,
+      "h": 529,
+      "px": 178.5,
+      "py": 517,
+      "scale": 1,
+      "source": "street-objects"
+    },
+    "container_intact": {
+      "file": "assets/apocalypse/container_intact.png",
+      "w": 479,
+      "h": 339,
+      "px": 239.5,
+      "py": 327,
+      "scale": 1,
+      "source": "street-objects"
+    },
+    "post_wreck": {
+      "file": "assets/apocalypse/post_wreck.png",
+      "w": 459,
+      "h": 417,
+      "px": 229.5,
+      "py": 405,
+      "scale": 1,
+      "source": "street-objects"
+    },
+    "column_wreck": {
+      "file": "assets/apocalypse/column_wreck.png",
+      "w": 455,
+      "h": 445,
+      "px": 227.5,
+      "py": 433,
+      "scale": 1,
+      "source": "street-objects"
+    },
+    "container_wreck": {
+      "file": "assets/apocalypse/container_wreck.png",
+      "w": 504,
+      "h": 321,
+      "px": 252.0,
+      "py": 309,
+      "scale": 1,
+      "source": "street-objects"
+    },
+    "wall_intact": {
+      "file": "assets/apocalypse/wall_intact.png",
+      "w": 747,
+      "h": 500,
+      "px": 373.5,
+      "py": 488,
+      "scale": 0.6737120211360634,
+      "source": "wall"
+    },
+    "wall_damage": {
+      "file": "assets/apocalypse/wall_damage.png",
+      "w": 746,
+      "h": 500,
+      "px": 373.0,
+      "py": 488,
+      "scale": 0.6737120211360634,
+      "source": "wall"
+    },
+    "wall_break": {
+      "file": "assets/apocalypse/wall_break.png",
+      "w": 756,
+      "h": 511,
+      "px": 378.0,
+      "py": 499,
+      "scale": 0.6737120211360634,
+      "source": "wall"
+    },
+    "wall_wreck": {
+      "file": "assets/apocalypse/wall_wreck.png",
+      "w": 781,
+      "h": 357,
+      "px": 390.5,
+      "py": 345,
+      "scale": 0.6737120211360634,
+      "source": "wall"
+    },
+    "door": {
+      "file": "assets/apocalypse/door.png",
+      "w": 496,
+      "h": 507,
+      "px": 248.0,
+      "py": 495,
+      "scale": 1,
+      "source": "debris"
+    },
+    "hood": {
+      "file": "assets/apocalypse/hood.png",
+      "w": 542,
+      "h": 500,
+      "px": 271.0,
+      "py": 488,
+      "scale": 1,
+      "source": "debris"
+    },
+    "wheel": {
+      "file": "assets/apocalypse/wheel.png",
+      "w": 462,
+      "h": 503,
+      "px": 231.0,
+      "py": 491,
+      "scale": 1,
+      "source": "debris"
+    },
+    "bricks": {
+      "file": "assets/apocalypse/bricks.png",
+      "w": 520,
+      "h": 491,
+      "px": 260.0,
+      "py": 479,
+      "scale": 1,
+      "source": "debris"
+    },
+    "stone": {
+      "file": "assets/apocalypse/stone.png",
+      "w": 437,
+      "h": 515,
+      "px": 218.5,
+      "py": 503,
+      "scale": 1,
+      "source": "debris"
+    },
+    "metal": {
+      "file": "assets/apocalypse/metal.png",
+      "w": 562,
+      "h": 384,
+      "px": 281.0,
+      "py": 372,
+      "scale": 1,
+      "source": "debris"
+    },
+    "chase_background": {
+      "file": "assets/apocalypse/chase_background.png",
+      "w": 1672,
+      "h": 941,
+      "px": 836.0,
+      "py": 929,
+      "scale": 1,
+      "source": "chase-background"
+    },
+    "ruins_background": {
+      "file": "assets/apocalypse/ruins_background.png",
+      "w": 1672,
+      "h": 941,
+      "px": 836.0,
+      "py": 929,
+      "scale": 1,
+      "source": "ruins-background"
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "assets": [
+    {
+      "id": "ash_street_tendero_1",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_tendero_1.png"
+    },
+    {
+      "id": "ash_street_tendero_2",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_tendero_2.png"
+    },
+    {
+      "id": "ash_street_tendero_3",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_tendero_3.png"
+    },
+    {
+      "id": "ash_street_tendero_4",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_tendero_4.png"
+    },
+    {
+      "id": "ash_street_tendero_5",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_tendero_5.png"
+    },
+    {
+      "id": "ash_street_tendero_6",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_tendero_6.png"
+    },
+    {
+      "id": "ash_street_mensajera_1",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mensajera_1.png"
+    },
+    {
+      "id": "ash_street_mensajera_2",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mensajera_2.png"
+    },
+    {
+      "id": "ash_street_mensajera_3",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mensajera_3.png"
+    },
+    {
+      "id": "ash_street_mensajera_4",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mensajera_4.png"
+    },
+    {
+      "id": "ash_street_mensajera_5",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mensajera_5.png"
+    },
+    {
+      "id": "ash_street_mensajera_6",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mensajera_6.png"
+    },
+    {
+      "id": "ash_street_policia_1",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_policia_1.png"
+    },
+    {
+      "id": "ash_street_policia_2",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_policia_2.png"
+    },
+    {
+      "id": "ash_street_policia_3",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_policia_3.png"
+    },
+    {
+      "id": "ash_street_policia_4",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_policia_4.png"
+    },
+    {
+      "id": "ash_street_policia_5",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_policia_5.png"
+    },
+    {
+      "id": "ash_street_policia_6",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_policia_6.png"
+    },
+    {
+      "id": "ash_street_swat_1",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_swat_1.png"
+    },
+    {
+      "id": "ash_street_swat_2",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_swat_2.png"
+    },
+    {
+      "id": "ash_street_swat_3",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_swat_3.png"
+    },
+    {
+      "id": "ash_street_swat_4",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_swat_4.png"
+    },
+    {
+      "id": "ash_street_swat_5",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_swat_5.png"
+    },
+    {
+      "id": "ash_street_swat_6",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_swat_6.png"
+    },
+    {
+      "id": "ash_street_mecanico_1",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mecanico_1.png"
+    },
+    {
+      "id": "ash_street_mecanico_2",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mecanico_2.png"
+    },
+    {
+      "id": "ash_street_mecanico_3",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mecanico_3.png"
+    },
+    {
+      "id": "ash_street_mecanico_4",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_mecanico_4.png"
+    },
+    {
+      "id": "ash_street_enfermera_1",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_enfermera_1.png"
+    },
+    {
+      "id": "ash_street_enfermera_2",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_enfermera_2.png"
+    },
+    {
+      "id": "ash_street_enfermera_3",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_enfermera_3.png"
+    },
+    {
+      "id": "ash_street_enfermera_4",
+      "canvas": [
+        320,
+        270
+      ],
+      "pivot": [
+        160,
+        251
+      ],
+      "file": "assets/vivid/2.0/calle-viva/ash_street_enfermera_4.png"
+    }
+  ]
+}

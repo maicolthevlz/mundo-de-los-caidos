@@ -1,0 +1,5050 @@
+{
+  "assets": [
+    {
+      "id": "vw2_1_architecture_residencial",
+      "level": 1,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n1/architecture/vw2_1_architecture_residencial.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_architecture_mercado",
+      "level": 1,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n1/architecture/vw2_1_architecture_mercado.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_architecture_fundicion",
+      "level": 1,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n1/architecture/vw2_1_architecture_fundicion.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_architecture_estacion",
+      "level": 1,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n1/architecture/vw2_1_architecture_estacion.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_architecture_medianera",
+      "level": 1,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n1/architecture/vw2_1_architecture_medianera.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_architecture_escalera",
+      "level": 1,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n1/architecture/vw2_1_architecture_escalera.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_architecture_drenaje",
+      "level": 1,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n1/architecture/vw2_1_architecture_drenaje.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_landscape_distrito",
+      "level": 1,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n1/landscape/vw2_1_landscape_distrito.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_landscape_poligono",
+      "level": 1,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n1/landscape/vw2_1_landscape_poligono.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_landscape_ribera",
+      "level": 1,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n1/landscape/vw2_1_landscape_ribera.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_landscape_terraplen",
+      "level": 1,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n1/landscape/vw2_1_landscape_terraplen.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_landscape_horizonte",
+      "level": 1,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n1/landscape/vw2_1_landscape_horizonte.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_sky_inversion",
+      "level": 1,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/sky/vw2_1_sky_inversion.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_sky_humo",
+      "level": 1,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/sky/vw2_1_sky_humo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_sky_ceniza",
+      "level": 1,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/sky/vw2_1_sky_ceniza.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_sky_tormenta",
+      "level": 1,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/sky/vw2_1_sky_tormenta.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_objects_ambulancia",
+      "level": 1,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/objects/vw2_1_objects_ambulancia.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_objects_patrulla",
+      "level": 1,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/objects/vw2_1_objects_patrulla.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_objects_moto",
+      "level": 1,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/objects/vw2_1_objects_moto.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_objects_semaforo",
+      "level": 1,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/objects/vw2_1_objects_semaforo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_objects_transformador",
+      "level": 1,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/objects/vw2_1_objects_transformador.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_objects_contenedor",
+      "level": 1,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/objects/vw2_1_objects_contenedor.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_objects_ventilador",
+      "level": 1,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n1/objects/vw2_1_objects_ventilador.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_policia",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_policia.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_1_actors_policia",
+            "vw2_1_actors_policia_f2",
+            "vw2_1_actors_policia_f3",
+            "vw2_1_actors_policia_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_1_actors_herido",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_herido.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_1_actors_herido",
+            "vw2_1_actors_herido_f2",
+            "vw2_1_actors_herido_f3",
+            "vw2_1_actors_herido_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_1_actors_vigia",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_vigia.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_acechador",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_acechador.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_1_actors_acechador",
+            "vw2_1_actors_acechador_f2",
+            "vw2_1_actors_acechador_f3",
+            "vw2_1_actors_acechador_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_1_destruction_vidrios",
+      "level": 1,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n1/destruction/vw2_1_destruction_vidrios.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_destruction_asfalto",
+      "level": 1,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n1/destruction/vw2_1_destruction_asfalto.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_destruction_cable",
+      "level": 1,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n1/destruction/vw2_1_destruction_cable.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_anomalies_umbral",
+      "level": 1,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n1/anomalies/vw2_1_anomalies_umbral.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_anomalies_mirada",
+      "level": 1,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n1/anomalies/vw2_1_anomalies_mirada.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_anomalies_incendio",
+      "level": 1,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n1/anomalies/vw2_1_anomalies_incendio.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_architecture_templo",
+      "level": 2,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n2/architecture/vw2_2_architecture_templo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_architecture_fortaleza",
+      "level": 2,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n2/architecture/vw2_2_architecture_fortaleza.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_architecture_pasarela",
+      "level": 2,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n2/architecture/vw2_2_architecture_pasarela.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_architecture_mausoleo",
+      "level": 2,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n2/architecture/vw2_2_architecture_mausoleo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_architecture_aguja",
+      "level": 2,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n2/architecture/vw2_2_architecture_aguja.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_architecture_torre",
+      "level": 2,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n2/architecture/vw2_2_architecture_torre.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_architecture_armeria",
+      "level": 2,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n2/architecture/vw2_2_architecture_armeria.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_landscape_aguas",
+      "level": 2,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n2/landscape/vw2_2_landscape_aguas.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_landscape_arista",
+      "level": 2,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n2/landscape/vw2_2_landscape_arista.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_landscape_circo",
+      "level": 2,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n2/landscape/vw2_2_landscape_circo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_landscape_acantilado",
+      "level": 2,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n2/landscape/vw2_2_landscape_acantilado.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_landscape_cascada",
+      "level": 2,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n2/landscape/vw2_2_landscape_cascada.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_sky_cumulonimbo",
+      "level": 2,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/sky/vw2_2_sky_cumulonimbo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_sky_aurora",
+      "level": 2,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/sky/vw2_2_sky_aurora.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_sky_niebla",
+      "level": 2,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/sky/vw2_2_sky_niebla.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_sky_ventisca",
+      "level": 2,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/sky/vw2_2_sky_ventisca.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_objects_escudo",
+      "level": 2,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/objects/vw2_2_objects_escudo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_objects_losa",
+      "level": 2,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/objects/vw2_2_objects_losa.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_objects_santuario",
+      "level": 2,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/objects/vw2_2_objects_santuario.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_objects_arbol",
+      "level": 2,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/objects/vw2_2_objects_arbol.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_objects_espada",
+      "level": 2,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/objects/vw2_2_objects_espada.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_objects_farol",
+      "level": 2,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/objects/vw2_2_objects_farol.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_objects_arca",
+      "level": 2,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n2/objects/vw2_2_objects_arca.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_actors_peregrina",
+      "level": 2,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n2/actors/vw2_2_actors_peregrina.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_actors_cazador",
+      "level": 2,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n2/actors/vw2_2_actors_cazador.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_2_actors_cazador",
+            "vw2_2_actors_cazador_f2",
+            "vw2_2_actors_cazador_f3",
+            "vw2_2_actors_cazador_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_2_actors_lobo",
+      "level": 2,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n2/actors/vw2_2_actors_lobo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_actors_coloso",
+      "level": 2,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n2/actors/vw2_2_actors_coloso.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_destruction_cornisa",
+      "level": 2,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n2/destruction/vw2_2_destruction_cornisa.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_destruction_estatua",
+      "level": 2,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n2/destruction/vw2_2_destruction_estatua.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_destruction_ramaje",
+      "level": 2,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n2/destruction/vw2_2_destruction_ramaje.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_anomalies_runal",
+      "level": 2,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n2/anomalies/vw2_2_anomalies_runal.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_anomalies_torbellino",
+      "level": 2,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n2/anomalies/vw2_2_anomalies_torbellino.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_anomalies_falla",
+      "level": 2,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n2/anomalies/vw2_2_anomalies_falla.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_architecture_dorico",
+      "level": 3,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n3/architecture/vw2_3_architecture_dorico.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_architecture_corintio",
+      "level": 3,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n3/architecture/vw2_3_architecture_corintio.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_architecture_jonico",
+      "level": 3,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n3/architecture/vw2_3_architecture_jonico.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_architecture_acueducto",
+      "level": 3,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n3/architecture/vw2_3_architecture_acueducto.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_architecture_peristilo",
+      "level": 3,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n3/architecture/vw2_3_architecture_peristilo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_architecture_propileo",
+      "level": 3,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n3/architecture/vw2_3_architecture_propileo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_architecture_torre",
+      "level": 3,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n3/architecture/vw2_3_architecture_torre.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_landscape_jardin",
+      "level": 3,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n3/landscape/vw2_3_landscape_jardin.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_landscape_terrazas",
+      "level": 3,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n3/landscape/vw2_3_landscape_terrazas.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_landscape_precipicio",
+      "level": 3,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n3/landscape/vw2_3_landscape_precipicio.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_landscape_caida",
+      "level": 3,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n3/landscape/vw2_3_landscape_caida.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_landscape_cumbres",
+      "level": 3,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n3/landscape/vw2_3_landscape_cumbres.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_sky_cumulos",
+      "level": 3,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/sky/vw2_3_sky_cumulos.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_sky_abertura",
+      "level": 3,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/sky/vw2_3_sky_abertura.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_sky_dorado",
+      "level": 3,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/sky/vw2_3_sky_dorado.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_sky_arrastre",
+      "level": 3,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/sky/vw2_3_sky_arrastre.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_objects_fuente",
+      "level": 3,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/objects/vw2_3_objects_fuente.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_objects_carro",
+      "level": 3,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/objects/vw2_3_objects_carro.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_objects_urnario",
+      "level": 3,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/objects/vw2_3_objects_urnario.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_objects_atenea",
+      "level": 3,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/objects/vw2_3_objects_atenea.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_objects_laurel",
+      "level": 3,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/objects/vw2_3_objects_laurel.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_objects_tridente",
+      "level": 3,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/objects/vw2_3_objects_tridente.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_objects_fanal",
+      "level": 3,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n3/objects/vw2_3_objects_fanal.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_vigia",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_vigia.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_atleta",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_atleta.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_3_actors_atleta",
+            "vw2_3_actors_atleta_f2",
+            "vw2_3_actors_atleta_f3",
+            "vw2_3_actors_atleta_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_3_actors_aguila",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_aguila.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_3_actors_aguila",
+            "vw2_3_actors_aguila_f2",
+            "vw2_3_actors_aguila_f3",
+            "vw2_3_actors_aguila_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_3_actors_duelo",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_duelo.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_3_actors_duelo",
+            "vw2_3_actors_duelo_f2",
+            "vw2_3_actors_duelo_f3",
+            "vw2_3_actors_duelo_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_3_destruction_dintel",
+      "level": 3,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n3/destruction/vw2_3_destruction_dintel.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_destruction_capital",
+      "level": 3,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n3/destruction/vw2_3_destruction_capital.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_destruction_relieve",
+      "level": 3,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n3/destruction/vw2_3_destruction_relieve.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_anomalies_epifania",
+      "level": 3,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n3/anomalies/vw2_3_anomalies_epifania.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_anomalies_corona",
+      "level": 3,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n3/anomalies/vw2_3_anomalies_corona.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_anomalies_espectro",
+      "level": 3,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n3/anomalies/vw2_3_anomalies_espectro.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_architecture_bastion",
+      "level": 4,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n4/architecture/vw2_4_architecture_bastion.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_architecture_foso",
+      "level": 4,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n4/architecture/vw2_4_architecture_foso.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_architecture_jaula",
+      "level": 4,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n4/architecture/vw2_4_architecture_jaula.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_architecture_horno",
+      "level": 4,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n4/architecture/vw2_4_architecture_horno.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_architecture_altar",
+      "level": 4,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n4/architecture/vw2_4_architecture_altar.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_architecture_torreta",
+      "level": 4,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n4/architecture/vw2_4_architecture_torreta.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_architecture_escalera",
+      "level": 4,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n4/architecture/vw2_4_architecture_escalera.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_landscape_crater",
+      "level": 4,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n4/landscape/vw2_4_landscape_crater.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_landscape_sierra",
+      "level": 4,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n4/landscape/vw2_4_landscape_sierra.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_landscape_orilla",
+      "level": 4,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n4/landscape/vw2_4_landscape_orilla.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_landscape_caverna",
+      "level": 4,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n4/landscape/vw2_4_landscape_caverna.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_landscape_lava",
+      "level": 4,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n4/landscape/vw2_4_landscape_lava.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_sky_pirocumulo",
+      "level": 4,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/sky/vw2_4_sky_pirocumulo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_sky_penacho",
+      "level": 4,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/sky/vw2_4_sky_penacho.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_sky_bruma",
+      "level": 4,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/sky/vw2_4_sky_bruma.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_sky_cendal",
+      "level": 4,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/sky/vw2_4_sky_cendal.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_objects_campana",
+      "level": 4,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/objects/vw2_4_objects_campana.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_objects_forja",
+      "level": 4,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/objects/vw2_4_objects_forja.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_objects_grillete",
+      "level": 4,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/objects/vw2_4_objects_grillete.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_objects_incensario",
+      "level": 4,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/objects/vw2_4_objects_incensario.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_objects_losa",
+      "level": 4,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/objects/vw2_4_objects_losa.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_objects_sarcofago",
+      "level": 4,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/objects/vw2_4_objects_sarcofago.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_objects_lanza",
+      "level": 4,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n4/objects/vw2_4_objects_lanza.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_recluso",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_recluso.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_4_actors_recluso",
+            "vw2_4_actors_recluso_f2",
+            "vw2_4_actors_recluso_f3",
+            "vw2_4_actors_recluso_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_4_actors_vigia",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_vigia.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_volador",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_volador.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_4_actors_volador",
+            "vw2_4_actors_volador_f2",
+            "vw2_4_actors_volador_f3",
+            "vw2_4_actors_volador_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_4_actors_carcelero",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_carcelero.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_4_actors_carcelero",
+            "vw2_4_actors_carcelero_f2",
+            "vw2_4_actors_carcelero_f3",
+            "vw2_4_actors_carcelero_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_4_destruction_viga",
+      "level": 4,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n4/destruction/vw2_4_destruction_viga.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_destruction_colada",
+      "level": 4,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n4/destruction/vw2_4_destruction_colada.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_destruction_jaula",
+      "level": 4,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n4/destruction/vw2_4_destruction_jaula.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_anomalies_respiro",
+      "level": 4,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n4/anomalies/vw2_4_anomalies_respiro.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_anomalies_pecador",
+      "level": 4,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n4/anomalies/vw2_4_anomalies_pecador.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_anomalies_grieta",
+      "level": 4,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n4/anomalies/vw2_4_anomalies_grieta.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_architecture_reloj",
+      "level": 5,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n5/architecture/vw2_5_architecture_reloj.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_architecture_arcada",
+      "level": 5,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n5/architecture/vw2_5_architecture_arcada.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_architecture_escalera",
+      "level": 5,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n5/architecture/vw2_5_architecture_escalera.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_architecture_torre",
+      "level": 5,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n5/architecture/vw2_5_architecture_torre.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_architecture_viaducto",
+      "level": 5,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n5/architecture/vw2_5_architecture_viaducto.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_architecture_cripta",
+      "level": 5,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n5/architecture/vw2_5_architecture_cripta.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_architecture_columna",
+      "level": 5,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n5/architecture/vw2_5_architecture_columna.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_landscape_planeta",
+      "level": 5,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n5/landscape/vw2_5_landscape_planeta.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_landscape_meteorito",
+      "level": 5,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n5/landscape/vw2_5_landscape_meteorito.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_landscape_isla",
+      "level": 5,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n5/landscape/vw2_5_landscape_isla.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_landscape_luna",
+      "level": 5,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n5/landscape/vw2_5_landscape_luna.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_landscape_anillos",
+      "level": 5,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n5/landscape/vw2_5_landscape_anillos.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_sky_nebulosa",
+      "level": 5,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/sky/vw2_5_sky_nebulosa.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_sky_vacio",
+      "level": 5,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/sky/vw2_5_sky_vacio.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_sky_expansion",
+      "level": 5,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/sky/vw2_5_sky_expansion.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_sky_banda",
+      "level": 5,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/sky/vw2_5_sky_banda.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_objects_fragmento",
+      "level": 5,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/objects/vw2_5_objects_fragmento.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_objects_diapason",
+      "level": 5,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/objects/vw2_5_objects_diapason.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_objects_ancla",
+      "level": 5,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/objects/vw2_5_objects_ancla.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_objects_astrolabio",
+      "level": 5,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/objects/vw2_5_objects_astrolabio.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_objects_urna",
+      "level": 5,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/objects/vw2_5_objects_urna.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_objects_arca",
+      "level": 5,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/objects/vw2_5_objects_arca.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_objects_espira",
+      "level": 5,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n5/objects/vw2_5_objects_espira.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_errante",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_errante.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_remador",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_remador.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_5_actors_remador",
+            "vw2_5_actors_remador_f2",
+            "vw2_5_actors_remador_f3",
+            "vw2_5_actors_remador_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_5_actors_mantarraya",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_mantarraya.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_5_actors_mantarraya",
+            "vw2_5_actors_mantarraya_f2",
+            "vw2_5_actors_mantarraya_f3",
+            "vw2_5_actors_mantarraya_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_5_actors_entidad",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_entidad.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_destruction_astro",
+      "level": 5,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n5/destruction/vw2_5_destruction_astro.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_destruction_reloj",
+      "level": 5,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n5/destruction/vw2_5_destruction_reloj.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_destruction_escalones",
+      "level": 5,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n5/destruction/vw2_5_destruction_escalones.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_anomalies_portal",
+      "level": 5,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n5/anomalies/vw2_5_anomalies_portal.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_anomalies_mareas",
+      "level": 5,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n5/anomalies/vw2_5_anomalies_mareas.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_anomalies_pupila",
+      "level": 5,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n5/anomalies/vw2_5_anomalies_pupila.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_architecture_sello",
+      "level": 6,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n6/architecture/vw2_6_architecture_sello.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_architecture_ruinas",
+      "level": 6,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n6/architecture/vw2_6_architecture_ruinas.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_architecture_puerta",
+      "level": 6,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n6/architecture/vw2_6_architecture_puerta.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_architecture_obelisca",
+      "level": 6,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n6/architecture/vw2_6_architecture_obelisca.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_architecture_puente",
+      "level": 6,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n6/architecture/vw2_6_architecture_puente.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_architecture_trono",
+      "level": 6,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n6/architecture/vw2_6_architecture_trono.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_architecture_espira",
+      "level": 6,
+      "layer": "mid",
+      "family": "architecture",
+      "canvas": [
+        512,
+        450
+      ],
+      "pivot": [
+        256,
+        430
+      ],
+      "file": "assets/vivid/2.0/n6/architecture/vw2_6_architecture_espira.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_landscape_universo",
+      "level": 6,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n6/landscape/vw2_6_landscape_universo.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_landscape_frontera",
+      "level": 6,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n6/landscape/vw2_6_landscape_frontera.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_landscape_piedra",
+      "level": 6,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n6/landscape/vw2_6_landscape_piedra.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_landscape_cinturon",
+      "level": 6,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n6/landscape/vw2_6_landscape_cinturon.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_landscape_colision",
+      "level": 6,
+      "layer": "far",
+      "family": "landscape",
+      "canvas": [
+        640,
+        350
+      ],
+      "pivot": [
+        320,
+        329
+      ],
+      "file": "assets/vivid/2.0/n6/landscape/vw2_6_landscape_colision.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_sky_grietas",
+      "level": 6,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/sky/vw2_6_sky_grietas.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_sky_constelacion",
+      "level": 6,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/sky/vw2_6_sky_constelacion.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_sky_iris",
+      "level": 6,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/sky/vw2_6_sky_iris.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_sky_eco",
+      "level": 6,
+      "layer": "far",
+      "family": "sky",
+      "canvas": [
+        680,
+        206
+      ],
+      "pivot": [
+        340,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/sky/vw2_6_sky_eco.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_objects_fragmento1",
+      "level": 6,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/objects/vw2_6_objects_fragmento1.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_objects_fragmento2",
+      "level": 6,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/objects/vw2_6_objects_fragmento2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_objects_fragmento3",
+      "level": 6,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/objects/vw2_6_objects_fragmento3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_objects_fragmento4",
+      "level": 6,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/objects/vw2_6_objects_fragmento4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_objects_fragmento5",
+      "level": 6,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/objects/vw2_6_objects_fragmento5.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_objects_cetro",
+      "level": 6,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/objects/vw2_6_objects_cetro.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_objects_vestigio",
+      "level": 6,
+      "layer": "edge",
+      "family": "objects",
+      "canvas": [
+        276,
+        188
+      ],
+      "pivot": [
+        138,
+        177
+      ],
+      "file": "assets/vivid/2.0/n6/objects/vw2_6_objects_vestigio.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_dios",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_dios.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_memoria",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_memoria.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_barquero",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_barquero.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_6_actors_barquero",
+            "vw2_6_actors_barquero_f2",
+            "vw2_6_actors_barquero_f3",
+            "vw2_6_actors_barquero_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_6_actors_choque",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_choque.svg",
+      "animations": [
+        {
+          "id": "trayectoria",
+          "fps": 6,
+          "frames": [
+            "vw2_6_actors_choque",
+            "vw2_6_actors_choque_f2",
+            "vw2_6_actors_choque_f3",
+            "vw2_6_actors_choque_f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw2_6_destruction_mezcla",
+      "level": 6,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n6/destruction/vw2_6_destruction_mezcla.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_destruction_sello",
+      "level": 6,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n6/destruction/vw2_6_destruction_sello.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_destruction_estrellas",
+      "level": 6,
+      "layer": "edge",
+      "family": "destruction",
+      "canvas": [
+        278,
+        180
+      ],
+      "pivot": [
+        139,
+        170
+      ],
+      "file": "assets/vivid/2.0/n6/destruction/vw2_6_destruction_estrellas.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_anomalies_espiral",
+      "level": 6,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n6/anomalies/vw2_6_anomalies_espiral.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_anomalies_primigenio",
+      "level": 6,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n6/anomalies/vw2_6_anomalies_primigenio.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_anomalies_contraluz",
+      "level": 6,
+      "layer": "far",
+      "family": "anomalies",
+      "canvas": [
+        352,
+        272
+      ],
+      "pivot": [
+        176,
+        250
+      ],
+      "file": "assets/vivid/2.0/n6/anomalies/vw2_6_anomalies_contraluz.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_policia_f2",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_policia_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_policia_f3",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_policia_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_policia_f4",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_policia_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_herido_f2",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_herido_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_herido_f3",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_herido_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_herido_f4",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_herido_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_acechador_f2",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_acechador_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_acechador_f3",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_acechador_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_1_actors_acechador_f4",
+      "level": 1,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n1/actors/vw2_1_actors_acechador_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_actors_cazador_f2",
+      "level": 2,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n2/actors/vw2_2_actors_cazador_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_actors_cazador_f3",
+      "level": 2,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n2/actors/vw2_2_actors_cazador_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_2_actors_cazador_f4",
+      "level": 2,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n2/actors/vw2_2_actors_cazador_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_atleta_f2",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_atleta_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_atleta_f3",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_atleta_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_atleta_f4",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_atleta_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_aguila_f2",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_aguila_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_aguila_f3",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_aguila_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_aguila_f4",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_aguila_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_duelo_f2",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_duelo_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_duelo_f3",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_duelo_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_3_actors_duelo_f4",
+      "level": 3,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n3/actors/vw2_3_actors_duelo_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_recluso_f2",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_recluso_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_recluso_f3",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_recluso_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_recluso_f4",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_recluso_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_volador_f2",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_volador_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_volador_f3",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_volador_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_volador_f4",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_volador_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_carcelero_f2",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_carcelero_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_carcelero_f3",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_carcelero_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_4_actors_carcelero_f4",
+      "level": 4,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n4/actors/vw2_4_actors_carcelero_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_remador_f2",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_remador_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_remador_f3",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_remador_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_remador_f4",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_remador_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_mantarraya_f2",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_mantarraya_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_mantarraya_f3",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_mantarraya_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_5_actors_mantarraya_f4",
+      "level": 5,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n5/actors/vw2_5_actors_mantarraya_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_barquero_f2",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_barquero_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_barquero_f3",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_barquero_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_barquero_f4",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_barquero_f4.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_choque_f2",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_choque_f2.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_choque_f3",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_choque_f3.svg",
+      "animations": []
+    },
+    {
+      "id": "vw2_6_actors_choque_f4",
+      "level": 6,
+      "layer": "actor",
+      "family": "actors",
+      "canvas": [
+        234,
+        222
+      ],
+      "pivot": [
+        117,
+        206
+      ],
+      "file": "assets/vivid/2.0/n6/actors/vw2_6_actors_choque_f4.svg",
+      "animations": []
+    }
+  ],
+  "levels": {
+    "1": {
+      "sectors": [
+        {
+          "id": "vw2_n1_s1",
+          "name": "Andén de evacuación",
+          "from": 0,
+          "to": 0.16,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_1_architecture_residencial",
+              "vw2_1_architecture_escalera"
+            ],
+            "landscape": [
+              "vw2_1_landscape_distrito"
+            ],
+            "sky": [
+              "vw2_1_sky_inversion"
+            ],
+            "objects": [
+              "vw2_1_objects_ambulancia",
+              "vw2_1_objects_contenedor"
+            ],
+            "actors": [
+              "vw2_1_actors_policia"
+            ],
+            "destruction": [
+              "vw2_1_destruction_vidrios"
+            ],
+            "anomalies": [
+              "vw2_1_anomalies_umbral"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n1_s2",
+          "name": "Frente industrial",
+          "from": 0.16,
+          "to": 0.34,
+          "density": "alta",
+          "art": {
+            "architecture": [
+              "vw2_1_architecture_mercado",
+              "vw2_1_architecture_drenaje"
+            ],
+            "landscape": [
+              "vw2_1_landscape_poligono"
+            ],
+            "sky": [
+              "vw2_1_sky_humo"
+            ],
+            "objects": [
+              "vw2_1_objects_patrulla",
+              "vw2_1_objects_ventilador"
+            ],
+            "actors": [
+              "vw2_1_actors_herido"
+            ],
+            "destruction": [
+              "vw2_1_destruction_asfalto"
+            ],
+            "anomalies": [
+              "vw2_1_anomalies_mirada"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n1_s3",
+          "name": "Pasaje de los refugiados",
+          "from": 0.34,
+          "to": 0.53,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_1_architecture_fundicion"
+            ],
+            "landscape": [
+              "vw2_1_landscape_ribera"
+            ],
+            "sky": [
+              "vw2_1_sky_ceniza"
+            ],
+            "objects": [
+              "vw2_1_objects_moto"
+            ],
+            "actors": [
+              "vw2_1_actors_vigia"
+            ],
+            "destruction": [
+              "vw2_1_destruction_cable"
+            ],
+            "anomalies": [
+              "vw2_1_anomalies_incendio"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n1_s4",
+          "name": "Barrio bajo ceniza",
+          "from": 0.53,
+          "to": 0.72,
+          "density": "respiracion",
+          "art": {
+            "architecture": [
+              "vw2_1_architecture_estacion"
+            ],
+            "landscape": [
+              "vw2_1_landscape_terraplen"
+            ],
+            "sky": [
+              "vw2_1_sky_tormenta"
+            ],
+            "objects": [
+              "vw2_1_objects_semaforo"
+            ],
+            "actors": [
+              "vw2_1_actors_acechador"
+            ],
+            "destruction": [],
+            "anomalies": []
+          }
+        },
+        {
+          "id": "vw2_n1_s5",
+          "name": "Perímetro de la estación",
+          "from": 0.72,
+          "to": 1,
+          "density": "transicion",
+          "art": {
+            "architecture": [
+              "vw2_1_architecture_medianera"
+            ],
+            "landscape": [
+              "vw2_1_landscape_horizonte"
+            ],
+            "sky": [],
+            "objects": [
+              "vw2_1_objects_transformador"
+            ],
+            "actors": [],
+            "destruction": [],
+            "anomalies": []
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "evacuacion-anden",
+          "action": "patrol",
+          "anchor": "vw2_1_architecture_estacion",
+          "every": [
+            12000,
+            21000
+          ]
+        },
+        {
+          "id": "umbral-vigilado",
+          "action": "reveal",
+          "anchor": "vw2_1_anomalies_mirada",
+          "every": [
+            17300,
+            26400
+          ]
+        },
+        {
+          "id": "tirante-cortado",
+          "action": "settle",
+          "anchor": "vw2_1_destruction_cable",
+          "every": [
+            22600,
+            31800
+          ]
+        }
+      ]
+    },
+    "2": {
+      "sectors": [
+        {
+          "id": "vw2_n2_s1",
+          "name": "Senda de escarcha",
+          "from": 0,
+          "to": 0.16,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_2_architecture_templo",
+              "vw2_2_architecture_torre"
+            ],
+            "landscape": [
+              "vw2_2_landscape_aguas"
+            ],
+            "sky": [
+              "vw2_2_sky_cumulonimbo"
+            ],
+            "objects": [
+              "vw2_2_objects_escudo",
+              "vw2_2_objects_farol"
+            ],
+            "actors": [
+              "vw2_2_actors_peregrina"
+            ],
+            "destruction": [
+              "vw2_2_destruction_cornisa"
+            ],
+            "anomalies": [
+              "vw2_2_anomalies_runal"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n2_s2",
+          "name": "Mirador del glaciar",
+          "from": 0.16,
+          "to": 0.34,
+          "density": "alta",
+          "art": {
+            "architecture": [
+              "vw2_2_architecture_fortaleza",
+              "vw2_2_architecture_armeria"
+            ],
+            "landscape": [
+              "vw2_2_landscape_arista"
+            ],
+            "sky": [
+              "vw2_2_sky_aurora"
+            ],
+            "objects": [
+              "vw2_2_objects_losa",
+              "vw2_2_objects_arca"
+            ],
+            "actors": [
+              "vw2_2_actors_cazador"
+            ],
+            "destruction": [
+              "vw2_2_destruction_estatua"
+            ],
+            "anomalies": [
+              "vw2_2_anomalies_torbellino"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n2_s3",
+          "name": "Camino funerario",
+          "from": 0.34,
+          "to": 0.53,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_2_architecture_pasarela"
+            ],
+            "landscape": [
+              "vw2_2_landscape_circo"
+            ],
+            "sky": [
+              "vw2_2_sky_niebla"
+            ],
+            "objects": [
+              "vw2_2_objects_santuario"
+            ],
+            "actors": [
+              "vw2_2_actors_lobo"
+            ],
+            "destruction": [
+              "vw2_2_destruction_ramaje"
+            ],
+            "anomalies": [
+              "vw2_2_anomalies_falla"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n2_s4",
+          "name": "Cornisa del vendaval",
+          "from": 0.53,
+          "to": 0.72,
+          "density": "respiracion",
+          "art": {
+            "architecture": [
+              "vw2_2_architecture_mausoleo"
+            ],
+            "landscape": [
+              "vw2_2_landscape_acantilado"
+            ],
+            "sky": [
+              "vw2_2_sky_ventisca"
+            ],
+            "objects": [
+              "vw2_2_objects_arbol"
+            ],
+            "actors": [
+              "vw2_2_actors_coloso"
+            ],
+            "destruction": [],
+            "anomalies": []
+          }
+        },
+        {
+          "id": "vw2_n2_s5",
+          "name": "Santuario de la tormenta",
+          "from": 0.72,
+          "to": 1,
+          "density": "transicion",
+          "art": {
+            "architecture": [
+              "vw2_2_architecture_aguja"
+            ],
+            "landscape": [
+              "vw2_2_landscape_cascada"
+            ],
+            "sky": [],
+            "objects": [
+              "vw2_2_objects_espada"
+            ],
+            "actors": [],
+            "destruction": [],
+            "anomalies": []
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "ventisca-del-puente",
+          "action": "settle",
+          "anchor": "vw2_2_architecture_pasarela",
+          "every": [
+            12000,
+            21000
+          ]
+        },
+        {
+          "id": "peregrina-de-la-cornisa",
+          "action": "patrol",
+          "anchor": "vw2_2_architecture_mausoleo",
+          "every": [
+            17300,
+            26400
+          ]
+        },
+        {
+          "id": "resonancia-de-la-estela",
+          "action": "reveal",
+          "anchor": "vw2_2_objects_losa",
+          "every": [
+            22600,
+            31800
+          ]
+        }
+      ]
+    },
+    "3": {
+      "sectors": [
+        {
+          "id": "vw2_n3_s1",
+          "name": "Jardines del pórtico",
+          "from": 0,
+          "to": 0.16,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_3_architecture_dorico",
+              "vw2_3_architecture_propileo"
+            ],
+            "landscape": [
+              "vw2_3_landscape_jardin"
+            ],
+            "sky": [
+              "vw2_3_sky_cumulos"
+            ],
+            "objects": [
+              "vw2_3_objects_fuente",
+              "vw2_3_objects_tridente"
+            ],
+            "actors": [
+              "vw2_3_actors_vigia"
+            ],
+            "destruction": [
+              "vw2_3_destruction_dintel"
+            ],
+            "anomalies": [
+              "vw2_3_anomalies_epifania"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n3_s2",
+          "name": "Galería de los dioses",
+          "from": 0.16,
+          "to": 0.34,
+          "density": "alta",
+          "art": {
+            "architecture": [
+              "vw2_3_architecture_corintio",
+              "vw2_3_architecture_torre"
+            ],
+            "landscape": [
+              "vw2_3_landscape_terrazas"
+            ],
+            "sky": [
+              "vw2_3_sky_abertura"
+            ],
+            "objects": [
+              "vw2_3_objects_carro",
+              "vw2_3_objects_fanal"
+            ],
+            "actors": [
+              "vw2_3_actors_atleta"
+            ],
+            "destruction": [
+              "vw2_3_destruction_capital"
+            ],
+            "anomalies": [
+              "vw2_3_anomalies_corona"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n3_s3",
+          "name": "Terrazas de mármol",
+          "from": 0.34,
+          "to": 0.53,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_3_architecture_jonico"
+            ],
+            "landscape": [
+              "vw2_3_landscape_precipicio"
+            ],
+            "sky": [
+              "vw2_3_sky_dorado"
+            ],
+            "objects": [
+              "vw2_3_objects_urnario"
+            ],
+            "actors": [
+              "vw2_3_actors_aguila"
+            ],
+            "destruction": [
+              "vw2_3_destruction_relieve"
+            ],
+            "anomalies": [
+              "vw2_3_anomalies_espectro"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n3_s4",
+          "name": "Desnivel de las islas",
+          "from": 0.53,
+          "to": 0.72,
+          "density": "respiracion",
+          "art": {
+            "architecture": [
+              "vw2_3_architecture_acueducto"
+            ],
+            "landscape": [
+              "vw2_3_landscape_caida"
+            ],
+            "sky": [
+              "vw2_3_sky_arrastre"
+            ],
+            "objects": [
+              "vw2_3_objects_atenea"
+            ],
+            "actors": [
+              "vw2_3_actors_duelo"
+            ],
+            "destruction": [],
+            "anomalies": []
+          }
+        },
+        {
+          "id": "vw2_n3_s5",
+          "name": "Pórtico de Zeus",
+          "from": 0.72,
+          "to": 1,
+          "density": "transicion",
+          "art": {
+            "architecture": [
+              "vw2_3_architecture_peristilo"
+            ],
+            "landscape": [
+              "vw2_3_landscape_cumbres"
+            ],
+            "sky": [],
+            "objects": [
+              "vw2_3_objects_laurel"
+            ],
+            "actors": [],
+            "destruction": [],
+            "anomalies": []
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "vigia-del-peristilo",
+          "action": "patrol",
+          "anchor": "vw2_3_architecture_peristilo",
+          "every": [
+            12000,
+            21000
+          ]
+        },
+        {
+          "id": "ultimo-dintel",
+          "action": "settle",
+          "anchor": "vw2_3_destruction_dintel",
+          "every": [
+            17300,
+            26400
+          ]
+        },
+        {
+          "id": "luz-del-altar",
+          "action": "reveal",
+          "anchor": "vw2_3_anomalies_epifania",
+          "every": [
+            22600,
+            31800
+          ]
+        }
+      ]
+    },
+    "4": {
+      "sectors": [
+        {
+          "id": "vw2_n4_s1",
+          "name": "Muralla de escoria",
+          "from": 0,
+          "to": 0.16,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_4_architecture_bastion",
+              "vw2_4_architecture_torreta"
+            ],
+            "landscape": [
+              "vw2_4_landscape_crater"
+            ],
+            "sky": [
+              "vw2_4_sky_pirocumulo"
+            ],
+            "objects": [
+              "vw2_4_objects_campana",
+              "vw2_4_objects_sarcofago"
+            ],
+            "actors": [
+              "vw2_4_actors_recluso"
+            ],
+            "destruction": [
+              "vw2_4_destruction_viga"
+            ],
+            "anomalies": [
+              "vw2_4_anomalies_respiro"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n4_s2",
+          "name": "Pozos de los hornos",
+          "from": 0.16,
+          "to": 0.34,
+          "density": "alta",
+          "art": {
+            "architecture": [
+              "vw2_4_architecture_foso",
+              "vw2_4_architecture_escalera"
+            ],
+            "landscape": [
+              "vw2_4_landscape_sierra"
+            ],
+            "sky": [
+              "vw2_4_sky_penacho"
+            ],
+            "objects": [
+              "vw2_4_objects_forja",
+              "vw2_4_objects_lanza"
+            ],
+            "actors": [
+              "vw2_4_actors_vigia"
+            ],
+            "destruction": [
+              "vw2_4_destruction_colada"
+            ],
+            "anomalies": [
+              "vw2_4_anomalies_pecador"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n4_s3",
+          "name": "Galería de penitentes",
+          "from": 0.34,
+          "to": 0.53,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_4_architecture_jaula"
+            ],
+            "landscape": [
+              "vw2_4_landscape_orilla"
+            ],
+            "sky": [
+              "vw2_4_sky_bruma"
+            ],
+            "objects": [
+              "vw2_4_objects_grillete"
+            ],
+            "actors": [
+              "vw2_4_actors_volador"
+            ],
+            "destruction": [
+              "vw2_4_destruction_jaula"
+            ],
+            "anomalies": [
+              "vw2_4_anomalies_grieta"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n4_s4",
+          "name": "Canales incandescentes",
+          "from": 0.53,
+          "to": 0.72,
+          "density": "respiracion",
+          "art": {
+            "architecture": [
+              "vw2_4_architecture_horno"
+            ],
+            "landscape": [
+              "vw2_4_landscape_caverna"
+            ],
+            "sky": [
+              "vw2_4_sky_cendal"
+            ],
+            "objects": [
+              "vw2_4_objects_incensario"
+            ],
+            "actors": [
+              "vw2_4_actors_carcelero"
+            ],
+            "destruction": [],
+            "anomalies": []
+          }
+        },
+        {
+          "id": "vw2_n4_s5",
+          "name": "Descenso de los encadenados",
+          "from": 0.72,
+          "to": 1,
+          "density": "transicion",
+          "art": {
+            "architecture": [
+              "vw2_4_architecture_altar"
+            ],
+            "landscape": [
+              "vw2_4_landscape_lava"
+            ],
+            "sky": [],
+            "objects": [
+              "vw2_4_objects_losa"
+            ],
+            "actors": [],
+            "destruction": [],
+            "anomalies": []
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "tension-del-contrapeso",
+          "action": "settle",
+          "anchor": "vw2_4_architecture_jaula",
+          "every": [
+            12000,
+            21000
+          ]
+        },
+        {
+          "id": "vigilia-del-carcelero",
+          "action": "patrol",
+          "anchor": "vw2_4_architecture_horno",
+          "every": [
+            17300,
+            26400
+          ]
+        },
+        {
+          "id": "ojo-de-la-prision",
+          "action": "reveal",
+          "anchor": "vw2_4_anomalies_pecador",
+          "every": [
+            22600,
+            31800
+          ]
+        }
+      ]
+    },
+    "5": {
+      "sectors": [
+        {
+          "id": "vw2_n5_s1",
+          "name": "Órbita desanclada",
+          "from": 0,
+          "to": 0.16,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_5_architecture_reloj",
+              "vw2_5_architecture_cripta"
+            ],
+            "landscape": [
+              "vw2_5_landscape_planeta"
+            ],
+            "sky": [
+              "vw2_5_sky_nebulosa"
+            ],
+            "objects": [
+              "vw2_5_objects_fragmento",
+              "vw2_5_objects_arca"
+            ],
+            "actors": [
+              "vw2_5_actors_errante"
+            ],
+            "destruction": [
+              "vw2_5_destruction_astro"
+            ],
+            "anomalies": [
+              "vw2_5_anomalies_portal"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n5_s2",
+          "name": "Mareas invertidas",
+          "from": 0.16,
+          "to": 0.34,
+          "density": "alta",
+          "art": {
+            "architecture": [
+              "vw2_5_architecture_arcada",
+              "vw2_5_architecture_columna"
+            ],
+            "landscape": [
+              "vw2_5_landscape_meteorito"
+            ],
+            "sky": [
+              "vw2_5_sky_vacio"
+            ],
+            "objects": [
+              "vw2_5_objects_diapason",
+              "vw2_5_objects_espira"
+            ],
+            "actors": [
+              "vw2_5_actors_remador"
+            ],
+            "destruction": [
+              "vw2_5_destruction_reloj"
+            ],
+            "anomalies": [
+              "vw2_5_anomalies_mareas"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n5_s3",
+          "name": "Corredor del reloj",
+          "from": 0.34,
+          "to": 0.53,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_5_architecture_escalera"
+            ],
+            "landscape": [
+              "vw2_5_landscape_isla"
+            ],
+            "sky": [
+              "vw2_5_sky_expansion"
+            ],
+            "objects": [
+              "vw2_5_objects_ancla"
+            ],
+            "actors": [
+              "vw2_5_actors_mantarraya"
+            ],
+            "destruction": [
+              "vw2_5_destruction_escalones"
+            ],
+            "anomalies": [
+              "vw2_5_anomalies_pupila"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n5_s4",
+          "name": "Umbral sin horizonte",
+          "from": 0.53,
+          "to": 0.72,
+          "density": "respiracion",
+          "art": {
+            "architecture": [
+              "vw2_5_architecture_torre"
+            ],
+            "landscape": [
+              "vw2_5_landscape_luna"
+            ],
+            "sky": [
+              "vw2_5_sky_banda"
+            ],
+            "objects": [
+              "vw2_5_objects_astrolabio"
+            ],
+            "actors": [
+              "vw2_5_actors_entidad"
+            ],
+            "destruction": [],
+            "anomalies": []
+          }
+        },
+        {
+          "id": "vw2_n5_s5",
+          "name": "Santuario del Vacío",
+          "from": 0.72,
+          "to": 1,
+          "density": "transicion",
+          "art": {
+            "architecture": [
+              "vw2_5_architecture_viaducto"
+            ],
+            "landscape": [
+              "vw2_5_landscape_anillos"
+            ],
+            "sky": [],
+            "objects": [
+              "vw2_5_objects_urna"
+            ],
+            "actors": [],
+            "destruction": [],
+            "anomalies": []
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "errantes-del-viaducto",
+          "action": "patrol",
+          "anchor": "vw2_5_architecture_viaducto",
+          "every": [
+            12000,
+            21000
+          ]
+        },
+        {
+          "id": "gravedad-de-la-cripta",
+          "action": "settle",
+          "anchor": "vw2_5_architecture_cripta",
+          "every": [
+            17300,
+            26400
+          ]
+        },
+        {
+          "id": "parpadeo-del-portal",
+          "action": "reveal",
+          "anchor": "vw2_5_anomalies_portal",
+          "every": [
+            22600,
+            31800
+          ]
+        }
+      ]
+    },
+    "6": {
+      "sectors": [
+        {
+          "id": "vw2_n6_s1",
+          "name": "Fragmentos del pasado",
+          "from": 0,
+          "to": 0.16,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_6_architecture_sello",
+              "vw2_6_architecture_trono"
+            ],
+            "landscape": [
+              "vw2_6_landscape_universo"
+            ],
+            "sky": [
+              "vw2_6_sky_grietas"
+            ],
+            "objects": [
+              "vw2_6_objects_fragmento1",
+              "vw2_6_objects_cetro"
+            ],
+            "actors": [
+              "vw2_6_actors_dios"
+            ],
+            "destruction": [
+              "vw2_6_destruction_mezcla"
+            ],
+            "anomalies": [
+              "vw2_6_anomalies_espiral"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n6_s2",
+          "name": "Cinturón del origen",
+          "from": 0.16,
+          "to": 0.34,
+          "density": "alta",
+          "art": {
+            "architecture": [
+              "vw2_6_architecture_ruinas",
+              "vw2_6_architecture_espira"
+            ],
+            "landscape": [
+              "vw2_6_landscape_frontera"
+            ],
+            "sky": [
+              "vw2_6_sky_constelacion"
+            ],
+            "objects": [
+              "vw2_6_objects_fragmento2",
+              "vw2_6_objects_vestigio"
+            ],
+            "actors": [
+              "vw2_6_actors_memoria"
+            ],
+            "destruction": [
+              "vw2_6_destruction_sello"
+            ],
+            "anomalies": [
+              "vw2_6_anomalies_primigenio"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n6_s3",
+          "name": "Memorias de cinco mundos",
+          "from": 0.34,
+          "to": 0.53,
+          "density": "media",
+          "art": {
+            "architecture": [
+              "vw2_6_architecture_puerta"
+            ],
+            "landscape": [
+              "vw2_6_landscape_piedra"
+            ],
+            "sky": [
+              "vw2_6_sky_iris"
+            ],
+            "objects": [
+              "vw2_6_objects_fragmento3"
+            ],
+            "actors": [
+              "vw2_6_actors_barquero"
+            ],
+            "destruction": [
+              "vw2_6_destruction_estrellas"
+            ],
+            "anomalies": [
+              "vw2_6_anomalies_contraluz"
+            ]
+          }
+        },
+        {
+          "id": "vw2_n6_s4",
+          "name": "Frontera del sello",
+          "from": 0.53,
+          "to": 0.72,
+          "density": "respiracion",
+          "art": {
+            "architecture": [
+              "vw2_6_architecture_obelisca"
+            ],
+            "landscape": [
+              "vw2_6_landscape_cinturon"
+            ],
+            "sky": [
+              "vw2_6_sky_eco"
+            ],
+            "objects": [
+              "vw2_6_objects_fragmento4"
+            ],
+            "actors": [
+              "vw2_6_actors_choque"
+            ],
+            "destruction": [],
+            "anomalies": []
+          }
+        },
+        {
+          "id": "vw2_n6_s5",
+          "name": "Umbral del último dios",
+          "from": 0.72,
+          "to": 1,
+          "density": "transicion",
+          "art": {
+            "architecture": [
+              "vw2_6_architecture_puente"
+            ],
+            "landscape": [
+              "vw2_6_landscape_colision"
+            ],
+            "sky": [],
+            "objects": [
+              "vw2_6_objects_fragmento5"
+            ],
+            "actors": [],
+            "destruction": [],
+            "anomalies": []
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "memoria-en-el-observatorio",
+          "action": "patrol",
+          "anchor": "vw2_6_architecture_obelisca",
+          "every": [
+            12000,
+            21000
+          ]
+        },
+        {
+          "id": "pulso-del-sello",
+          "action": "reveal",
+          "anchor": "vw2_6_anomalies_primigenio",
+          "every": [
+            17300,
+            26400
+          ]
+        },
+        {
+          "id": "recomposicion-del-estrado",
+          "action": "settle",
+          "anchor": "vw2_6_architecture_trono",
+          "every": [
+            22600,
+            31800
+          ]
+        }
+      ]
+    }
+  }
+}

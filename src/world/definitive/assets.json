@@ -1,0 +1,780 @@
+{
+  "version": 1,
+  "complete": true,
+  "frames": {
+    "boiler": {
+      "file": "assets/l1-definitive/boiler.png",
+      "w": 749,
+      "h": 431,
+      "px": 374.5,
+      "py": 417,
+      "scale": 0.6934812760055479,
+      "group": "plant_machines"
+    },
+    "tank": {
+      "file": "assets/l1-definitive/tank.png",
+      "w": 311,
+      "h": 503,
+      "px": 155.5,
+      "py": 489,
+      "scale": 1.1307420494699647,
+      "group": "plant_machines"
+    },
+    "generator": {
+      "file": "assets/l1-definitive/generator.png",
+      "w": 712,
+      "h": 422,
+      "px": 356.0,
+      "py": 408,
+      "scale": 0.5263157894736842,
+      "group": "plant_machines"
+    },
+    "press_frame": {
+      "file": "assets/l1-definitive/press_frame.png",
+      "w": 536,
+      "h": 482,
+      "px": 268.0,
+      "py": 468,
+      "scale": 0.8661417322834646,
+      "group": "plant_machines"
+    },
+    "fan_rotor": {
+      "file": "assets/l1-definitive/fan_rotor.png",
+      "w": 466,
+      "h": 445,
+      "px": 238,
+      "py": 229,
+      "scale": 0.45662100456621,
+      "group": "plant_rotating"
+    },
+    "fan_housing": {
+      "file": "assets/l1-definitive/fan_housing.png",
+      "w": 519,
+      "h": 463,
+      "px": 237,
+      "py": 240,
+      "scale": 0.4480651731160896,
+      "group": "plant_rotating"
+    },
+    "gear": {
+      "file": "assets/l1-definitive/gear.png",
+      "w": 485,
+      "h": 488,
+      "px": 242.5,
+      "py": 244.0,
+      "scale": 0.37199124726477023,
+      "group": "plant_rotating"
+    },
+    "conveyor": {
+      "file": "assets/l1-definitive/conveyor.png",
+      "w": 972,
+      "h": 341,
+      "px": 486.0,
+      "py": 327,
+      "scale": 0.6779661016949152,
+      "group": "plant_rotating"
+    },
+    "conveyor_belt_tile": {
+      "file": "assets/l1-definitive/conveyor_belt_tile.png",
+      "w": 486,
+      "h": 34,
+      "px": 0,
+      "py": 0,
+      "scale": 1,
+      "group": "plant_rotating"
+    },
+    "pipe_h": {
+      "file": "assets/l1-definitive/pipe_h.png",
+      "w": 676,
+      "h": 157,
+      "px": 338.0,
+      "py": 143,
+      "scale": 0.9259259259259259,
+      "group": "plant_pipes"
+    },
+    "pipe_v": {
+      "file": "assets/l1-definitive/pipe_v.png",
+      "w": 128,
+      "h": 475,
+      "px": 64.0,
+      "py": 461,
+      "scale": 0.7,
+      "group": "plant_pipes"
+    },
+    "valve": {
+      "file": "assets/l1-definitive/valve.png",
+      "w": 455,
+      "h": 469,
+      "px": 227.5,
+      "py": 234.5,
+      "scale": 0.22482435597189696,
+      "group": "plant_pipes"
+    },
+    "pump": {
+      "file": "assets/l1-definitive/pump.png",
+      "w": 697,
+      "h": 492,
+      "px": 348.5,
+      "py": 478,
+      "scale": 0.41853512705530643,
+      "group": "plant_pipes"
+    },
+    "pipe_h_tile": {
+      "file": "assets/l1-definitive/pipe_h_tile.png",
+      "w": 297,
+      "h": 77,
+      "px": 0,
+      "py": 0,
+      "scale": 0.6233766233766234,
+      "group": "plant_pipes"
+    },
+    "control_panel": {
+      "file": "assets/l1-definitive/control_panel.png",
+      "w": 395,
+      "h": 604,
+      "px": 197.5,
+      "py": 590,
+      "scale": 0.4359673024523161,
+      "group": "plant_controls"
+    },
+    "monitor": {
+      "file": "assets/l1-definitive/monitor.png",
+      "w": 487,
+      "h": 501,
+      "px": 243.5,
+      "py": 250.5,
+      "scale": 0.32679738562091504,
+      "group": "plant_controls"
+    },
+    "gauge": {
+      "file": "assets/l1-definitive/gauge.png",
+      "w": 495,
+      "h": 612,
+      "px": 248,
+      "py": 379,
+      "scale": 0.17987152034261242,
+      "group": "plant_controls"
+    },
+    "gauge_needle": {
+      "file": "assets/l1-definitive/gauge_needle.png",
+      "w": 126,
+      "h": 567,
+      "px": 63,
+      "py": 515,
+      "scale": 0.08163265306122448,
+      "group": "plant_controls"
+    },
+    "girder": {
+      "file": "assets/l1-definitive/girder.png",
+      "w": 787,
+      "h": 139,
+      "px": 393.5,
+      "py": 125,
+      "scale": 0.3372859025032938,
+      "group": "plant_structure"
+    },
+    "column": {
+      "file": "assets/l1-definitive/column.png",
+      "w": 145,
+      "h": 502,
+      "px": 72.5,
+      "py": 488,
+      "scale": 0.7692307692307693,
+      "group": "plant_structure"
+    },
+    "catwalk": {
+      "file": "assets/l1-definitive/catwalk.png",
+      "w": 794,
+      "h": 266,
+      "px": 397.0,
+      "py": 252,
+      "scale": 0.835509138381201,
+      "group": "plant_structure"
+    },
+    "stairs": {
+      "file": "assets/l1-definitive/stairs.png",
+      "w": 628,
+      "h": 487,
+      "px": 314.0,
+      "py": 473,
+      "scale": 1.2666666666666666,
+      "group": "plant_structure"
+    },
+    "door_closed": {
+      "file": "assets/l1-definitive/door_closed.png",
+      "w": 654,
+      "h": 497,
+      "px": 327.0,
+      "py": 483,
+      "scale": 0.5431309904153354,
+      "group": "plant_access"
+    },
+    "door_open": {
+      "file": "assets/l1-definitive/door_open.png",
+      "w": 653,
+      "h": 497,
+      "px": 326.5,
+      "py": 483,
+      "scale": 0.544,
+      "group": "plant_access"
+    },
+    "rail": {
+      "file": "assets/l1-definitive/rail.png",
+      "w": 734,
+      "h": 250,
+      "px": 367.0,
+      "py": 236,
+      "scale": 0.9065155807365439,
+      "group": "plant_access"
+    },
+    "chain": {
+      "file": "assets/l1-definitive/chain.png",
+      "w": 131,
+      "h": 475,
+      "px": 65.5,
+      "py": 14,
+      "scale": 0.27184466019417475,
+      "group": "plant_access"
+    },
+    "lamp": {
+      "file": "assets/l1-definitive/lamp.png",
+      "w": 302,
+      "h": 524,
+      "px": 151.0,
+      "py": 14,
+      "scale": 0.35036496350364965,
+      "group": "plant_fixtures"
+    },
+    "beacon": {
+      "file": "assets/l1-definitive/beacon.png",
+      "w": 362,
+      "h": 372,
+      "px": 181.0,
+      "py": 186.0,
+      "scale": 0.19161676646706588,
+      "group": "plant_fixtures"
+    },
+    "cable": {
+      "file": "assets/l1-definitive/cable.png",
+      "w": 646,
+      "h": 493,
+      "px": 323.0,
+      "py": 14,
+      "scale": 0.040453074433656956,
+      "group": "plant_fixtures"
+    },
+    "press_head": {
+      "file": "assets/l1-definitive/press_head.png",
+      "w": 719,
+      "h": 436,
+      "px": 359.5,
+      "py": 422,
+      "scale": 0.3183791606367583,
+      "group": "plant_fixtures"
+    },
+    "sewer_arch": {
+      "file": "assets/l1-definitive/sewer_arch.png",
+      "w": 658,
+      "h": 488,
+      "px": 329.0,
+      "py": 474,
+      "scale": 1.3015873015873016,
+      "group": "sewer_modules"
+    },
+    "sewer_wall": {
+      "file": "assets/l1-definitive/sewer_wall.png",
+      "w": 648,
+      "h": 453,
+      "px": 324.0,
+      "py": 439,
+      "scale": 0.8258064516129032,
+      "group": "sewer_modules"
+    },
+    "junction_box": {
+      "file": "assets/l1-definitive/junction_box.png",
+      "w": 356,
+      "h": 496,
+      "px": 178.0,
+      "py": 482,
+      "scale": 0.3048780487804878,
+      "group": "sewer_modules"
+    },
+    "grate": {
+      "file": "assets/l1-definitive/grate.png",
+      "w": 632,
+      "h": 360,
+      "px": 316.0,
+      "py": 346,
+      "scale": 0.33112582781456956,
+      "group": "sewer_modules"
+    },
+    "dumpster": {
+      "file": "assets/l1-definitive/dumpster.png",
+      "w": 530,
+      "h": 438,
+      "px": 265.0,
+      "py": 424,
+      "scale": 0.5976095617529881,
+      "group": "urban_storage"
+    },
+    "crate": {
+      "file": "assets/l1-definitive/crate.png",
+      "w": 497,
+      "h": 445,
+      "px": 248.5,
+      "py": 431,
+      "scale": 0.27292110874200426,
+      "group": "urban_storage"
+    },
+    "pallet": {
+      "file": "assets/l1-definitive/pallet.png",
+      "w": 573,
+      "h": 471,
+      "px": 286.5,
+      "py": 457,
+      "scale": 0.5137614678899083,
+      "group": "urban_storage"
+    },
+    "trash_bags": {
+      "file": "assets/l1-definitive/trash_bags.png",
+      "w": 672,
+      "h": 415,
+      "px": 336.0,
+      "py": 401,
+      "scale": 0.18633540372670807,
+      "group": "urban_storage"
+    },
+    "barrel": {
+      "file": "assets/l1-definitive/barrel.png",
+      "w": 286,
+      "h": 473,
+      "px": 143.0,
+      "py": 459,
+      "scale": 0.43410852713178294,
+      "group": "urban_utilities"
+    },
+    "barricade": {
+      "file": "assets/l1-definitive/barricade.png",
+      "w": 638,
+      "h": 401,
+      "px": 319.0,
+      "py": 387,
+      "scale": 0.4426229508196721,
+      "group": "urban_utilities"
+    },
+    "road_sign": {
+      "file": "assets/l1-definitive/road_sign.png",
+      "w": 246,
+      "h": 639,
+      "px": 123.0,
+      "py": 625,
+      "scale": 0.5504587155963303,
+      "group": "urban_utilities"
+    },
+    "transformer": {
+      "file": "assets/l1-definitive/transformer.png",
+      "w": 550,
+      "h": 620,
+      "px": 275.0,
+      "py": 606,
+      "scale": 0.36398467432950193,
+      "group": "urban_utilities"
+    },
+    "bench": {
+      "file": "assets/l1-definitive/bench.png",
+      "w": 681,
+      "h": 448,
+      "px": 340.5,
+      "py": 434,
+      "scale": 0.4900459418070444,
+      "group": "urban_debris"
+    },
+    "fence": {
+      "file": "assets/l1-definitive/fence.png",
+      "w": 687,
+      "h": 483,
+      "px": 343.5,
+      "py": 469,
+      "scale": 0.8194233687405159,
+      "group": "urban_debris"
+    },
+    "tyres": {
+      "file": "assets/l1-definitive/tyres.png",
+      "w": 704,
+      "h": 449,
+      "px": 352.0,
+      "py": 435,
+      "scale": 0.3106508875739645,
+      "group": "urban_debris"
+    },
+    "glass": {
+      "file": "assets/l1-definitive/glass.png",
+      "w": 698,
+      "h": 433,
+      "px": 349.0,
+      "py": 419,
+      "scale": 0.23880597014925373,
+      "group": "urban_debris"
+    },
+    "hydrant": {
+      "file": "assets/l1-definitive/hydrant.png",
+      "w": 331,
+      "h": 517,
+      "px": 165.5,
+      "py": 503,
+      "scale": 0.297029702970297,
+      "group": "urban_furniture"
+    },
+    "traffic_light": {
+      "file": "assets/l1-definitive/traffic_light.png",
+      "w": 319,
+      "h": 545,
+      "px": 159.5,
+      "py": 531,
+      "scale": 0.6185567010309279,
+      "group": "urban_furniture"
+    },
+    "trashcan": {
+      "file": "assets/l1-definitive/trashcan.png",
+      "w": 326,
+      "h": 538,
+      "px": 163.0,
+      "py": 524,
+      "scale": 0.3691275167785235,
+      "group": "urban_furniture"
+    },
+    "fireescape": {
+      "file": "assets/l1-definitive/fireescape.png",
+      "w": 607,
+      "h": 553,
+      "px": 303.5,
+      "py": 539,
+      "scale": 0.6217616580310881,
+      "group": "urban_furniture"
+    },
+    "car_red": {
+      "file": "assets/l1-definitive/car_red.png",
+      "w": 722,
+      "h": 308,
+      "px": 361.0,
+      "py": 294,
+      "scale": 0.8933717579250721,
+      "group": "city_cars"
+    },
+    "car_blue": {
+      "file": "assets/l1-definitive/car_blue.png",
+      "w": 686,
+      "h": 347,
+      "px": 343.0,
+      "py": 333,
+      "scale": 0.9422492401215805,
+      "group": "city_cars"
+    },
+    "car_black": {
+      "file": "assets/l1-definitive/car_black.png",
+      "w": 724,
+      "h": 306,
+      "px": 362.0,
+      "py": 292,
+      "scale": 0.8908045977011494,
+      "group": "city_cars"
+    },
+    "car_white": {
+      "file": "assets/l1-definitive/car_white.png",
+      "w": 724,
+      "h": 326,
+      "px": 362.0,
+      "py": 312,
+      "scale": 0.8908045977011494,
+      "group": "city_cars"
+    },
+    "car_gray": {
+      "file": "assets/l1-definitive/car_gray.png",
+      "w": 723,
+      "h": 299,
+      "px": 361.5,
+      "py": 285,
+      "scale": 0.8920863309352518,
+      "group": "city_utility_cars"
+    },
+    "car_green": {
+      "file": "assets/l1-definitive/car_green.png",
+      "w": 754,
+      "h": 315,
+      "px": 377.0,
+      "py": 301,
+      "scale": 0.8539944903581267,
+      "group": "city_utility_cars"
+    },
+    "van": {
+      "file": "assets/l1-definitive/van.png",
+      "w": 722,
+      "h": 384,
+      "px": 361.0,
+      "py": 370,
+      "scale": 0.8933717579250721,
+      "group": "city_utility_cars"
+    },
+    "city_pickup": {
+      "file": "assets/l1-definitive/city_pickup.png",
+      "w": 767,
+      "h": 367,
+      "px": 383.5,
+      "py": 353,
+      "scale": 0.8389715832205683,
+      "group": "city_utility_cars"
+    },
+    "red_wreck": {
+      "file": "assets/l1-definitive/red_wreck.png",
+      "w": 726,
+      "h": 288,
+      "px": 363.0,
+      "py": 274,
+      "scale": 0.8882521489971347,
+      "group": "city_wrecks"
+    },
+    "blue_wreck": {
+      "file": "assets/l1-definitive/blue_wreck.png",
+      "w": 713,
+      "h": 332,
+      "px": 356.5,
+      "py": 318,
+      "scale": 0.9051094890510949,
+      "group": "city_wrecks"
+    },
+    "van_wreck": {
+      "file": "assets/l1-definitive/van_wreck.png",
+      "w": 715,
+      "h": 397,
+      "px": 357.5,
+      "py": 383,
+      "scale": 0.9024745269286754,
+      "group": "city_wrecks"
+    },
+    "pickup_wreck": {
+      "file": "assets/l1-definitive/pickup_wreck.png",
+      "w": 746,
+      "h": 316,
+      "px": 373.0,
+      "py": 302,
+      "scale": 0.8635097493036211,
+      "group": "city_wrecks"
+    },
+    "motorcycle_red": {
+      "file": "assets/l1-definitive/motorcycle_red.png",
+      "w": 729,
+      "h": 509,
+      "px": 364.5,
+      "py": 495,
+      "scale": 0.884450784593438,
+      "group": "city_motorcycles"
+    },
+    "motorcycle_black": {
+      "file": "assets/l1-definitive/motorcycle_black.png",
+      "w": 722,
+      "h": 459,
+      "px": 361.0,
+      "py": 445,
+      "scale": 0.8933717579250721,
+      "group": "city_motorcycles"
+    },
+    "motorcycle_red_wreck": {
+      "file": "assets/l1-definitive/motorcycle_red_wreck.png",
+      "w": 703,
+      "h": 428,
+      "px": 351.5,
+      "py": 414,
+      "scale": 0.9185185185185185,
+      "group": "city_motorcycles"
+    },
+    "motorcycle_black_wreck": {
+      "file": "assets/l1-definitive/motorcycle_black_wreck.png",
+      "w": 715,
+      "h": 432,
+      "px": 357.5,
+      "py": 418,
+      "scale": 0.9024745269286754,
+      "group": "city_motorcycles"
+    },
+    "residential_facade": {
+      "file": "assets/l1-definitive/residential_facade.png",
+      "w": 510,
+      "h": 1004,
+      "px": 255.0,
+      "py": 990,
+      "scale": 2.074688796680498,
+      "group": "facade_residential"
+    },
+    "residential_ruin": {
+      "file": "assets/l1-definitive/residential_ruin.png",
+      "w": 538,
+      "h": 987,
+      "px": 269.0,
+      "py": 973,
+      "scale": 2.074688796680498,
+      "group": "facade_residential"
+    },
+    "workshop_facade": {
+      "file": "assets/l1-definitive/workshop_facade.png",
+      "w": 968,
+      "h": 738,
+      "px": 484.0,
+      "py": 724,
+      "scale": 1.0638297872340425,
+      "group": "facade_workshop"
+    },
+    "workshop_ruin": {
+      "file": "assets/l1-definitive/workshop_ruin.png",
+      "w": 970,
+      "h": 749,
+      "px": 485.0,
+      "py": 735,
+      "scale": 1.0638297872340425,
+      "group": "facade_workshop"
+    },
+    "pharmacy_facade": {
+      "file": "assets/l1-definitive/pharmacy_facade.png",
+      "w": 813,
+      "h": 838,
+      "px": 406.5,
+      "py": 824,
+      "scale": 1.2738853503184713,
+      "group": "facade_pharmacy"
+    },
+    "pharmacy_ruin": {
+      "file": "assets/l1-definitive/pharmacy_ruin.png",
+      "w": 833,
+      "h": 841,
+      "px": 416.5,
+      "py": 827,
+      "scale": 1.2738853503184713,
+      "group": "facade_pharmacy"
+    },
+    "cinema_facade": {
+      "file": "assets/l1-definitive/cinema_facade.png",
+      "w": 817,
+      "h": 857,
+      "px": 408.5,
+      "py": 843,
+      "scale": 1.267427122940431,
+      "group": "facade_cinema"
+    },
+    "cinema_ruin": {
+      "file": "assets/l1-definitive/cinema_ruin.png",
+      "w": 818,
+      "h": 857,
+      "px": 409.0,
+      "py": 843,
+      "scale": 1.267427122940431,
+      "group": "facade_cinema"
+    },
+    "warehouse_facade": {
+      "file": "assets/l1-definitive/warehouse_facade.png",
+      "w": 1002,
+      "h": 711,
+      "px": 501.0,
+      "py": 697,
+      "scale": 1.0266940451745379,
+      "group": "facade_warehouse"
+    },
+    "warehouse_ruin": {
+      "file": "assets/l1-definitive/warehouse_ruin.png",
+      "w": 1004,
+      "h": 710,
+      "px": 502.0,
+      "py": 696,
+      "scale": 1.0266940451745379,
+      "group": "facade_warehouse"
+    },
+    "balconies_facade": {
+      "file": "assets/l1-definitive/balconies_facade.png",
+      "w": 683,
+      "h": 989,
+      "px": 341.5,
+      "py": 975,
+      "scale": 1.5267175572519085,
+      "group": "facade_balconies"
+    },
+    "balconies_ruin": {
+      "file": "assets/l1-definitive/balconies_ruin.png",
+      "w": 689,
+      "h": 989,
+      "px": 344.5,
+      "py": 975,
+      "scale": 1.5267175572519085,
+      "group": "facade_balconies"
+    },
+    "office_facade": {
+      "file": "assets/l1-definitive/office_facade.png",
+      "w": 719,
+      "h": 979,
+      "px": 359.5,
+      "py": 965,
+      "scale": 1.447178002894356,
+      "group": "facade_office"
+    },
+    "office_ruin": {
+      "file": "assets/l1-definitive/office_ruin.png",
+      "w": 716,
+      "h": 963,
+      "px": 358.0,
+      "py": 949,
+      "scale": 1.447178002894356,
+      "group": "facade_office"
+    },
+    "shops_facade": {
+      "file": "assets/l1-definitive/shops_facade.png",
+      "w": 895,
+      "h": 804,
+      "px": 447.5,
+      "py": 790,
+      "scale": 1.1534025374855825,
+      "group": "facade_shops"
+    },
+    "shops_ruin": {
+      "file": "assets/l1-definitive/shops_ruin.png",
+      "w": 905,
+      "h": 805,
+      "px": 452.5,
+      "py": 791,
+      "scale": 1.1534025374855825,
+      "group": "facade_shops"
+    },
+    "underpass_facade": {
+      "file": "assets/l1-definitive/underpass_facade.png",
+      "w": 949,
+      "h": 759,
+      "px": 474.5,
+      "py": 745,
+      "scale": 1.0857763300760044,
+      "group": "facade_underpass"
+    },
+    "underpass_ruin": {
+      "file": "assets/l1-definitive/underpass_ruin.png",
+      "w": 952,
+      "h": 759,
+      "px": 476.0,
+      "py": 745,
+      "scale": 1.0857763300760044,
+      "group": "facade_underpass"
+    },
+    "gatehouse_facade": {
+      "file": "assets/l1-definitive/gatehouse_facade.png",
+      "w": 822,
+      "h": 801,
+      "px": 411.0,
+      "py": 787,
+      "scale": 1.2594458438287153,
+      "group": "facade_gatehouse"
+    },
+    "gatehouse_ruin": {
+      "file": "assets/l1-definitive/gatehouse_ruin.png",
+      "w": 846,
+      "h": 801,
+      "px": 423.0,
+      "py": 787,
+      "scale": 1.2594458438287153,
+      "group": "facade_gatehouse"
+    }
+  }
+}

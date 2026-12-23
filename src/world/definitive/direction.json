@@ -1,0 +1,344 @@
+{
+  "complete": true,
+  "frames": {
+    "crate_wood_intact": {
+      "file": "assets/l1-direction/crate_wood_intact.png",
+      "w": 455,
+      "h": 412,
+      "px": 227.5,
+      "py": 398,
+      "scale": 1,
+      "group": "wood_crate_states",
+      "sourceBox": [
+        48,
+        75,
+        475,
+        459
+      ]
+    },
+    "crate_wood_damage1": {
+      "file": "assets/l1-direction/crate_wood_damage1.png",
+      "w": 455,
+      "h": 411,
+      "px": 227.5,
+      "py": 397,
+      "scale": 1,
+      "group": "wood_crate_states",
+      "sourceBox": [
+        553,
+        76,
+        980,
+        459
+      ]
+    },
+    "crate_wood_damage2": {
+      "file": "assets/l1-direction/crate_wood_damage2.png",
+      "w": 455,
+      "h": 413,
+      "px": 227.5,
+      "py": 399,
+      "scale": 1,
+      "group": "wood_crate_states",
+      "sourceBox": [
+        48,
+        555,
+        475,
+        940
+      ]
+    },
+    "crate_wood_critical": {
+      "file": "assets/l1-direction/crate_wood_critical.png",
+      "w": 461,
+      "h": 412,
+      "px": 230.5,
+      "py": 398,
+      "scale": 1,
+      "group": "wood_crate_states",
+      "sourceBox": [
+        550,
+        556,
+        983,
+        940
+      ]
+    },
+    "crate_wood_destroyed": {
+      "file": "assets/l1-direction/crate_wood_destroyed.png",
+      "w": 454,
+      "h": 267,
+      "px": 227.0,
+      "py": 253,
+      "scale": 1,
+      "group": "wood_crate_states",
+      "sourceBox": [
+        47,
+        1149,
+        473,
+        1388
+      ]
+    },
+    "crate_wood_fragment": {
+      "file": "assets/l1-direction/crate_wood_fragment.png",
+      "w": 308,
+      "h": 230,
+      "px": 154.0,
+      "py": 216,
+      "scale": 1,
+      "group": "wood_crate_states",
+      "sourceBox": [
+        613,
+        1166,
+        893,
+        1368
+      ]
+    },
+    "crate_ind_intact": {
+      "file": "assets/l1-direction/crate_ind_intact.png",
+      "w": 453,
+      "h": 417,
+      "px": 226.5,
+      "py": 403,
+      "scale": 1,
+      "group": "metal_crate_states",
+      "sourceBox": [
+        50,
+        57,
+        475,
+        446
+      ]
+    },
+    "crate_ind_damage1": {
+      "file": "assets/l1-direction/crate_ind_damage1.png",
+      "w": 452,
+      "h": 415,
+      "px": 226.0,
+      "py": 401,
+      "scale": 1,
+      "group": "metal_crate_states",
+      "sourceBox": [
+        550,
+        58,
+        974,
+        445
+      ]
+    },
+    "crate_ind_damage2": {
+      "file": "assets/l1-direction/crate_ind_damage2.png",
+      "w": 454,
+      "h": 416,
+      "px": 227.0,
+      "py": 402,
+      "scale": 1,
+      "group": "metal_crate_states",
+      "sourceBox": [
+        49,
+        542,
+        475,
+        930
+      ]
+    },
+    "crate_ind_critical": {
+      "file": "assets/l1-direction/crate_ind_critical.png",
+      "w": 451,
+      "h": 417,
+      "px": 225.5,
+      "py": 403,
+      "scale": 1,
+      "group": "metal_crate_states",
+      "sourceBox": [
+        551,
+        543,
+        974,
+        932
+      ]
+    },
+    "crate_ind_destroyed": {
+      "file": "assets/l1-direction/crate_ind_destroyed.png",
+      "w": 501,
+      "h": 419,
+      "px": 250.5,
+      "py": 405,
+      "scale": 1,
+      "group": "metal_crate_states",
+      "sourceBox": [
+        26,
+        1075,
+        499,
+        1466
+      ]
+    },
+    "crate_ind_fragment": {
+      "file": "assets/l1-direction/crate_ind_fragment.png",
+      "w": 269,
+      "h": 222,
+      "px": 134.5,
+      "py": 208,
+      "scale": 1,
+      "group": "metal_crate_states",
+      "sourceBox": [
+        631,
+        1184,
+        872,
+        1378
+      ]
+    },
+    "weapon_pipe": {
+      "file": "assets/l1-direction/weapon_pipe.png",
+      "w": 761,
+      "h": 190,
+      "px": 65.31,
+      "py": 95.0,
+      "scale": 1,
+      "group": "street_weapons",
+      "sourceBox": [
+        29,
+        288,
+        762,
+        450
+      ]
+    },
+    "weapon_bat": {
+      "file": "assets/l1-direction/weapon_bat.png",
+      "w": 725,
+      "h": 132,
+      "px": 62.790000000000006,
+      "py": 66.0,
+      "scale": 1,
+      "group": "street_weapons",
+      "sourceBox": [
+        816,
+        310,
+        1513,
+        414
+      ]
+    },
+    "weapon_metal": {
+      "file": "assets/l1-direction/weapon_metal.png",
+      "w": 940,
+      "h": 147,
+      "px": 77.84,
+      "py": 73.5,
+      "scale": 1,
+      "group": "street_weapons",
+      "sourceBox": [
+        37,
+        697,
+        949,
+        816
+      ]
+    },
+    "weapon_rock": {
+      "file": "assets/l1-direction/weapon_rock.png",
+      "w": 373,
+      "h": 267,
+      "px": 186.5,
+      "py": 133.5,
+      "scale": 1,
+      "group": "street_weapons",
+      "sourceBox": [
+        1081,
+        608,
+        1426,
+        847
+      ]
+    },
+    "floor_grate": {
+      "file": "assets/l1-direction/floor_grate.png",
+      "w": 913,
+      "h": 300,
+      "px": 456.5,
+      "py": 286,
+      "scale": 1,
+      "group": "industrial_connections",
+      "sourceBox": [
+        27,
+        154,
+        912,
+        426
+      ]
+    },
+    "pipe_elbow": {
+      "file": "assets/l1-direction/pipe_elbow.png",
+      "w": 549,
+      "h": 492,
+      "px": 274.5,
+      "py": 478,
+      "scale": 1,
+      "group": "industrial_connections",
+      "sourceBox": [
+        972,
+        24,
+        1493,
+        488
+      ]
+    },
+    "pipe_tee": {
+      "file": "assets/l1-direction/pipe_tee.png",
+      "w": 803,
+      "h": 509,
+      "px": 401.5,
+      "py": 495,
+      "scale": 1,
+      "group": "industrial_connections",
+      "sourceBox": [
+        33,
+        516,
+        808,
+        997
+      ]
+    },
+    "brick_debris": {
+      "file": "assets/l1-direction/brick_debris.png",
+      "w": 718,
+      "h": 398,
+      "px": 359.0,
+      "py": 384,
+      "scale": 1,
+      "group": "industrial_connections",
+      "sourceBox": [
+        814,
+        608,
+        1504,
+        978
+      ]
+    },
+    "pipe_v_tile": {
+      "file": "assets/l1-direction/pipe_v_tile.png",
+      "w": 66,
+      "h": 400,
+      "px": 33,
+      "py": 0,
+      "scale": 1,
+      "group": "derived_existing_art",
+      "source": "assets/l1-definitive/pipe_v.png",
+      "sourceBox": [
+        31,
+        100,
+        97,
+        300
+      ]
+    }
+  },
+  "masters": [
+    {
+      "id": "wood_crate_states",
+      "sha256": "f743160a2593c671180986ad0b8bdc5b88796d0f48d7c452b7827ed2fa23f596",
+      "originalPreserved": true
+    },
+    {
+      "id": "metal_crate_states",
+      "sha256": "f802929de54c1929ee184d5bb6cb771c6ac101268e7d97289f14ceeae722b3c8",
+      "originalPreserved": true
+    },
+    {
+      "id": "street_weapons",
+      "sha256": "a4d9cf2acf3640031b6d3eac7143d1bbc19cb9440dffc38a09e3a6c94a7f7427",
+      "originalPreserved": true
+    },
+    {
+      "id": "industrial_connections",
+      "sha256": "ffbc6690d67bbc905795512e02159508cfc4802be7da1fe401eeb8774470e93d",
+      "originalPreserved": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,21 @@
+{
+  "vw2_1_actors_policia": "assets/vivid/2.0/escenas/vw2_1_actors_policia.png",
+  "vw2_1_actors_policia_f2": "assets/vivid/2.0/escenas/vw2_1_actors_policia_f2.png",
+  "vw2_1_actors_policia_f3": "assets/vivid/2.0/escenas/vw2_1_actors_policia_f3.png",
+  "vw2_1_actors_policia_f4": "assets/vivid/2.0/escenas/vw2_1_actors_policia_f4.png",
+  "vw2_1_actors_herido": "assets/vivid/2.0/escenas/vw2_1_actors_herido.png",
+  "vw2_1_actors_herido_f2": "assets/vivid/2.0/escenas/vw2_1_actors_herido_f2.png",
+  "vw2_1_actors_herido_f3": "assets/vivid/2.0/escenas/vw2_1_actors_herido_f3.png",
+  "vw2_1_actors_herido_f4": "assets/vivid/2.0/escenas/vw2_1_actors_herido_f4.png",
+  "vv1_heli_1": "assets/vivid/2.0/escenas/vv1_heli_1.png",
+  "vv1_heli_2": "assets/vivid/2.0/escenas/vv1_heli_2.png",
+  "vw2_1_architecture_residencial": "assets/vivid/2.0/escenas/vw2_1_architecture_residencial.png",
+  "vw2_1_objects_patrulla": "assets/vivid/2.0/escenas/vw2_1_objects_patrulla.png",
+  "vv1_shutter_frame": "assets/vivid/2.0/escenas/vv1_shutter_frame.png",
+  "vv1_shutter_panel": "assets/vivid/2.0/escenas/vv1_shutter_panel.png",
+  "vw2_2_architecture_torre": "assets/vivid/2.0/escenas/vw2_2_architecture_torre.png",
+  "vw2_3_destruction_relieve": "assets/vivid/2.0/escenas/vw2_3_destruction_relieve.png",
+  "vw2_4_architecture_torreta": "assets/vivid/2.0/escenas/vw2_4_architecture_torreta.png",
+  "vw2_5_objects_arca": "assets/vivid/2.0/escenas/vw2_5_objects_arca.png",
+  "vw2_6_architecture_puerta": "assets/vivid/2.0/escenas/vw2_6_architecture_puerta.png"
+}

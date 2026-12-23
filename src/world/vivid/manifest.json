@@ -1,0 +1,2966 @@
+{
+ "generated": "tools/vivid/run.mjs",
+ "scaleReference": {
+  "kibaHeight": 333.55
+ },
+ "assets": [
+  {
+   "id": "vv_npc_run_1",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    120,
+    230
+   ],
+   "pivot": [
+    60,
+    222
+   ],
+   "sf": 1,
+   "states": [
+    "carrera"
+   ],
+   "brief": "civil huyendo (fotograma 1/3), silueta oscura con luz de contorno",
+   "file": "assets/vivid/comunes/vv_npc_run_1.svg",
+   "bytes": 1788
+  },
+  {
+   "id": "vv_npc_run_2",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    120,
+    230
+   ],
+   "pivot": [
+    60,
+    222
+   ],
+   "sf": 1,
+   "states": [
+    "carrera"
+   ],
+   "brief": "civil huyendo (fotograma 2/3), silueta oscura con luz de contorno",
+   "file": "assets/vivid/comunes/vv_npc_run_2.svg",
+   "bytes": 1688
+  },
+  {
+   "id": "vv_npc_run_3",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    120,
+    230
+   ],
+   "pivot": [
+    60,
+    222
+   ],
+   "sf": 1,
+   "states": [
+    "carrera"
+   ],
+   "brief": "civil huyendo (fotograma 3/3), silueta oscura con luz de contorno",
+   "file": "assets/vivid/comunes/vv_npc_run_3.svg",
+   "bytes": 1724
+  },
+  {
+   "id": "vv_npc_cower",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    140,
+    230
+   ],
+   "pivot": [
+    70,
+    222
+   ],
+   "sf": 1,
+   "brief": "civil agazapado cubriéndose la cabeza",
+   "file": "assets/vivid/comunes/vv_npc_cower.svg",
+   "bytes": 409
+  },
+  {
+   "id": "vv_npc_down",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    220,
+    90
+   ],
+   "pivot": [
+    110,
+    84
+   ],
+   "sf": 1,
+   "brief": "civil abatido en el suelo (estilizado, sin gore)",
+   "file": "assets/vivid/comunes/vv_npc_down.svg",
+   "bytes": 330
+  },
+  {
+   "id": "vv_demon_run_1",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    210,
+    250
+   ],
+   "pivot": [
+    105,
+    244
+   ],
+   "sf": 1,
+   "states": [
+    "carrera"
+   ],
+   "brief": "demonio cazador de trasfondo (fotograma 1/2): encorvado, cuernos, ala plegada, ojos rojos",
+   "file": "assets/vivid/comunes/vv_demon_run_1.svg",
+   "bytes": 2220
+  },
+  {
+   "id": "vv_demon_run_2",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    210,
+    250
+   ],
+   "pivot": [
+    105,
+    244
+   ],
+   "sf": 1,
+   "states": [
+    "carrera"
+   ],
+   "brief": "demonio cazador de trasfondo (fotograma 2/2): encorvado, cuernos, ala plegada, ojos rojos",
+   "file": "assets/vivid/comunes/vv_demon_run_2.svg",
+   "bytes": 2244
+  },
+  {
+   "id": "vv_demon_strike",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    210,
+    250
+   ],
+   "pivot": [
+    105,
+    244
+   ],
+   "sf": 1,
+   "brief": "demonio cazador alzando las garras",
+   "file": "assets/vivid/comunes/vv_demon_strike.svg",
+   "bytes": 2220
+  },
+  {
+   "id": "vv_flyer_1",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    220,
+    120
+   ],
+   "pivot": [
+    110,
+    60
+   ],
+   "sf": 0.3,
+   "states": [
+    "aleteo"
+   ],
+   "brief": "silueta alada lejana (fotograma 1/2)",
+   "file": "assets/vivid/comunes/vv_flyer_1.svg",
+   "bytes": 398
+  },
+  {
+   "id": "vv_flyer_2",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    220,
+    120
+   ],
+   "pivot": [
+    110,
+    60
+   ],
+   "sf": 0.3,
+   "states": [
+    "aleteo"
+   ],
+   "brief": "silueta alada lejana (fotograma 2/2)",
+   "file": "assets/vivid/comunes/vv_flyer_2.svg",
+   "bytes": 405
+  },
+  {
+   "id": "vv_bird_1",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    64,
+    32
+   ],
+   "pivot": [
+    32,
+    16
+   ],
+   "sf": 0.25,
+   "states": [
+    "aleteo"
+   ],
+   "brief": "ave lejana (fotograma 1/2)",
+   "file": "assets/vivid/comunes/vv_bird_1.svg",
+   "bytes": 188
+  },
+  {
+   "id": "vv_bird_2",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    64,
+    32
+   ],
+   "pivot": [
+    32,
+    16
+   ],
+   "sf": 0.25,
+   "states": [
+    "aleteo"
+   ],
+   "brief": "ave lejana (fotograma 2/2)",
+   "file": "assets/vivid/comunes/vv_bird_2.svg",
+   "bytes": 191
+  },
+  {
+   "id": "vv_giant_far",
+   "family": "comunes",
+   "level": 0,
+   "layer": "far",
+   "canvas": [
+    520,
+    760
+   ],
+   "pivot": [
+    260,
+    760
+   ],
+   "sf": 0.18,
+   "states": [
+    "aparece",
+    "se desvanece"
+   ],
+   "brief": "silueta colosal ambigua en la lejanía (entidad): hombros, cabeza con cuernos/corona, sin rostro; se funde con la bruma",
+   "file": "assets/vivid/comunes/vv_giant_far.svg",
+   "bytes": 693
+  },
+  {
+   "id": "vv1_skyline_a",
+   "family": "n1-skyline",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    1400,
+    460
+   ],
+   "pivot": [
+    0,
+    460
+   ],
+   "sf": 0.22,
+   "brief": "perfil lejano de ciudad en crisis: torres, azoteas derrumbadas, antenas con baliza, ventanas encendidas al azar, incendios",
+   "file": "assets/vivid/n1-skyline/vv1_skyline_a.svg",
+   "bytes": 13718
+  },
+  {
+   "id": "vv1_skyline_b",
+   "family": "n1-skyline",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    1400,
+    460
+   ],
+   "pivot": [
+    0,
+    460
+   ],
+   "sf": 0.27,
+   "brief": "perfil lejano de ciudad en crisis: torres, azoteas derrumbadas, antenas con baliza, ventanas encendidas al azar, incendios",
+   "file": "assets/vivid/n1-skyline/vv1_skyline_b.svg",
+   "bytes": 11875
+  },
+  {
+   "id": "vv1_skyline_c",
+   "family": "n1-skyline",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    1400,
+    460
+   ],
+   "pivot": [
+    0,
+    460
+   ],
+   "sf": 0.32,
+   "brief": "perfil lejano de ciudad en crisis: torres, azoteas derrumbadas, antenas con baliza, ventanas encendidas al azar, incendios",
+   "file": "assets/vivid/n1-skyline/vv1_skyline_c.svg",
+   "bytes": 11942
+  },
+  {
+   "id": "vv1_smoke_column",
+   "family": "n1-skyline",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    420,
+    760
+   ],
+   "pivot": [
+    210,
+    760
+   ],
+   "sf": 0.25,
+   "states": [
+    "deriva"
+   ],
+   "brief": "columna de humo de incendio lejano: base anaranjada, se abre y oscurece al subir",
+   "file": "assets/vivid/n1-skyline/vv1_smoke_column.svg",
+   "bytes": 2228
+  },
+  {
+   "id": "vv1_lamp",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    130,
+    430
+   ],
+   "pivot": [
+    65,
+    426
+   ],
+   "sf": 1,
+   "states": [
+    "encendida",
+    "parpadeo",
+    "reventada"
+   ],
+   "brief": "farola urbana de hierro (1,25 H) con brazo curvo y globo de luz cálida",
+   "file": "assets/vivid/n1-calle/vv1_lamp.svg",
+   "bytes": 670
+  },
+  {
+   "id": "vv1_lamp_broken",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    130,
+    430
+   ],
+   "pivot": [
+    65,
+    426
+   ],
+   "sf": 1,
+   "brief": "la misma farola reventada: globo roto, brazo doblado, cables colgando",
+   "file": "assets/vivid/n1-calle/vv1_lamp_broken.svg",
+   "bytes": 674
+  },
+  {
+   "id": "vv1_manhole",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "edge",
+   "canvas": [
+    170,
+    50
+   ],
+   "pivot": [
+    85,
+    25
+   ],
+   "sf": 1,
+   "states": [
+    "quieta",
+    "vapor"
+   ],
+   "brief": "tapa de alcantarilla en perspectiva (respiradero del evento de vapor)",
+   "file": "assets/vivid/n1-calle/vv1_manhole.svg",
+   "bytes": 685
+  },
+  {
+   "id": "vv1_pipe_vent",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    150,
+    300
+   ],
+   "pivot": [
+    75,
+    296
+   ],
+   "sf": 1,
+   "states": [
+    "quieta",
+    "escape de vapor"
+   ],
+   "brief": "tubería de pared con válvula y codo (de ahí sale el vapor)",
+   "file": "assets/vivid/n1-calle/vv1_pipe_vent.svg",
+   "bytes": 685
+  },
+  {
+   "id": "vv1_barricade",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "edge",
+   "canvas": [
+    300,
+    130
+   ],
+   "pivot": [
+    150,
+    126
+   ],
+   "sf": 1,
+   "brief": "barricada policial volcada: vallas a rayas, conos y sacos",
+   "file": "assets/vivid/n1-calle/vv1_barricade.svg",
+   "bytes": 973
+  },
+  {
+   "id": "vv1_debris",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "edge",
+   "canvas": [
+    300,
+    130
+   ],
+   "pivot": [
+    150,
+    126
+   ],
+   "sf": 1,
+   "brief": "montón de escombros urbanos: bloques de hormigón facetados con varillas, ladrillos y papeles",
+   "file": "assets/vivid/n1-calle/vv1_debris.svg",
+   "bytes": 3545
+  },
+  {
+   "id": "vv1_fence",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    360,
+    240
+   ],
+   "pivot": [
+    180,
+    236
+   ],
+   "sf": 1,
+   "brief": "reja metálica rota (malla) con un panel caído",
+   "file": "assets/vivid/n1-calle/vv1_fence.svg",
+   "bytes": 2003
+  },
+  {
+   "id": "vv1_wires",
+   "family": "n1-calle",
+   "level": 1,
+   "layer": "fg",
+   "canvas": [
+    1100,
+    190
+   ],
+   "pivot": [
+    550,
+    0
+   ],
+   "sf": 1.3,
+   "brief": "cables eléctricos colgando entre fachadas (primer plano suave, arriba)",
+   "file": "assets/vivid/n1-calle/vv1_wires.svg",
+   "bytes": 410
+  },
+  {
+   "id": "vv1_siren",
+   "family": "n1-skyline",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    160,
+    80
+   ],
+   "pivot": [
+    80,
+    80
+   ],
+   "sf": 0.3,
+   "states": [
+    "rojo",
+    "azul"
+   ],
+   "brief": "resplandor de sirenas lejanas (alterna rojo/azul en runtime)",
+   "file": "assets/vivid/n1-skyline/vv1_siren.svg",
+   "bytes": 343
+  },
+  {
+   "id": "vv2_storm_a",
+   "family": "n2-cielo",
+   "level": 2,
+   "layer": "sky",
+   "canvas": [
+    1800,
+    360
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "sf": 0.06,
+   "states": [
+    "deriva"
+   ],
+   "brief": "banco de nubes de tormenta: vientre oscuro, crestas iluminadas por el relámpago",
+   "file": "assets/vivid/n2-cielo/vv2_storm_a.svg",
+   "bytes": 3801
+  },
+  {
+   "id": "vv2_storm_b",
+   "family": "n2-cielo",
+   "level": 2,
+   "layer": "sky",
+   "canvas": [
+    1800,
+    360
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "sf": 0.1,
+   "states": [
+    "deriva"
+   ],
+   "brief": "banco de nubes de tormenta: vientre oscuro, crestas iluminadas por el relámpago",
+   "file": "assets/vivid/n2-cielo/vv2_storm_b.svg",
+   "bytes": 3775
+  },
+  {
+   "id": "vv2_peaks_a",
+   "family": "n2-montana",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    1600,
+    420
+   ],
+   "pivot": [
+    0,
+    420
+   ],
+   "sf": 0.14,
+   "brief": "cordillera nevada lejana con crestas afiladas (se funde con la bruma de tormenta)",
+   "file": "assets/vivid/n2-montana/vv2_peaks_a.svg",
+   "bytes": 1343
+  },
+  {
+   "id": "vv2_peaks_b",
+   "family": "n2-montana",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    1600,
+    420
+   ],
+   "pivot": [
+    0,
+    420
+   ],
+   "sf": 0.2,
+   "brief": "cordillera nevada lejana con crestas afiladas (se funde con la bruma de tormenta)",
+   "file": "assets/vivid/n2-montana/vv2_peaks_b.svg",
+   "bytes": 1638
+  },
+  {
+   "id": "vv2_obelisk",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    180,
+    560
+   ],
+   "pivot": [
+    90,
+    556
+   ],
+   "sf": 0.92,
+   "states": [
+    "intacto",
+    "partido"
+   ],
+   "brief": "obelisco rúnico de piedra (1,6 H) con runas azules; el rayo lo parte",
+   "file": "assets/vivid/n2-ruina/vv2_obelisk.svg",
+   "bytes": 1306
+  },
+  {
+   "id": "vv2_obelisk_broken",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    180,
+    560
+   ],
+   "pivot": [
+    90,
+    556
+   ],
+   "sf": 0.92,
+   "brief": "obelisco tras el rayo: muñón humeante con bordes incandescentes",
+   "file": "assets/vivid/n2-ruina/vv2_obelisk_broken.svg",
+   "bytes": 614
+  },
+  {
+   "id": "vv2_warrior_statue",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    260,
+    600
+   ],
+   "pivot": [
+    130,
+    596
+   ],
+   "sf": 0.92,
+   "states": [
+    "intacta",
+    "destrozada"
+   ],
+   "brief": "estatua nórdica de guerrero con hacha y escudo (1,7 H) sobre pedestal rúnico",
+   "file": "assets/vivid/n2-ruina/vv2_warrior_statue.svg",
+   "bytes": 1079
+  },
+  {
+   "id": "vv2_warrior_broken",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    260,
+    600
+   ],
+   "pivot": [
+    130,
+    596
+   ],
+   "sf": 0.92,
+   "brief": "la estatua tras el rayo: piernas y pedestal, torso arrancado, bordes chamuscados",
+   "file": "assets/vivid/n2-ruina/vv2_warrior_broken.svg",
+   "bytes": 621
+  },
+  {
+   "id": "vv2_dead_tree",
+   "family": "n2-bosque",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    420,
+    560
+   ],
+   "pivot": [
+    210,
+    556
+   ],
+   "sf": 0.95,
+   "states": [
+    "quieto",
+    "sacudido",
+    "fulminado"
+   ],
+   "brief": "árbol muerto retorcido por el viento, ramas como garras, escarcha en la corteza",
+   "file": "assets/vivid/n2-bosque/vv2_dead_tree.svg",
+   "bytes": 5522
+  },
+  {
+   "id": "vv2_runestone",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "edge",
+   "canvas": [
+    150,
+    250
+   ],
+   "pivot": [
+    75,
+    246
+   ],
+   "sf": 1,
+   "states": [
+    "apagada",
+    "resuena"
+   ],
+   "brief": "piedra rúnica tallada a la altura de la rodilla-pecho, runas que se encienden con el trueno",
+   "file": "assets/vivid/n2-ruina/vv2_runestone.svg",
+   "bytes": 595
+  },
+  {
+   "id": "vv2_runes_glow",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "edge",
+   "canvas": [
+    150,
+    250
+   ],
+   "pivot": [
+    75,
+    246
+   ],
+   "sf": 1,
+   "brief": "capa de brillo de las runas (se superpone a la piedra al resonar)",
+   "file": "assets/vivid/n2-ruina/vv2_runes_glow.svg",
+   "bytes": 383
+  },
+  {
+   "id": "vv2_rocks",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "edge",
+   "canvas": [
+    280,
+    150
+   ],
+   "pivot": [
+    140,
+    144
+   ],
+   "sf": 1,
+   "brief": "grupo de peñascos facetados con capa de nieve en la cara superior y grietas",
+   "file": "assets/vivid/n2-ruina/vv2_rocks.svg",
+   "bytes": 2524
+  },
+  {
+   "id": "vv2_altar",
+   "family": "n2-ruina",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    300,
+    220
+   ],
+   "pivot": [
+    150,
+    216
+   ],
+   "sf": 1,
+   "states": [
+    "apagado",
+    "ardiendo"
+   ],
+   "brief": "altar de piedra con cuernos y cuenco de ofrendas (el fuego lo pone el runtime)",
+   "file": "assets/vivid/n2-ruina/vv2_altar.svg",
+   "bytes": 774
+  },
+  {
+   "id": "vv2_banner",
+   "family": "n2-bosque",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    160,
+    460
+   ],
+   "pivot": [
+    40,
+    456
+   ],
+   "sf": 1,
+   "states": [
+    "ondea"
+   ],
+   "brief": "estandarte nórdico hecho jirones en un mástil (ondea con la ráfaga)",
+   "file": "assets/vivid/n2-bosque/vv2_banner.svg",
+   "bytes": 391
+  },
+  {
+   "id": "vv3_clouds_a",
+   "family": "n3-cielo",
+   "level": 3,
+   "layer": "sky",
+   "canvas": [
+    1800,
+    320
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "sf": 0.05,
+   "states": [
+    "deriva"
+   ],
+   "brief": "nubes doradas de atardecer divino, cumulus monumentales con borde de luz",
+   "file": "assets/vivid/n3-cielo/vv3_clouds_a.svg",
+   "bytes": 3360
+  },
+  {
+   "id": "vv3_clouds_b",
+   "family": "n3-cielo",
+   "level": 3,
+   "layer": "sky",
+   "canvas": [
+    1800,
+    320
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "sf": 0.09,
+   "states": [
+    "deriva"
+   ],
+   "brief": "nubes doradas de atardecer divino, cumulus monumentales con borde de luz",
+   "file": "assets/vivid/n3-cielo/vv3_clouds_b.svg",
+   "bytes": 3376
+  },
+  {
+   "id": "vv3_floating_temple_a",
+   "family": "n3-lejano",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    560,
+    520
+   ],
+   "pivot": [
+    280,
+    260
+   ],
+   "sf": 0.16,
+   "states": [
+    "flota"
+   ],
+   "brief": "isla flotante con templo griego en ruinas, raíz de roca colgante, cascadas que se deshacen en niebla",
+   "file": "assets/vivid/n3-lejano/vv3_floating_temple_a.svg",
+   "bytes": 1173
+  },
+  {
+   "id": "vv3_floating_temple_b",
+   "family": "n3-lejano",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    560,
+    520
+   ],
+   "pivot": [
+    280,
+    260
+   ],
+   "sf": 0.22,
+   "states": [
+    "flota"
+   ],
+   "brief": "isla flotante con templo griego en ruinas, raíz de roca colgante, cascadas que se deshacen en niebla",
+   "file": "assets/vivid/n3-lejano/vv3_floating_temple_b.svg",
+   "bytes": 1175
+  },
+  {
+   "id": "vv3_colonnade_far",
+   "family": "n3-lejano",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    1500,
+    360
+   ],
+   "pivot": [
+    0,
+    360
+   ],
+   "sf": 0.26,
+   "brief": "columnata lejana interminable, tramos caídos, frontones partidos (bruma dorada)",
+   "file": "assets/vivid/n3-lejano/vv3_colonnade_far.svg",
+   "bytes": 2675
+  },
+  {
+   "id": "vv3_column_broken",
+   "family": "n3-ruina",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    170,
+    460
+   ],
+   "pivot": [
+    85,
+    456
+   ],
+   "sf": 1,
+   "states": [
+    "entera",
+    "se agrieta"
+   ],
+   "brief": "columna jónica partida (1,4 H): fuste estriado, rotura en diagonal, capitel caído",
+   "file": "assets/vivid/n3-ruina/vv3_column_broken.svg",
+   "bytes": 1376
+  },
+  {
+   "id": "vv3_column_cracks",
+   "family": "n3-ruina",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    170,
+    460
+   ],
+   "pivot": [
+    85,
+    456
+   ],
+   "sf": 1,
+   "brief": "grietas doradas que se encienden sobre la columna (capa de evento)",
+   "file": "assets/vivid/n3-ruina/vv3_column_cracks.svg",
+   "bytes": 343
+  },
+  {
+   "id": "vv3_statue_headless",
+   "family": "n3-ruina",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    240,
+    520
+   ],
+   "pivot": [
+    120,
+    516
+   ],
+   "sf": 1,
+   "states": [
+    "entera",
+    "pierde un brazo"
+   ],
+   "brief": "estatua divina sin cabeza en contrapposto, túnica de pliegues, sobre pedestal",
+   "file": "assets/vivid/n3-ruina/vv3_statue_headless.svg",
+   "bytes": 1427
+  },
+  {
+   "id": "vv3_fallen_head",
+   "family": "n3-ruina",
+   "level": 3,
+   "layer": "edge",
+   "canvas": [
+    240,
+    150
+   ],
+   "pivot": [
+    120,
+    146
+   ],
+   "sf": 1,
+   "brief": "cabeza colosal de una estatua caída, tumbada sobre la nuca: el perfil (frente, nariz, labios, barbilla) mira al cielo; laurel roto, grieta, musgo",
+   "file": "assets/vivid/n3-ruina/vv3_fallen_head.svg",
+   "bytes": 1545
+  },
+  {
+   "id": "vv3_steps",
+   "family": "n3-ruina",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    460,
+    180
+   ],
+   "pivot": [
+    230,
+    176
+   ],
+   "sf": 1,
+   "brief": "escalinata de mármol rota que no lleva a ningún sitio: huellas iluminadas, tabicas en sombra, peldaño partido",
+   "file": "assets/vivid/n3-ruina/vv3_steps.svg",
+   "bytes": 3959
+  },
+  {
+   "id": "vv3_relief",
+   "family": "n3-ruina",
+   "level": 3,
+   "layer": "edge",
+   "canvas": [
+    280,
+    180
+   ],
+   "pivot": [
+    140,
+    176
+   ],
+   "sf": 1,
+   "brief": "losa con relieve de una batalla de dioses, caída e inclinada",
+   "file": "assets/vivid/n3-ruina/vv3_relief.svg",
+   "bytes": 510
+  },
+  {
+   "id": "vv3_gate",
+   "family": "n3-lejano",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    560,
+    640
+   ],
+   "pivot": [
+    280,
+    636
+   ],
+   "sf": 0.9,
+   "brief": "puerta monumental divina partida: jambas con relieves, dintel quebrado, luz dorada tras el vano",
+   "file": "assets/vivid/n3-lejano/vv3_gate.svg",
+   "bytes": 919
+  },
+  {
+   "id": "vv4_volcano_a",
+   "family": "n4-lejano",
+   "level": 4,
+   "layer": "far",
+   "canvas": [
+    1200,
+    520
+   ],
+   "pivot": [
+    0,
+    520
+   ],
+   "sf": 0.14,
+   "states": [
+    "latente",
+    "erupción"
+   ],
+   "brief": "volcán infernal lejano con ríos de magma y cráter incandescente",
+   "file": "assets/vivid/n4-lejano/vv4_volcano_a.svg",
+   "bytes": 1156
+  },
+  {
+   "id": "vv4_volcano_b",
+   "family": "n4-lejano",
+   "level": 4,
+   "layer": "far",
+   "canvas": [
+    1200,
+    520
+   ],
+   "pivot": [
+    0,
+    520
+   ],
+   "sf": 0.21000000000000002,
+   "states": [
+    "latente",
+    "erupción"
+   ],
+   "brief": "volcán infernal lejano con ríos de magma y cráter incandescente",
+   "file": "assets/vivid/n4-lejano/vv4_volcano_b.svg",
+   "bytes": 1156
+  },
+  {
+   "id": "vv4_spires",
+   "family": "n4-lejano",
+   "level": 4,
+   "layer": "far",
+   "canvas": [
+    1500,
+    460
+   ],
+   "pivot": [
+    0,
+    460
+   ],
+   "sf": 0.24,
+   "brief": "ciudadela infernal lejana: agujas curvas, puentes rotos, ventanas como brasas",
+   "file": "assets/vivid/n4-lejano/vv4_spires.svg",
+   "bytes": 5949
+  },
+  {
+   "id": "vv4_chains",
+   "family": "n4-infierno",
+   "level": 4,
+   "layer": "fg",
+   "canvas": [
+    220,
+    420
+   ],
+   "pivot": [
+    110,
+    0
+   ],
+   "sf": 1.25,
+   "states": [
+    "cuelga",
+    "se tensa"
+   ],
+   "brief": "cadenas colgantes con gancho (primer plano suave, arriba)",
+   "file": "assets/vivid/n4-infierno/vv4_chains.svg",
+   "bytes": 1979
+  },
+  {
+   "id": "vv4_brazier",
+   "family": "n4-infierno",
+   "level": 4,
+   "layer": "edge",
+   "canvas": [
+    120,
+    200
+   ],
+   "pivot": [
+    60,
+    196
+   ],
+   "sf": 1,
+   "states": [
+    "arde"
+   ],
+   "brief": "brasero de hierro con patas de garra (el fuego lo anima el runtime)",
+   "file": "assets/vivid/n4-infierno/vv4_brazier.svg",
+   "bytes": 589
+  },
+  {
+   "id": "vv4_demon_head",
+   "family": "n4-infierno",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    340,
+    380
+   ],
+   "pivot": [
+    170,
+    376
+   ],
+   "sf": 0.95,
+   "states": [
+    "dormida",
+    "ojos encendidos"
+   ],
+   "brief": "cabeza de demonio esculpida en roca volcánica, cuernos, boca abierta con humo; los ojos laten",
+   "file": "assets/vivid/n4-infierno/vv4_demon_head.svg",
+   "bytes": 1009
+  },
+  {
+   "id": "vv4_demon_eyes",
+   "family": "n4-infierno",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    340,
+    380
+   ],
+   "pivot": [
+    170,
+    376
+   ],
+   "sf": 0.95,
+   "brief": "capa de brillo de los ojos de la cabeza infernal (pulso)",
+   "file": "assets/vivid/n4-infierno/vv4_demon_eyes.svg",
+   "bytes": 429
+  },
+  {
+   "id": "vv4_pillar",
+   "family": "n4-infierno",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    180,
+    520
+   ],
+   "pivot": [
+    90,
+    516
+   ],
+   "sf": 1,
+   "brief": "pilar de obsidiana tallado con rostros de condenados y grietas de magma",
+   "file": "assets/vivid/n4-infierno/vv4_pillar.svg",
+   "bytes": 2679
+  },
+  {
+   "id": "vv4_bones",
+   "family": "n4-infierno",
+   "level": 4,
+   "layer": "edge",
+   "canvas": [
+    260,
+    120
+   ],
+   "pivot": [
+    130,
+    116
+   ],
+   "sf": 1,
+   "brief": "montón de huesos y cráneos estilizados, ennegrecidos por la ceniza",
+   "file": "assets/vivid/n4-infierno/vv4_bones.svg",
+   "bytes": 1498
+  },
+  {
+   "id": "vv4_gate",
+   "family": "n4-infierno",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    520,
+    620
+   ],
+   "pivot": [
+    260,
+    616
+   ],
+   "sf": 0.9,
+   "states": [
+    "cerrada",
+    "brasas"
+   ],
+   "brief": "puerta infernal de hierro y hueso con aldabas de calavera y resplandor por la rendija",
+   "file": "assets/vivid/n4-infierno/vv4_gate.svg",
+   "bytes": 1170
+  },
+  {
+   "id": "vv5_nebula",
+   "family": "n5-cielo",
+   "level": 5,
+   "layer": "sky",
+   "canvas": [
+    1800,
+    420
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "sf": 0.05,
+   "states": [
+    "deriva"
+   ],
+   "brief": "nebulosa violeta y nácar: velos que se pliegan, estrellas mortecinas",
+   "file": "assets/vivid/n5-cielo/vv5_nebula.svg",
+   "bytes": 7032
+  },
+  {
+   "id": "vv5_island_a",
+   "family": "n5-lejano",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    460,
+    420
+   ],
+   "pivot": [
+    230,
+    210
+   ],
+   "sf": 0.12,
+   "states": [
+    "flota",
+    "gira"
+   ],
+   "brief": "fragmento de mundo a la deriva: ruina invertida, escalera que sube a la nada, raíz de cristal",
+   "file": "assets/vivid/n5-lejano/vv5_island_a.svg",
+   "bytes": 991
+  },
+  {
+   "id": "vv5_island_b",
+   "family": "n5-lejano",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    460,
+    420
+   ],
+   "pivot": [
+    230,
+    210
+   ],
+   "sf": 0.18,
+   "states": [
+    "flota",
+    "gira"
+   ],
+   "brief": "fragmento de mundo a la deriva: ruina invertida, escalera que sube a la nada, raíz de cristal",
+   "file": "assets/vivid/n5-lejano/vv5_island_b.svg",
+   "bytes": 1251
+  },
+  {
+   "id": "vv5_island_c",
+   "family": "n5-lejano",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    460,
+    420
+   ],
+   "pivot": [
+    230,
+    210
+   ],
+   "sf": 0.24,
+   "states": [
+    "flota",
+    "gira"
+   ],
+   "brief": "fragmento de mundo a la deriva: ruina invertida, escalera que sube a la nada, raíz de cristal",
+   "file": "assets/vivid/n5-lejano/vv5_island_c.svg",
+   "bytes": 980
+  },
+  {
+   "id": "vv5_arch",
+   "family": "n5-lejano",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    620,
+    640
+   ],
+   "pivot": [
+    310,
+    640
+   ],
+   "sf": 0.3,
+   "brief": "arco imposible: dos medias arcadas que no coinciden y se cierran en perspectiva contradictoria",
+   "file": "assets/vivid/n5-lejano/vv5_arch.svg",
+   "bytes": 658
+  },
+  {
+   "id": "vv5_shard",
+   "family": "n5-vacio",
+   "level": 5,
+   "layer": "mid",
+   "canvas": [
+    120,
+    160
+   ],
+   "pivot": [
+    60,
+    80
+   ],
+   "sf": 0.85,
+   "states": [
+    "flota",
+    "se recompone"
+   ],
+   "brief": "esquirla geométrica flotante (cristal opalino con arista luminosa)",
+   "file": "assets/vivid/n5-vacio/vv5_shard.svg",
+   "bytes": 480
+  },
+  {
+   "id": "vv5_monolith",
+   "family": "n5-vacio",
+   "level": 5,
+   "layer": "mid",
+   "canvas": [
+    160,
+    440
+   ],
+   "pivot": [
+    80,
+    400
+   ],
+   "sf": 0.95,
+   "states": [
+    "suspendido"
+   ],
+   "brief": "monolito suspendido a un palmo del suelo, inscrito con anillos concéntricos",
+   "file": "assets/vivid/n5-vacio/vv5_monolith.svg",
+   "bytes": 739
+  },
+  {
+   "id": "vv5_slab",
+   "family": "n5-vacio",
+   "level": 5,
+   "layer": "mid",
+   "canvas": [
+    400,
+    140
+   ],
+   "pivot": [
+    200,
+    70
+   ],
+   "sf": 0.8,
+   "states": [
+    "flota"
+   ],
+   "brief": "plataforma de mármol rota a la deriva con borde fracturado",
+   "file": "assets/vivid/n5-vacio/vv5_slab.svg",
+   "bytes": 478
+  },
+  {
+   "id": "vv6_fracture",
+   "family": "n6-cielo",
+   "level": 6,
+   "layer": "sky",
+   "canvas": [
+    1600,
+    600
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "sf": 0.08,
+   "states": [
+    "latente",
+    "se abre"
+   ],
+   "brief": "red de fracturas en el cielo: grietas de realidad con borde de luz blanca y violeta",
+   "file": "assets/vivid/n6-cielo/vv6_fracture.svg",
+   "bytes": 9952
+  },
+  {
+   "id": "vv6_chunk_a",
+   "family": "n6-lejano",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    480,
+    460
+   ],
+   "pivot": [
+    240,
+    230
+   ],
+   "sf": 0.15,
+   "states": [
+    "flota"
+   ],
+   "brief": "pedazo de la ciudad de ceniza arrancado (edificio con ventanas) flotando en el vacío del Origen",
+   "file": "assets/vivid/n6-lejano/vv6_chunk_a.svg",
+   "bytes": 2723
+  },
+  {
+   "id": "vv6_chunk_b",
+   "family": "n6-lejano",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    480,
+    460
+   ],
+   "pivot": [
+    240,
+    230
+   ],
+   "sf": 0.21,
+   "states": [
+    "flota"
+   ],
+   "brief": "pedazo de montaña nevada con runas flotando en el vacío del Origen",
+   "file": "assets/vivid/n6-lejano/vv6_chunk_b.svg",
+   "bytes": 768
+  },
+  {
+   "id": "vv6_chunk_c",
+   "family": "n6-lejano",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    480,
+    460
+   ],
+   "pivot": [
+    240,
+    230
+   ],
+   "sf": 0.27,
+   "states": [
+    "flota"
+   ],
+   "brief": "pedazo de templo de mármol flotando en el vacío del Origen",
+   "file": "assets/vivid/n6-lejano/vv6_chunk_c.svg",
+   "bytes": 715
+  },
+  {
+   "id": "vv6_sigil",
+   "family": "n6-lejano",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    460,
+    460
+   ],
+   "pivot": [
+    230,
+    230
+   ],
+   "sf": 0.2,
+   "states": [
+    "latente",
+    "pulsa"
+   ],
+   "brief": "sello del Origen roto: círculo de cinco runas (una por mundo) partido en dos",
+   "file": "assets/vivid/n6-lejano/vv6_sigil.svg",
+   "bytes": 854
+  },
+  {
+   "id": "vv6_block",
+   "family": "n6-origen",
+   "level": 6,
+   "layer": "mid",
+   "canvas": [
+    180,
+    160
+   ],
+   "pivot": [
+    90,
+    80
+   ],
+   "sf": 0.88,
+   "states": [
+    "suspendido",
+    "deriva"
+   ],
+   "brief": "bloque de piedra suspendido con una cara de otro mundo (asfalto, hielo, mármol o magma)",
+   "file": "assets/vivid/n6-origen/vv6_block.svg",
+   "bytes": 505
+  },
+  {
+   "id": "vv6_obelisk_split",
+   "family": "n6-origen",
+   "level": 6,
+   "layer": "mid",
+   "canvas": [
+    240,
+    560
+   ],
+   "pivot": [
+    120,
+    556
+   ],
+   "sf": 0.95,
+   "brief": "obelisco partido verticalmente: las dos mitades se separan y entre ellas late el vacío",
+   "file": "assets/vivid/n6-origen/vv6_obelisk_split.svg",
+   "bytes": 795
+  },
+  {
+   "id": "vv6_rubble",
+   "family": "n6-origen",
+   "level": 6,
+   "layer": "edge",
+   "canvas": [
+    300,
+    120
+   ],
+   "pivot": [
+    150,
+    116
+   ],
+   "sf": 1,
+   "brief": "escombros mezclados de los cinco mundos: hormigón, hielo, mármol, obsidiana y cristal",
+   "file": "assets/vivid/n6-origen/vv6_rubble.svg",
+   "bytes": 1441
+  },
+  {
+   "id": "vv_water_strip",
+   "family": "comunes",
+   "level": 0,
+   "layer": "mid",
+   "canvas": [
+    80,
+    256
+   ],
+   "pivot": [
+    40,
+    0
+   ],
+   "sf": 1,
+   "states": [
+    "fluye"
+   ],
+   "brief": "tira de agua que cae (tile vertical sin costura) para cascadas: se desplaza en runtime",
+   "file": "assets/vivid/comunes/vv_water_strip.svg",
+   "bytes": 4486
+  },
+  {
+   "id": "vv_demon_drag",
+   "family": "comunes",
+   "level": 0,
+   "layer": "actor",
+   "canvas": [
+    230,
+    250
+   ],
+   "pivot": [
+    115,
+    244
+   ],
+   "sf": 1,
+   "brief": "demonio arrastrando a una víctima por el tobillo, de espaldas a su avance (camina hacia atrás)",
+   "file": "assets/vivid/comunes/vv_demon_drag.svg",
+   "bytes": 2235
+  },
+  {
+   "id": "vv1_heli_1",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "actor",
+   "canvas": [
+    300,
+    120
+   ],
+   "pivot": [
+    150,
+    60
+   ],
+   "sf": 0.35,
+   "states": [
+    "rotor"
+   ],
+   "brief": "helicóptero militar/policial cruzando el cielo (fotograma de rotor 1/2); el foco lo dibuja el runtime",
+   "file": "assets/vivid/n1-historia/vv1_heli_1.svg",
+   "bytes": 681
+  },
+  {
+   "id": "vv1_heli_2",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "actor",
+   "canvas": [
+    300,
+    120
+   ],
+   "pivot": [
+    150,
+    60
+   ],
+   "sf": 0.35,
+   "states": [
+    "rotor"
+   ],
+   "brief": "helicóptero militar/policial cruzando el cielo (fotograma de rotor 2/2); el foco lo dibuja el runtime",
+   "file": "assets/vivid/n1-historia/vv1_heli_2.svg",
+   "bytes": 699
+  },
+  {
+   "id": "vv1_ambulance",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    440,
+    220
+   ],
+   "pivot": [
+    220,
+    214
+   ],
+   "sf": 1,
+   "states": [
+    "abandonada",
+    "baliza"
+   ],
+   "brief": "ambulancia abandonada empotrada, puertas traseras abiertas, cruz roja, baliza que aún gira",
+   "file": "assets/vivid/n1-historia/vv1_ambulance.svg",
+   "bytes": 1517
+  },
+  {
+   "id": "vv1_crash",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    520,
+    240
+   ],
+   "pivot": [
+    260,
+    234
+   ],
+   "sf": 1,
+   "brief": "choque múltiple: un coche volcado sobre otro, capó humeante, cristales en el suelo",
+   "file": "assets/vivid/n1-historia/vv1_crash.svg",
+   "bytes": 1087
+  },
+  {
+   "id": "vv1_shutter_frame",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    340,
+    360
+   ],
+   "pivot": [
+    170,
+    356
+   ],
+   "sf": 1,
+   "brief": "boca de local con marco de persiana metálica y rótulo roto (los civiles la cierran: la hoja es otra pieza)",
+   "file": "assets/vivid/n1-historia/vv1_shutter_frame.svg",
+   "bytes": 752
+  },
+  {
+   "id": "vv1_shutter_panel",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "mid",
+   "canvas": [
+    290,
+    290
+   ],
+   "pivot": [
+    145,
+    0
+   ],
+   "sf": 1,
+   "states": [
+    "subida",
+    "bajando",
+    "cerrada"
+   ],
+   "brief": "hoja de persiana ondulada (se despliega en vertical: escala Y en runtime)",
+   "file": "assets/vivid/n1-historia/vv1_shutter_panel.svg",
+   "bytes": 2726
+  },
+  {
+   "id": "vv1_roof_fight_1",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "actor",
+   "canvas": [
+    180,
+    140
+   ],
+   "pivot": [
+    90,
+    136
+   ],
+   "sf": 0.3,
+   "states": [
+    "choque"
+   ],
+   "brief": "siluetas luchando en una azotea lejana (fotograma 1/2): una figura con espada contra un demonio alado",
+   "file": "assets/vivid/n1-historia/vv1_roof_fight_1.svg",
+   "bytes": 3959
+  },
+  {
+   "id": "vv1_roof_fight_2",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "actor",
+   "canvas": [
+    180,
+    140
+   ],
+   "pivot": [
+    90,
+    136
+   ],
+   "sf": 0.3,
+   "states": [
+    "choque"
+   ],
+   "brief": "siluetas luchando en una azotea lejana (fotograma 2/2): una figura con espada contra un demonio alado",
+   "file": "assets/vivid/n1-historia/vv1_roof_fight_2.svg",
+   "bytes": 3966
+  },
+  {
+   "id": "vv1_bridge_broken",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    1400,
+    420
+   ],
+   "pivot": [
+    0,
+    420
+   ],
+   "sf": 0.24,
+   "brief": "viaducto urbano lejano con un vano derrumbado: tramo colgando, pilares partidos, coches varados",
+   "file": "assets/vivid/n1-historia/vv1_bridge_broken.svg",
+   "bytes": 4664
+  },
+  {
+   "id": "vv1_train",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    1300,
+    300
+   ],
+   "pivot": [
+    0,
+    300
+   ],
+   "sf": 0.27,
+   "brief": "tren descarrilado al fondo: vagones volcados en zigzag sobre un terraplén, uno ardiendo",
+   "file": "assets/vivid/n1-historia/vv1_train.svg",
+   "bytes": 3071
+  },
+  {
+   "id": "vv1_tower",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    320,
+    560
+   ],
+   "pivot": [
+    160,
+    560
+   ],
+   "sf": 0.26,
+   "states": [
+    "intacta",
+    "ardiendo",
+    "calcinada"
+   ],
+   "brief": "torre de oficinas lejana con ventanas; el incendio la consume según avanza la invasión (capa de llamas aparte)",
+   "file": "assets/vivid/n1-historia/vv1_tower.svg",
+   "bytes": 17248
+  },
+  {
+   "id": "vv1_tower_flames",
+   "family": "n1-historia",
+   "level": 1,
+   "layer": "far",
+   "canvas": [
+    320,
+    560
+   ],
+   "pivot": [
+    160,
+    560
+   ],
+   "sf": 0.26,
+   "brief": "capa de llamas y ventanas incendiadas de la torre (su opacidad crece con el progreso)",
+   "file": "assets/vivid/n1-historia/vv1_tower_flames.svg",
+   "bytes": 2147
+  },
+  {
+   "id": "vv2_peaks_c",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    1600,
+    520
+   ],
+   "pivot": [
+    0,
+    520
+   ],
+   "sf": 0.1,
+   "brief": "cordillera muy lejana de agujas altísimas (otra silueta: más vertical y fina que las demás)",
+   "file": "assets/vivid/n2-historia/vv2_peaks_c.svg",
+   "bytes": 1776
+  },
+  {
+   "id": "vv2_mesa",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    1600,
+    380
+   ],
+   "pivot": [
+    0,
+    380
+   ],
+   "sf": 0.2,
+   "brief": "mesetas glaciares de cima plana con lenguas de hielo (forma distinta a los picos)",
+   "file": "assets/vivid/n2-historia/vv2_mesa.svg",
+   "bytes": 440
+  },
+  {
+   "id": "vv2_tornado",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    360,
+    700
+   ],
+   "pivot": [
+    180,
+    700
+   ],
+   "sf": 0.15,
+   "states": [
+    "gira"
+   ],
+   "brief": "tornado en el horizonte: embudo de nube oscura con polvo y restos en la base",
+   "file": "assets/vivid/n2-historia/vv2_tornado.svg",
+   "bytes": 1538
+  },
+  {
+   "id": "vv2_cliff_fall",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    420,
+    560
+   ],
+   "pivot": [
+    210,
+    556
+   ],
+   "sf": 0.9,
+   "states": [
+    "agitada"
+   ],
+   "brief": "acantilado con cascada (el agua es un tile que fluye y se agita con el viento) y poza helada",
+   "file": "assets/vivid/n2-historia/vv2_cliff_fall.svg",
+   "bytes": 580
+  },
+  {
+   "id": "vv2_giant_1",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    380,
+    660
+   ],
+   "pivot": [
+    190,
+    656
+   ],
+   "sf": 0.16,
+   "states": [
+    "camina"
+   ],
+   "brief": "gigante de escarcha caminando entre las montañas (fotograma 1/2): silueta con garrote de pino y barba de hielo",
+   "file": "assets/vivid/n2-historia/vv2_giant_1.svg",
+   "bytes": 1334
+  },
+  {
+   "id": "vv2_giant_2",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    380,
+    660
+   ],
+   "pivot": [
+    190,
+    656
+   ],
+   "sf": 0.16,
+   "states": [
+    "camina"
+   ],
+   "brief": "gigante de escarcha caminando entre las montañas (fotograma 2/2): silueta con garrote de pino y barba de hielo",
+   "file": "assets/vivid/n2-historia/vv2_giant_2.svg",
+   "bytes": 1328
+  },
+  {
+   "id": "vv2_tree_split",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    420,
+    560
+   ],
+   "pivot": [
+    210,
+    556
+   ],
+   "sf": 0.95,
+   "brief": "el árbol muerto tras el rayo: tronco abierto en dos, brasas azules en la herida, rama caída",
+   "file": "assets/vivid/n2-historia/vv2_tree_split.svg",
+   "bytes": 563
+  },
+  {
+   "id": "vv2_gorge",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    1200,
+    520
+   ],
+   "pivot": [
+    600,
+    520
+   ],
+   "sf": 0.3,
+   "brief": "garganta entre dos peñas nevadas (soporte del puente colgante)",
+   "file": "assets/vivid/n2-historia/vv2_gorge.svg",
+   "bytes": 489
+  },
+  {
+   "id": "vv2_rope_bridge",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "far",
+   "canvas": [
+    560,
+    140
+   ],
+   "pivot": [
+    280,
+    10
+   ],
+   "sf": 0.3,
+   "states": [
+    "se balancea"
+   ],
+   "brief": "puente colgante de tablas y cuerda que la tormenta zarandea (cuelga de su centro superior)",
+   "file": "assets/vivid/n2-historia/vv2_rope_bridge.svg",
+   "bytes": 3560
+  },
+  {
+   "id": "vv2_temple",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "mid",
+   "canvas": [
+    720,
+    540
+   ],
+   "pivot": [
+    360,
+    536
+   ],
+   "sf": 0.85,
+   "brief": "templo nórdico abandonado: iglesia de madera escalonada con cabezas de dragón, tejado hundido y nieve",
+   "file": "assets/vivid/n2-historia/vv2_temple.svg",
+   "bytes": 2587
+  },
+  {
+   "id": "vv2_boulder",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "actor",
+   "canvas": [
+    140,
+    120
+   ],
+   "pivot": [
+    70,
+    60
+   ],
+   "sf": 0.3,
+   "brief": "roca que se desprende del acantilado y rueda",
+   "file": "assets/vivid/n2-historia/vv2_boulder.svg",
+   "bytes": 889
+  },
+  {
+   "id": "vv2_aurora",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "sky",
+   "canvas": [
+    1800,
+    320
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "sf": 0.04,
+   "states": [
+    "ondula"
+   ],
+   "brief": "aurora boreal entre las nubes: cortinas verde-turquesa con bordes violetas",
+   "file": "assets/vivid/n2-historia/vv2_aurora.svg",
+   "bytes": 1572
+  },
+  {
+   "id": "vv2_snow_slide",
+   "family": "n2-historia",
+   "level": 2,
+   "layer": "actor",
+   "canvas": [
+    520,
+    300
+   ],
+   "pivot": [
+    260,
+    150
+   ],
+   "sf": 0.16,
+   "brief": "avalancha lejana: nube de nieve que baja por una ladera",
+   "file": "assets/vivid/n2-historia/vv2_snow_slide.svg",
+   "bytes": 2094
+  },
+  {
+   "id": "vv3_tmpl_base",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    620,
+    110
+   ],
+   "pivot": [
+    310,
+    110
+   ],
+   "sf": 0.2,
+   "brief": "templo lejano (pieza 1/3): estilóbato escalonado",
+   "file": "assets/vivid/n3-historia/vv3_tmpl_base.svg",
+   "bytes": 327
+  },
+  {
+   "id": "vv3_tmpl_col",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    60,
+    320
+   ],
+   "pivot": [
+    30,
+    320
+   ],
+   "sf": 0.2,
+   "brief": "templo lejano (pieza 2/3): columna estriada",
+   "file": "assets/vivid/n3-historia/vv3_tmpl_col.svg",
+   "bytes": 517
+  },
+  {
+   "id": "vv3_tmpl_roof",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    660,
+    190
+   ],
+   "pivot": [
+    330,
+    190
+   ],
+   "sf": 0.2,
+   "brief": "templo lejano (pieza 3/3): entablamento y frontón con relieve",
+   "file": "assets/vivid/n3-historia/vv3_tmpl_roof.svg",
+   "bytes": 505
+  },
+  {
+   "id": "vv3_colossus",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    460,
+    940
+   ],
+   "pivot": [
+    230,
+    940
+   ],
+   "sf": 0.14,
+   "states": [
+    "entera",
+    "pierde fragmentos"
+   ],
+   "brief": "estatua monumental de una diosa guerrera con lanza y escudo, más alta que los templos",
+   "file": "assets/vivid/n3-historia/vv3_colossus.svg",
+   "bytes": 880
+  },
+  {
+   "id": "vv3_army",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    900,
+    170
+   ],
+   "pivot": [
+    450,
+    170
+   ],
+   "sf": 0.2,
+   "states": [
+    "avanza",
+    "choca"
+   ],
+   "brief": "falange lejana: filas de soldados con lanzas, escudos redondos y estandartes (se enfrenta a otra)",
+   "file": "assets/vivid/n3-historia/vv3_army.svg",
+   "bytes": 24381
+  },
+  {
+   "id": "vv3_chariot",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    380,
+    230
+   ],
+   "pivot": [
+    190,
+    226
+   ],
+   "sf": 1,
+   "brief": "carro divino destrozado: caja dorada volcada, rueda rota con radios de oro, lanza partida",
+   "file": "assets/vivid/n3-historia/vv3_chariot.svg",
+   "bytes": 951
+  },
+  {
+   "id": "vv3_garden_bloom",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    380,
+    300
+   ],
+   "pivot": [
+    190,
+    296
+   ],
+   "sf": 1,
+   "states": [
+    "en flor"
+   ],
+   "brief": "jardín celestial: macetero de mármol con árbol de flores de luz y enredaderas doradas",
+   "file": "assets/vivid/n3-historia/vv3_garden_bloom.svg",
+   "bytes": 3205
+  },
+  {
+   "id": "vv3_garden_dead",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    380,
+    300
+   ],
+   "pivot": [
+    190,
+    296
+   ],
+   "sf": 1,
+   "states": [
+    "marchito"
+   ],
+   "brief": "el mismo jardín marchito: ramas secas, pétalos caídos y grieta en el macetero",
+   "file": "assets/vivid/n3-historia/vv3_garden_dead.svg",
+   "bytes": 914
+  },
+  {
+   "id": "vv3_gate_frame",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    640,
+    720
+   ],
+   "pivot": [
+    320,
+    716
+   ],
+   "sf": 0.88,
+   "brief": "portón monumental: marco con relieves y laurel; las hojas son piezas que se abren lentamente",
+   "file": "assets/vivid/n3-historia/vv3_gate_frame.svg",
+   "bytes": 827
+  },
+  {
+   "id": "vv3_gate_leaf",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "mid",
+   "canvas": [
+    190,
+    596
+   ],
+   "pivot": [
+    0,
+    596
+   ],
+   "sf": 0.88,
+   "states": [
+    "cerrada",
+    "entreabierta",
+    "abierta"
+   ],
+   "brief": "hoja de bronce del portón monumental (gira sobre su bisagra: escala X en runtime)",
+   "file": "assets/vivid/n3-historia/vv3_gate_leaf.svg",
+   "bytes": 705
+  },
+  {
+   "id": "vv3_buried_sword",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    220,
+    760
+   ],
+   "pivot": [
+    110,
+    760
+   ],
+   "sf": 0.22,
+   "brief": "espada divina gigante clavada en el paisaje, inclinada, con la empuñadura dorada y grietas a su alrededor",
+   "file": "assets/vivid/n3-historia/vv3_buried_sword.svg",
+   "bytes": 610
+  },
+  {
+   "id": "vv3_buried_trident",
+   "family": "n3-historia",
+   "level": 3,
+   "layer": "far",
+   "canvas": [
+    240,
+    760
+   ],
+   "pivot": [
+    120,
+    760
+   ],
+   "sf": 0.2,
+   "brief": "tridente gigante hundido en tierra, mango partido",
+   "file": "assets/vivid/n3-historia/vv3_buried_trident.svg",
+   "bytes": 376
+  },
+  {
+   "id": "vv4_cage",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "fg",
+   "canvas": [
+    170,
+    400
+   ],
+   "pivot": [
+    85,
+    0
+   ],
+   "sf": 1.2,
+   "states": [
+    "se balancea"
+   ],
+   "brief": "jaula colgante con un alma encerrada (resplandor frío dentro), cadena desde arriba",
+   "file": "assets/vivid/n4-historia/vv4_cage.svg",
+   "bytes": 1262
+  },
+  {
+   "id": "vv4_lava_band",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "far",
+   "canvas": [
+    512,
+    90
+   ],
+   "pivot": [
+    0,
+    45
+   ],
+   "sf": 0.2,
+   "states": [
+    "fluye"
+   ],
+   "brief": "tile de río de lava lejano (costra y magma) para bandas a distintas velocidades",
+   "file": "assets/vivid/n4-historia/vv4_lava_band.svg",
+   "bytes": 4810
+  },
+  {
+   "id": "vv4_giant_chained",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "far",
+   "canvas": [
+    760,
+    720
+   ],
+   "pivot": [
+    380,
+    720
+   ],
+   "sf": 0.15,
+   "states": [
+    "forcejea",
+    "ruge"
+   ],
+   "brief": "titán demoníaco arrodillado y encadenado por las muñecas a dos columnas; forcejea y ruge",
+   "file": "assets/vivid/n4-historia/vv4_giant_chained.svg",
+   "bytes": 2175
+  },
+  {
+   "id": "vv4_fortress",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "far",
+   "canvas": [
+    1300,
+    620
+   ],
+   "pivot": [
+    650,
+    620
+   ],
+   "sf": 0.11,
+   "brief": "fortaleza demoníaca colosal sobre un risco: murallas con cuernos, torre central en forma de garra, ventanas de brasa",
+   "file": "assets/vivid/n4-historia/vv4_fortress.svg",
+   "bytes": 4769
+  },
+  {
+   "id": "vv4_furnace",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    340,
+    400
+   ],
+   "pivot": [
+    170,
+    396
+   ],
+   "sf": 1,
+   "states": [
+    "brasa",
+    "llamarada"
+   ],
+   "brief": "horno infernal de hierro con boca de calavera, chimenea y fuelle; su boca late",
+   "file": "assets/vivid/n4-historia/vv4_furnace.svg",
+   "bytes": 932
+  },
+  {
+   "id": "vv4_furnace_glow",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    340,
+    400
+   ],
+   "pivot": [
+    170,
+    396
+   ],
+   "sf": 1,
+   "brief": "capa de brillo de la boca del horno (late y estalla en llamarada)",
+   "file": "assets/vivid/n4-historia/vv4_furnace_glow.svg",
+   "bytes": 487
+  },
+  {
+   "id": "vv4_guardian",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    240,
+    560
+   ],
+   "pivot": [
+    120,
+    556
+   ],
+   "sf": 1,
+   "states": [
+    "piedra",
+    "despierta"
+   ],
+   "brief": "estatua viviente guardiana: caballero demoníaco de piedra con alabarda; cuando te acercas, sus ojos se encienden y gira la cabeza",
+   "file": "assets/vivid/n4-historia/vv4_guardian.svg",
+   "bytes": 944
+  },
+  {
+   "id": "vv4_guardian_eyes",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "mid",
+   "canvas": [
+    240,
+    560
+   ],
+   "pivot": [
+    120,
+    556
+   ],
+   "sf": 1,
+   "brief": "capa de ojos encendidos de la estatua guardiana",
+   "file": "assets/vivid/n4-historia/vv4_guardian_eyes.svg",
+   "bytes": 427
+  },
+  {
+   "id": "vv4_soul",
+   "family": "n4-historia",
+   "level": 4,
+   "layer": "actor",
+   "canvas": [
+    80,
+    150
+   ],
+   "pivot": [
+    40,
+    140
+   ],
+   "sf": 1,
+   "brief": "alma que intenta escapar: figura espectral alargada con brazos alzados",
+   "file": "assets/vivid/n4-historia/vv4_soul.svg",
+   "bytes": 523
+  },
+  {
+   "id": "vv5_planet_a",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    520,
+    520
+   ],
+   "pivot": [
+    260,
+    260
+   ],
+   "sf": 0.06,
+   "states": [
+    "gira"
+   ],
+   "brief": "fragmento de planeta partido con anillo roto y núcleo violeta expuesto",
+   "file": "assets/vivid/n5-historia/vv5_planet_a.svg",
+   "bytes": 915
+  },
+  {
+   "id": "vv5_planet_b",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    520,
+    520
+   ],
+   "pivot": [
+    260,
+    260
+   ],
+   "sf": 0.1,
+   "states": [
+    "gira"
+   ],
+   "brief": "fragmento de planeta partido con anillo roto y núcleo violeta expuesto",
+   "file": "assets/vivid/n5-historia/vv5_planet_b.svg",
+   "bytes": 915
+  },
+  {
+   "id": "vv5_door",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "mid",
+   "canvas": [
+    220,
+    400
+   ],
+   "pivot": [
+    110,
+    396
+   ],
+   "sf": 0.9,
+   "states": [
+    "cerrada",
+    "se abre",
+    "desaparece"
+   ],
+   "brief": "puerta flotante de mármol con hoja de vacío; se abre, deja salir luz y se desvanece",
+   "file": "assets/vivid/n5-historia/vv5_door.svg",
+   "bytes": 576
+  },
+  {
+   "id": "vv5_door_light",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "mid",
+   "canvas": [
+    220,
+    400
+   ],
+   "pivot": [
+    110,
+    396
+   ],
+   "sf": 0.9,
+   "brief": "luz que sale de la puerta al abrirse (capa)",
+   "file": "assets/vivid/n5-historia/vv5_door_light.svg",
+   "bytes": 362
+  },
+  {
+   "id": "vv5_clock",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    540,
+    540
+   ],
+   "pivot": [
+    270,
+    270
+   ],
+   "sf": 0.18,
+   "states": [
+    "fracturado"
+   ],
+   "brief": "reloj gigante fracturado suspendido: esfera de nácar con números romanos, un tercio desprendido (agujas aparte)",
+   "file": "assets/vivid/n5-historia/vv5_clock.svg",
+   "bytes": 1599
+  },
+  {
+   "id": "vv5_hand_long",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    30,
+    230
+   ],
+   "pivot": [
+    15,
+    215
+   ],
+   "sf": 0.18,
+   "brief": "aguja larga del reloj (gira en runtime)",
+   "file": "assets/vivid/n5-historia/vv5_hand_long.svg",
+   "bytes": 164
+  },
+  {
+   "id": "vv5_hand_short",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    36,
+    160
+   ],
+   "pivot": [
+    18,
+    146
+   ],
+   "sf": 0.18,
+   "brief": "aguja corta del reloj",
+   "file": "assets/vivid/n5-historia/vv5_hand_short.svg",
+   "bytes": 164
+  },
+  {
+   "id": "vv5_inverted",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    700,
+    320
+   ],
+   "pivot": [
+    350,
+    160
+   ],
+   "sf": 0.22,
+   "brief": "losa de ruina flotante cuya cara INFERIOR es un suelo con farolas y escaleras (por ella caminan siluetas boca abajo)",
+   "file": "assets/vivid/n5-historia/vv5_inverted.svg",
+   "bytes": 932
+  },
+  {
+   "id": "vv5_sideways",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    320,
+    520
+   ],
+   "pivot": [
+    160,
+    260
+   ],
+   "sf": 0.2,
+   "brief": "edificio clásico que desafía la gravedad: tumbado de lado en el aire, con columnas horizontales",
+   "file": "assets/vivid/n5-historia/vv5_sideways.svg",
+   "bytes": 719
+  },
+  {
+   "id": "vv5_eyes",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    140,
+    50
+   ],
+   "pivot": [
+    70,
+    25
+   ],
+   "sf": 0.12,
+   "states": [
+    "cerrados",
+    "abiertos",
+    "siguen al jugador"
+   ],
+   "brief": "par de ojos de una entidad que observa desde la lejanía (pupila desplazable en runtime)",
+   "file": "assets/vivid/n5-historia/vv5_eyes.svg",
+   "bytes": 424
+  },
+  {
+   "id": "vv5_pupil",
+   "family": "n5-historia",
+   "level": 5,
+   "layer": "far",
+   "canvas": [
+    24,
+    24
+   ],
+   "pivot": [
+    12,
+    12
+   ],
+   "sf": 0.12,
+   "brief": "pupila (se desplaza siguiendo al protagonista)",
+   "file": "assets/vivid/n5-historia/vv5_pupil.svg",
+   "bytes": 158
+  },
+  {
+   "id": "vv6_universe_a",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    440,
+    440
+   ],
+   "pivot": [
+    220,
+    220
+   ],
+   "sf": 0.1,
+   "states": [
+    "flota"
+   ],
+   "brief": "esquirla de otro universo: dentro se ve ciudad de ceniza al atardecer, con borde de luz blanca",
+   "file": "assets/vivid/n6-historia/vv6_universe_a.svg",
+   "bytes": 1167
+  },
+  {
+   "id": "vv6_universe_b",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    440,
+    440
+   ],
+   "pivot": [
+    220,
+    220
+   ],
+   "sf": 0.14,
+   "states": [
+    "flota"
+   ],
+   "brief": "esquirla de otro universo: dentro se ve montañas bajo la aurora, con borde de luz blanca",
+   "file": "assets/vivid/n6-historia/vv6_universe_b.svg",
+   "bytes": 1252
+  },
+  {
+   "id": "vv6_universe_c",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    440,
+    440
+   ],
+   "pivot": [
+    220,
+    220
+   ],
+   "sf": 0.18,
+   "states": [
+    "flota"
+   ],
+   "brief": "esquirla de otro universo: dentro se ve templos dorados del Olimpo, con borde de luz blanca",
+   "file": "assets/vivid/n6-historia/vv6_universe_c.svg",
+   "bytes": 759
+  },
+  {
+   "id": "vv6_god_titan",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    300,
+    460
+   ],
+   "pivot": [
+    150,
+    456
+   ],
+   "sf": 0.2,
+   "brief": "eco espectral de un dios caído: titán con piel de león y garrote",
+   "file": "assets/vivid/n6-historia/vv6_god_titan.svg",
+   "bytes": 632
+  },
+  {
+   "id": "vv6_god_thunder",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    300,
+    460
+   ],
+   "pivot": [
+    150,
+    456
+   ],
+   "sf": 0.2,
+   "brief": "eco espectral: dios del trueno con martillo alzado y capa",
+   "file": "assets/vivid/n6-historia/vv6_god_thunder.svg",
+   "bytes": 671
+  },
+  {
+   "id": "vv6_god_sky",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    300,
+    460
+   ],
+   "pivot": [
+    150,
+    456
+   ],
+   "sf": 0.2,
+   "brief": "eco espectral: padre de los dioses con barba y rayo en la mano",
+   "file": "assets/vivid/n6-historia/vv6_god_sky.svg",
+   "bytes": 613
+  },
+  {
+   "id": "vv6_god_storm",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    300,
+    460
+   ],
+   "pivot": [
+    150,
+    456
+   ],
+   "sf": 0.2,
+   "brief": "eco espectral: dios de la tormenta con armadura de samurái y espada",
+   "file": "assets/vivid/n6-historia/vv6_god_storm.svg",
+   "bytes": 612
+  },
+  {
+   "id": "vv6_god_sage",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    300,
+    460
+   ],
+   "pivot": [
+    150,
+    456
+   ],
+   "sf": 0.2,
+   "brief": "eco espectral: sabio sereno sentado en meditación con aura",
+   "file": "assets/vivid/n6-historia/vv6_god_sage.svg",
+   "bytes": 651
+  },
+  {
+   "id": "vv6_body_a",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    260,
+    260
+   ],
+   "pivot": [
+    130,
+    130
+   ],
+   "sf": 0.05,
+   "states": [
+    "se acerca",
+    "colisiona"
+   ],
+   "brief": "cuerpo celeste (luna/planeta) que choca con otro en la lejanía",
+   "file": "assets/vivid/n6-historia/vv6_body_a.svg",
+   "bytes": 584
+  },
+  {
+   "id": "vv6_body_b",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    260,
+    260
+   ],
+   "pivot": [
+    130,
+    130
+   ],
+   "sf": 0.05,
+   "states": [
+    "se acerca",
+    "colisiona"
+   ],
+   "brief": "cuerpo celeste (luna/planeta) que choca con otro en la lejanía",
+   "file": "assets/vivid/n6-historia/vv6_body_b.svg",
+   "bytes": 584
+  },
+  {
+   "id": "vv6_rune",
+   "family": "n6-historia",
+   "level": 6,
+   "layer": "far",
+   "canvas": [
+    80,
+    80
+   ],
+   "pivot": [
+    40,
+    40
+   ],
+   "sf": 0.12,
+   "states": [
+    "orbita",
+    "se reordena"
+   ],
+   "brief": "runa divina suelta del sello (cinco copias teñidas por mundo que se reordenan en runtime)",
+   "file": "assets/vivid/n6-historia/vv6_rune.svg",
+   "bytes": 259
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "vv1_ambulance": "assets/vivid/2.0/painted/vv1_ambulance.png",
+  "vv1_crash": "assets/vivid/2.0/painted/vv1_crash.png",
+  "vv1_tower": "assets/vivid/2.0/painted/vv1_tower.png",
+  "vv2_temple": "assets/vivid/2.0/painted/vv2_temple.png",
+  "vv2_tree_split": "assets/vivid/2.0/painted/vv2_tree_split.png",
+  "vv2_boulder": "assets/vivid/2.0/painted/vv2_boulder.png",
+  "vv3_chariot": "assets/vivid/2.0/painted/vv3_chariot.png",
+  "vv3_garden_bloom": "assets/vivid/2.0/painted/vv3_garden_bloom.png",
+  "vv3_garden_dead": "assets/vivid/2.0/painted/vv3_garden_dead.png",
+  "vv4_furnace": "assets/vivid/2.0/painted/vv4_furnace.png",
+  "vv4_cage": "assets/vivid/2.0/painted/vv4_cage.png",
+  "vv4_fortress": "assets/vivid/2.0/painted/vv4_fortress.png",
+  "vv5_planet_a": "assets/vivid/2.0/painted/vv5_planet_a.png",
+  "vv5_planet_b": "assets/vivid/2.0/painted/vv5_planet_b.png",
+  "vv5_door": "assets/vivid/2.0/painted/vv5_door.png",
+  "vv5_clock": "assets/vivid/2.0/painted/vv5_clock.png",
+  "vv6_universe_a": "assets/vivid/2.0/painted/vv6_universe_a.png",
+  "vv6_universe_c": "assets/vivid/2.0/painted/vv6_universe_c.png"
+}

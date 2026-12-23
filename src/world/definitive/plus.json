@@ -1,0 +1,138 @@
+{
+  "complete": true,
+  "frames": {
+    "car_damage1": {
+      "file": "assets/l1-definitive-plus/car_damage1.png",
+      "w": 768,
+      "h": 329,
+      "px": 384.0,
+      "py": 315,
+      "scale": 1,
+      "group": "car_damage",
+      "sourceBox": [
+        21,
+        115,
+        761,
+        416
+      ]
+    },
+    "car_damage2": {
+      "file": "assets/l1-definitive-plus/car_damage2.png",
+      "w": 760,
+      "h": 332,
+      "px": 380.0,
+      "py": 318,
+      "scale": 1,
+      "group": "car_damage",
+      "sourceBox": [
+        787,
+        115,
+        1519,
+        419
+      ]
+    },
+    "car_critical": {
+      "file": "assets/l1-definitive-plus/car_critical.png",
+      "w": 757,
+      "h": 328,
+      "px": 378.5,
+      "py": 314,
+      "scale": 1,
+      "group": "car_damage",
+      "sourceBox": [
+        21,
+        623,
+        750,
+        923
+      ]
+    },
+    "car_destroyed": {
+      "file": "assets/l1-definitive-plus/car_destroyed.png",
+      "w": 761,
+      "h": 307,
+      "px": 380.5,
+      "py": 293,
+      "scale": 1,
+      "group": "car_damage",
+      "sourceBox": [
+        786,
+        659,
+        1519,
+        938
+      ]
+    },
+    "arm_base": {
+      "file": "assets/l1-definitive-plus/arm_base.png",
+      "w": 561,
+      "h": 497,
+      "px": 280.5,
+      "py": 483,
+      "scale": 1,
+      "group": "factory_arm",
+      "sourceBox": [
+        90,
+        31,
+        623,
+        500
+      ]
+    },
+    "arm_upper": {
+      "file": "assets/l1-definitive-plus/arm_upper.png",
+      "w": 789,
+      "h": 516,
+      "px": 394.5,
+      "py": 502,
+      "scale": 1,
+      "group": "factory_arm",
+      "sourceBox": [
+        737,
+        11,
+        1498,
+        499
+      ]
+    },
+    "arm_fore": {
+      "file": "assets/l1-definitive-plus/arm_fore.png",
+      "w": 922,
+      "h": 296,
+      "px": 461.0,
+      "py": 282,
+      "scale": 1,
+      "group": "factory_arm",
+      "sourceBox": [
+        19,
+        644,
+        913,
+        912
+      ]
+    },
+    "arm_claw": {
+      "file": "assets/l1-definitive-plus/arm_claw.png",
+      "w": 497,
+      "h": 509,
+      "px": 248.5,
+      "py": 495,
+      "scale": 1,
+      "group": "factory_arm",
+      "sourceBox": [
+        991,
+        521,
+        1460,
+        1002
+      ]
+    }
+  },
+  "masters": [
+    {
+      "id": "car_damage",
+      "sha256": "25fbf278199db26b5165b199b5b2e64d6d0ad57ba54b8a14bf8380221c91bfa3",
+      "originalPreserved": true
+    },
+    {
+      "id": "factory_arm",
+      "sha256": "e1945c2766f5d8ed271cfc099579d40f1d2bce5ce604392b06a147fe2fc74b5e",
+      "originalPreserved": true
+    }
+  ],
+  "errors": []
+}

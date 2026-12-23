@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">El Mundo de los Caídos</string>
+    <string name="title_activity_main">El Mundo de los Caídos</string>
+    <string name="package_name">com.elmundodeloscaidos.game</string>
+    <string name="custom_url_scheme">com.elmundodeloscaidos.game</string>
+</resources>

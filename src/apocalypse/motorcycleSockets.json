@@ -1,0 +1,11 @@
+{
+  "moto-chasis": [0.416, 0.386],
+  "moto-rueda": [0.5, 0.5],
+  "moto-kiba-base": [0.456, 0.59],
+  "moto-kiba-acelerar": [0.40, 0.55],
+  "moto-kiba-freno": [0.44, 0.56],
+  "moto-kiba-salto": [0.45, 0.56],
+  "moto-kiba-impacto": [0.48, 0.57],
+  "moto-kiba-ataque": [0.425, 0.57],
+  "moto-kiba-derrape": [0.465, 0.56]
+}

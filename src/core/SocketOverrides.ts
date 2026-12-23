@@ -1,0 +1,47 @@
+/** Texture-space landmarks reviewed against the original, unscaled PNGs.
+ * These override silhouette/light guesses only; character art/pivots/scales stay intact.
+ * Review evidence: artifacts/vfx-production/*-contacts / *-and-volt / *-fire sheets.
+ */
+export const SOCKET_OVERRIDES: Record<string, {hand?:[number,number];weapon?:[number,number];foot?:[number,number]}> = {
+  k3_combo1_3:{hand:[524,154]},
+  k3_combo2_3:{hand:[525,154]},
+  k3_combo3_3:{hand:[721,190]},
+  k3_combo4_3:{foot:[638,215]},
+  k3_flash_4:{foot:[671,205]},
+  k3_volt_2:{hand:[188,83]},
+  k3_volt_3:{hand:[393,392]},
+  k3_volt_4:{hand:[316,397]},
+  k3_volt_5:{hand:[383,430]},
+  // Operation Living World: mano/pie medidos sobre los PNG originales y revisados sobre el dibujo
+  // (agarre, descarga, lanzamiento, gancho, patada en carrera y golpes aéreos).
+  k3_grab_1:{hand:[488,172]}, k3_grab_2:{hand:[562,141]}, k3_grab_3:{hand:[407,155]}, k3_grab_5:{hand:[383,148]},
+  k3_grabstrike_1:{hand:[392,144]}, k3_grabstrike_2:{hand:[526,103]},
+  k3_throwenemy_3:{hand:[669,181]}, k3_throwenemy_4:{hand:[697,193]}, k3_throwenemy_5:{hand:[343,267]}, k3_throwenemy_6:{hand:[374,151]},
+  k3_launcher_4:{hand:[461,11]},
+  k3_runatk_3:{foot:[705,235]}, k3_runatk_4:{foot:[674,243]},
+  k3_air_2:{hand:[507,159]}, k3_air_3:{hand:[535,156]}, k3_air_4:{hand:[570,143]}, k3_air_5:{hand:[408,154]},
+  prod_luna_luna_fire_02:{hand:[366,231]},
+  prod_luna_luna_fire_03:{hand:[602,219]},
+  sc_soren_void_chain_pull_02:{hand:[463,99],weapon:[767,103]},
+  sc_soren_basic_combo_02:{hand:[518,108],weapon:[445,305]},
+  sc_soren_basic_combo_03:{hand:[177,95],weapon:[298,398]},
+  sc_soren_basic_combo_04:{hand:[496,220],weapon:[679,277]},
+  sc_soren_heavy_attack_03:{hand:[528,381],weapon:[546,449]},
+  sc_soren_launcher_03:{hand:[378,42],weapon:[382,365]},
+  sc_soren_run_attack_03:{hand:[588,60],weapon:[46,335]},
+  sc_soren_air_attack_04:{hand:[448,104],weapon:[489,94]},
+  sc_soren_ground_attack_04:{hand:[365,317],weapon:[422,319]},
+  prod_azael_void_special_03:{hand:[648,324],weapon:[866,363]},
+  thor_heavy_1:{hand:[70,128],weapon:[39,119]},
+  thor_heavy_2:{hand:[54,44],weapon:[95,35]},
+  thor_heavy_3:{hand:[184,200],weapon:[224,220]},
+  thor_heavy_4:{hand:[133,172],weapon:[169,191]},
+  hercules_heavy_1:{hand:[34,151],weapon:[34,151]},
+  hercules_heavy_2:{hand:[84,24],weapon:[84,24]},
+  hercules_heavy_3:{hand:[165,230],weapon:[165,230]},
+  hercules_heavy_4:{hand:[226,188],weapon:[226,188]},
+  zeus_heavy_1:{hand:[111,112],weapon:[111,112]},
+  zeus_heavy_2:{hand:[71,70],weapon:[71,70]},
+  zeus_heavy_3:{hand:[276,70],weapon:[276,70]},
+  zeus_heavy_4:{hand:[274,69],weapon:[274,69]},
+};

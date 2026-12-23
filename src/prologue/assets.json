@@ -1,0 +1,1516 @@
+{
+  "version": 1,
+  "complete": true,
+  "assets": {
+    "bg01": {
+      "id": "bg01",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg01_0",
+          "file": "bg01/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg01.png",
+      "microframes": 1
+    },
+    "bg02": {
+      "id": "bg02",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg02_0",
+          "file": "bg02/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg02.png",
+      "microframes": 1
+    },
+    "bg03": {
+      "id": "bg03",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg03_0",
+          "file": "bg03/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg03.png",
+      "microframes": 1
+    },
+    "bg04": {
+      "id": "bg04",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg04_0",
+          "file": "bg04/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg04.png",
+      "microframes": 1
+    },
+    "bg05": {
+      "id": "bg05",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg05_0",
+          "file": "bg05/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg05.png",
+      "microframes": 1
+    },
+    "bg06": {
+      "id": "bg06",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg06_0",
+          "file": "bg06/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg06.png",
+      "microframes": 1
+    },
+    "bg07": {
+      "id": "bg07",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg07_0",
+          "file": "bg07/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg07.png",
+      "microframes": 1
+    },
+    "bg08": {
+      "id": "bg08",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg08_0",
+          "file": "bg08/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg08.png",
+      "microframes": 1
+    },
+    "bg09": {
+      "id": "bg09",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg09_0",
+          "file": "bg09/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg09.png",
+      "microframes": 1
+    },
+    "bg10": {
+      "id": "bg10",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg10_0",
+          "file": "bg10/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg10.png",
+      "microframes": 1
+    },
+    "bg11": {
+      "id": "bg11",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg11_0",
+          "file": "bg11/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg11.png",
+      "microframes": 1
+    },
+    "bg12": {
+      "id": "bg12",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg12_0",
+          "file": "bg12/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg12.png",
+      "microframes": 1
+    },
+    "bg13": {
+      "id": "bg13",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg13_0",
+          "file": "bg13/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg13.png",
+      "microframes": 1
+    },
+    "bg14": {
+      "id": "bg14",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg14_0",
+          "file": "bg14/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg14.png",
+      "microframes": 1
+    },
+    "bg15": {
+      "id": "bg15",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg15_0",
+          "file": "bg15/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg15.png",
+      "microframes": 1
+    },
+    "bg16": {
+      "id": "bg16",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg16_0",
+          "file": "bg16/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg16.png",
+      "microframes": 1
+    },
+    "bg17": {
+      "id": "bg17",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg17_0",
+          "file": "bg17/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg17.png",
+      "microframes": 1
+    },
+    "bg18": {
+      "id": "bg18",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg18_0",
+          "file": "bg18/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg18.png",
+      "microframes": 1
+    },
+    "bg19": {
+      "id": "bg19",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg19_0",
+          "file": "bg19/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg19.png",
+      "microframes": 1
+    },
+    "bg20": {
+      "id": "bg20",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg20_0",
+          "file": "bg20/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg20.png",
+      "microframes": 1
+    },
+    "bg21": {
+      "id": "bg21",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg21_0",
+          "file": "bg21/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg21.png",
+      "microframes": 1
+    },
+    "bg22": {
+      "id": "bg22",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg22_0",
+          "file": "bg22/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg22.png",
+      "microframes": 1
+    },
+    "bg23": {
+      "id": "bg23",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg23_0",
+          "file": "bg23/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg23.png",
+      "microframes": 1
+    },
+    "bg24": {
+      "id": "bg24",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg24_0",
+          "file": "bg24/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg24.png",
+      "microframes": 1
+    },
+    "bg25": {
+      "id": "bg25",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg25_0",
+          "file": "bg25/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg25.png",
+      "microframes": 1
+    },
+    "bg26": {
+      "id": "bg26",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg26_0",
+          "file": "bg26/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg26.png",
+      "microframes": 1
+    },
+    "bg27": {
+      "id": "bg27",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg27_0",
+          "file": "bg27/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg27.png",
+      "microframes": 1
+    },
+    "bg28": {
+      "id": "bg28",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg28_0",
+          "file": "bg28/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg28.png",
+      "microframes": 1
+    },
+    "bg29": {
+      "id": "bg29",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg29_0",
+          "file": "bg29/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg29.png",
+      "microframes": 1
+    },
+    "bg30": {
+      "id": "bg30",
+      "kind": "background",
+      "frames": [
+        {
+          "key": "mc_bg30_0",
+          "file": "bg30/00.png",
+          "w": 1672,
+          "h": 941,
+          "px": 836.0,
+          "py": 470.5
+        }
+      ],
+      "referenceHeight": 941,
+      "referenceWidth": 1672,
+      "sourceMaster": "assets_src\\prologue\\masters\\bg30.png",
+      "microframes": 1
+    },
+    "kiba_entry": {
+      "id": "kiba_entry",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_kiba_entry_0",
+          "file": "kiba_entry/00.png",
+          "w": 375,
+          "h": 801,
+          "px": 185.0,
+          "py": 786
+        },
+        {
+          "key": "mc_kiba_entry_1",
+          "file": "kiba_entry/01.png",
+          "w": 372,
+          "h": 792,
+          "px": 191.0,
+          "py": 777
+        },
+        {
+          "key": "mc_kiba_entry_2",
+          "file": "kiba_entry/02.png",
+          "w": 367,
+          "h": 798,
+          "px": 172.0,
+          "py": 783
+        },
+        {
+          "key": "mc_kiba_entry_3",
+          "file": "kiba_entry/03.png",
+          "w": 374,
+          "h": 801,
+          "px": 185.0,
+          "py": 787
+        }
+      ],
+      "referenceHeight": 770,
+      "referenceWidth": 346,
+      "sourceMaster": "assets_src\\prologue\\masters\\kiba_entry.png",
+      "microframes": 4
+    },
+    "kiba_portrait": {
+      "id": "kiba_portrait",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_kiba_portrait_0",
+          "file": "kiba_portrait/00.png",
+          "w": 450,
+          "h": 647,
+          "px": 224.5,
+          "py": 632
+        },
+        {
+          "key": "mc_kiba_portrait_1",
+          "file": "kiba_portrait/01.png",
+          "w": 450,
+          "h": 639,
+          "px": 224.5,
+          "py": 624
+        },
+        {
+          "key": "mc_kiba_portrait_2",
+          "file": "kiba_portrait/02.png",
+          "w": 450,
+          "h": 649,
+          "px": 224.0,
+          "py": 634
+        },
+        {
+          "key": "mc_kiba_portrait_3",
+          "file": "kiba_portrait/03.png",
+          "w": 450,
+          "h": 635,
+          "px": 225.0,
+          "py": 620
+        }
+      ],
+      "referenceHeight": 616,
+      "referenceWidth": 420,
+      "sourceMaster": "assets_src\\prologue\\masters\\kiba_portrait.png",
+      "microframes": 4
+    },
+    "kiba_action": {
+      "id": "kiba_action",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_kiba_action_0",
+          "file": "kiba_action/00.png",
+          "w": 347,
+          "h": 734,
+          "px": 160.0,
+          "py": 719
+        },
+        {
+          "key": "mc_kiba_action_1",
+          "file": "kiba_action/01.png",
+          "w": 379,
+          "h": 735,
+          "px": 183.0,
+          "py": 720
+        },
+        {
+          "key": "mc_kiba_action_2",
+          "file": "kiba_action/02.png",
+          "w": 468,
+          "h": 702,
+          "px": 229.0,
+          "py": 687
+        },
+        {
+          "key": "mc_kiba_action_3",
+          "file": "kiba_action/03.png",
+          "w": 386,
+          "h": 734,
+          "px": 211.0,
+          "py": 719
+        }
+      ],
+      "referenceHeight": 703,
+      "referenceWidth": 318,
+      "sourceMaster": "assets_src\\prologue\\masters\\kiba_action.png",
+      "microframes": 4
+    },
+    "soren_entry": {
+      "id": "soren_entry",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_soren_entry_0",
+          "file": "soren_entry/00.png",
+          "w": 398,
+          "h": 841,
+          "px": 197.0,
+          "py": 826
+        },
+        {
+          "key": "mc_soren_entry_1",
+          "file": "soren_entry/01.png",
+          "w": 439,
+          "h": 840,
+          "px": 219.5,
+          "py": 826
+        },
+        {
+          "key": "mc_soren_entry_2",
+          "file": "soren_entry/02.png",
+          "w": 453,
+          "h": 842,
+          "px": 228.5,
+          "py": 827
+        },
+        {
+          "key": "mc_soren_entry_3",
+          "file": "soren_entry/03.png",
+          "w": 427,
+          "h": 847,
+          "px": 214.0,
+          "py": 833
+        }
+      ],
+      "referenceHeight": 809,
+      "referenceWidth": 369,
+      "sourceMaster": "assets_src\\prologue\\masters\\soren_entry.png",
+      "microframes": 4
+    },
+    "soren_portrait": {
+      "id": "soren_portrait",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_soren_portrait_0",
+          "file": "soren_portrait/00.png",
+          "w": 450,
+          "h": 724,
+          "px": 225.0,
+          "py": 710
+        },
+        {
+          "key": "mc_soren_portrait_1",
+          "file": "soren_portrait/01.png",
+          "w": 452,
+          "h": 740,
+          "px": 225.0,
+          "py": 726
+        },
+        {
+          "key": "mc_soren_portrait_2",
+          "file": "soren_portrait/02.png",
+          "w": 452,
+          "h": 741,
+          "px": 225.0,
+          "py": 727
+        },
+        {
+          "key": "mc_soren_portrait_3",
+          "file": "soren_portrait/03.png",
+          "w": 452,
+          "h": 724,
+          "px": 226.0,
+          "py": 709
+        }
+      ],
+      "referenceHeight": 693,
+      "referenceWidth": 420,
+      "sourceMaster": "assets_src\\prologue\\masters\\soren_portrait.png",
+      "microframes": 4
+    },
+    "soren_action": {
+      "id": "soren_action",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_soren_action_0",
+          "file": "soren_action/00.png",
+          "w": 456,
+          "h": 868,
+          "px": 224.0,
+          "py": 853
+        },
+        {
+          "key": "mc_soren_action_1",
+          "file": "soren_action/01.png",
+          "w": 555,
+          "h": 866,
+          "px": 319.0,
+          "py": 852
+        },
+        {
+          "key": "mc_soren_action_2",
+          "file": "soren_action/02.png",
+          "w": 734,
+          "h": 838,
+          "px": 330.0,
+          "py": 824
+        },
+        {
+          "key": "mc_soren_action_3",
+          "file": "soren_action/03.png",
+          "w": 449,
+          "h": 854,
+          "px": 273.0,
+          "py": 840
+        }
+      ],
+      "referenceHeight": 835,
+      "referenceWidth": 427,
+      "sourceMaster": "assets_src\\prologue\\masters\\soren_action-part0.png",
+      "microframes": 4,
+      "sourceMasters": [
+        "assets_src\\prologue\\masters\\soren_action-part0.png",
+        "assets_src\\prologue\\masters\\soren_action-part1.png"
+      ]
+    },
+    "luna_entry": {
+      "id": "luna_entry",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_luna_entry_0",
+          "file": "luna_entry/00.png",
+          "w": 408,
+          "h": 837,
+          "px": 191.0,
+          "py": 822
+        },
+        {
+          "key": "mc_luna_entry_1",
+          "file": "luna_entry/01.png",
+          "w": 424,
+          "h": 833,
+          "px": 210.5,
+          "py": 818
+        },
+        {
+          "key": "mc_luna_entry_2",
+          "file": "luna_entry/02.png",
+          "w": 436,
+          "h": 837,
+          "px": 219.5,
+          "py": 822
+        },
+        {
+          "key": "mc_luna_entry_3",
+          "file": "luna_entry/03.png",
+          "w": 405,
+          "h": 836,
+          "px": 192.0,
+          "py": 821
+        }
+      ],
+      "referenceHeight": 807,
+      "referenceWidth": 378,
+      "sourceMaster": "assets_src\\prologue\\masters\\luna_entry-repair.png",
+      "microframes": 4
+    },
+    "luna_portrait": {
+      "id": "luna_portrait",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_luna_portrait_0",
+          "file": "luna_portrait/00.png",
+          "w": 456,
+          "h": 735,
+          "px": 227.5,
+          "py": 720
+        },
+        {
+          "key": "mc_luna_portrait_1",
+          "file": "luna_portrait/01.png",
+          "w": 456,
+          "h": 735,
+          "px": 228.0,
+          "py": 720
+        },
+        {
+          "key": "mc_luna_portrait_2",
+          "file": "luna_portrait/02.png",
+          "w": 457,
+          "h": 735,
+          "px": 228.0,
+          "py": 720
+        },
+        {
+          "key": "mc_luna_portrait_3",
+          "file": "luna_portrait/03.png",
+          "w": 456,
+          "h": 735,
+          "px": 227.5,
+          "py": 720
+        }
+      ],
+      "referenceHeight": 705,
+      "referenceWidth": 426,
+      "sourceMaster": "assets_src\\prologue\\masters\\luna_portrait.png",
+      "microframes": 4
+    },
+    "luna_action": {
+      "id": "luna_action",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_luna_action_0",
+          "file": "luna_action/00.png",
+          "w": 442,
+          "h": 820,
+          "px": 216.5,
+          "py": 806
+        },
+        {
+          "key": "mc_luna_action_1",
+          "file": "luna_action/01.png",
+          "w": 434,
+          "h": 822,
+          "px": 214.5,
+          "py": 807
+        },
+        {
+          "key": "mc_luna_action_2",
+          "file": "luna_action/02.png",
+          "w": 478,
+          "h": 820,
+          "px": 235.5,
+          "py": 806
+        },
+        {
+          "key": "mc_luna_action_3",
+          "file": "luna_action/03.png",
+          "w": 430,
+          "h": 820,
+          "px": 232.5,
+          "py": 806
+        }
+      ],
+      "referenceHeight": 791,
+      "referenceWidth": 413,
+      "sourceMaster": "assets_src\\prologue\\masters\\luna_action.png",
+      "microframes": 4
+    },
+    "wolf_echo": {
+      "id": "wolf_echo",
+      "kind": "prop",
+      "frames": [
+        {
+          "key": "mc_wolf_echo_0",
+          "file": "wolf_echo/00.png",
+          "w": 563,
+          "h": 706,
+          "px": 279.0,
+          "py": 691
+        },
+        {
+          "key": "mc_wolf_echo_1",
+          "file": "wolf_echo/01.png",
+          "w": 572,
+          "h": 752,
+          "px": 286.0,
+          "py": 691
+        },
+        {
+          "key": "mc_wolf_echo_2",
+          "file": "wolf_echo/02.png",
+          "w": 570,
+          "h": 752,
+          "px": 284.5,
+          "py": 692
+        },
+        {
+          "key": "mc_wolf_echo_3",
+          "file": "wolf_echo/03.png",
+          "w": 572,
+          "h": 752,
+          "px": 286.5,
+          "py": 691
+        }
+      ],
+      "referenceHeight": 644,
+      "referenceWidth": 512,
+      "sourceMaster": "assets_src\\prologue\\masters\\wolf_echo.png",
+      "microframes": 4
+    },
+    "watch": {
+      "id": "watch",
+      "kind": "prop",
+      "frames": [
+        {
+          "key": "mc_watch_0",
+          "file": "watch/00.png",
+          "w": 531,
+          "h": 624,
+          "px": 237.0,
+          "py": 313.0
+        },
+        {
+          "key": "mc_watch_1",
+          "file": "watch/01.png",
+          "w": 531,
+          "h": 624,
+          "px": 237.0,
+          "py": 313.0
+        },
+        {
+          "key": "mc_watch_2",
+          "file": "watch/02.png",
+          "w": 531,
+          "h": 624,
+          "px": 237.0,
+          "py": 313.0
+        },
+        {
+          "key": "mc_watch_3",
+          "file": "watch/03.png",
+          "w": 531,
+          "h": 624,
+          "px": 237.0,
+          "py": 313.0
+        }
+      ],
+      "referenceHeight": 595,
+      "referenceWidth": 501,
+      "sourceMaster": "assets_src\\prologue\\masters\\watch.png",
+      "microframes": 4
+    },
+    "supreme": {
+      "id": "supreme",
+      "kind": "prop",
+      "frames": [
+        {
+          "key": "mc_supreme_0",
+          "file": "supreme/00.png",
+          "w": 650,
+          "h": 637,
+          "px": 323.5,
+          "py": 319.0
+        },
+        {
+          "key": "mc_supreme_1",
+          "file": "supreme/01.png",
+          "w": 653,
+          "h": 637,
+          "px": 327.5,
+          "py": 319.0
+        },
+        {
+          "key": "mc_supreme_2",
+          "file": "supreme/02.png",
+          "w": 651,
+          "h": 637,
+          "px": 324.5,
+          "py": 320.0
+        },
+        {
+          "key": "mc_supreme_3",
+          "file": "supreme/03.png",
+          "w": 652,
+          "h": 632,
+          "px": 327.5,
+          "py": 315.0
+        }
+      ],
+      "referenceHeight": 600,
+      "referenceWidth": 613,
+      "sourceMaster": "assets_src\\prologue\\masters\\supreme.png",
+      "microframes": 4
+    },
+    "core": {
+      "id": "core",
+      "kind": "prop",
+      "frames": [
+        {
+          "key": "mc_core_0",
+          "file": "core/00.png",
+          "w": 525,
+          "h": 585,
+          "px": 254.0,
+          "py": 294.5
+        },
+        {
+          "key": "mc_core_1",
+          "file": "core/01.png",
+          "w": 521,
+          "h": 586,
+          "px": 266.0,
+          "py": 294.5
+        },
+        {
+          "key": "mc_core_2",
+          "file": "core/02.png",
+          "w": 568,
+          "h": 599,
+          "px": 277.0,
+          "py": 305.5
+        },
+        {
+          "key": "mc_core_3",
+          "file": "core/03.png",
+          "w": 529,
+          "h": 590,
+          "px": 266.0,
+          "py": 302.5
+        }
+      ],
+      "referenceHeight": 555,
+      "referenceWidth": 495,
+      "sourceMaster": "assets_src\\prologue\\masters\\core.png",
+      "microframes": 4
+    },
+    "fx_smoke": {
+      "id": "fx_smoke",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_smoke_0",
+          "file": "fx_smoke/00.png",
+          "w": 453,
+          "h": 432,
+          "px": 310.5,
+          "py": 116.0
+        },
+        {
+          "key": "mc_fx_smoke_1",
+          "file": "fx_smoke/01.png",
+          "w": 627,
+          "h": 545,
+          "px": 326.5,
+          "py": 230.0
+        },
+        {
+          "key": "mc_fx_smoke_2",
+          "file": "fx_smoke/02.png",
+          "w": 628,
+          "h": 579,
+          "px": 314.0,
+          "py": 277.0
+        },
+        {
+          "key": "mc_fx_smoke_3",
+          "file": "fx_smoke/03.png",
+          "w": 655,
+          "h": 613,
+          "px": 330.0,
+          "py": 314.0
+        }
+      ],
+      "referenceHeight": 344,
+      "referenceWidth": 287,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_smoke.png",
+      "microframes": 4
+    },
+    "fx_dust": {
+      "id": "fx_dust",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_dust_0",
+          "file": "fx_dust/00.png",
+          "w": 473,
+          "h": 423,
+          "px": 292.0,
+          "py": 294.0
+        },
+        {
+          "key": "mc_fx_dust_1",
+          "file": "fx_dust/01.png",
+          "w": 525,
+          "h": 476,
+          "px": 279.0,
+          "py": 263.0
+        },
+        {
+          "key": "mc_fx_dust_2",
+          "file": "fx_dust/02.png",
+          "w": 540,
+          "h": 528,
+          "px": 232.0,
+          "py": 239.0
+        },
+        {
+          "key": "mc_fx_dust_3",
+          "file": "fx_dust/03.png",
+          "w": 599,
+          "h": 533,
+          "px": 297.0,
+          "py": 219.0
+        }
+      ],
+      "referenceHeight": 390,
+      "referenceWidth": 438,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_dust.png",
+      "microframes": 4
+    },
+    "fx_fire": {
+      "id": "fx_fire",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_fire_0",
+          "file": "fx_fire/00.png",
+          "w": 411,
+          "h": 412,
+          "px": 196.0,
+          "py": 131.0
+        },
+        {
+          "key": "mc_fx_fire_1",
+          "file": "fx_fire/01.png",
+          "w": 438,
+          "h": 562,
+          "px": 229.5,
+          "py": 278.0
+        },
+        {
+          "key": "mc_fx_fire_2",
+          "file": "fx_fire/02.png",
+          "w": 515,
+          "h": 616,
+          "px": 262.0,
+          "py": 312.5
+        },
+        {
+          "key": "mc_fx_fire_3",
+          "file": "fx_fire/03.png",
+          "w": 478,
+          "h": 613,
+          "px": 254.5,
+          "py": 313.5
+        }
+      ],
+      "referenceHeight": 376,
+      "referenceWidth": 378,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_fire.png",
+      "microframes": 4
+    },
+    "fx_lightning": {
+      "id": "fx_lightning",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_lightning_0",
+          "file": "fx_lightning/00.png",
+          "w": 532,
+          "h": 558,
+          "px": 267.0,
+          "py": 277.0
+        },
+        {
+          "key": "mc_fx_lightning_1",
+          "file": "fx_lightning/01.png",
+          "w": 534,
+          "h": 566,
+          "px": 268.0,
+          "py": 280.0
+        },
+        {
+          "key": "mc_fx_lightning_2",
+          "file": "fx_lightning/02.png",
+          "w": 574,
+          "h": 580,
+          "px": 280.0,
+          "py": 291.0
+        },
+        {
+          "key": "mc_fx_lightning_3",
+          "file": "fx_lightning/03.png",
+          "w": 521,
+          "h": 552,
+          "px": 262.0,
+          "py": 279.0
+        }
+      ],
+      "referenceHeight": 481,
+      "referenceWidth": 457,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_lightning.png",
+      "microframes": 4
+    },
+    "fx_chain": {
+      "id": "fx_chain",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_chain_0",
+          "file": "fx_chain/00.png",
+          "w": 816,
+          "h": 225,
+          "px": 416.5,
+          "py": 57.0
+        },
+        {
+          "key": "mc_fx_chain_1",
+          "file": "fx_chain/01.png",
+          "w": 842,
+          "h": 213,
+          "px": 416.5,
+          "py": 114.0
+        },
+        {
+          "key": "mc_fx_chain_2",
+          "file": "fx_chain/02.png",
+          "w": 853,
+          "h": 185,
+          "px": 422.5,
+          "py": 167.0
+        },
+        {
+          "key": "mc_fx_chain_3",
+          "file": "fx_chain/03.png",
+          "w": 820,
+          "h": 180,
+          "px": 416.5,
+          "py": 141.0
+        }
+      ],
+      "referenceHeight": 195,
+      "referenceWidth": 786,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_chain.png",
+      "microframes": 4
+    },
+    "fx_shadow": {
+      "id": "fx_shadow",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_shadow_0",
+          "file": "fx_shadow/00.png",
+          "w": 505,
+          "h": 526,
+          "px": 254.0,
+          "py": 223.0
+        },
+        {
+          "key": "mc_fx_shadow_1",
+          "file": "fx_shadow/01.png",
+          "w": 636,
+          "h": 620,
+          "px": 311.0,
+          "py": 307.0
+        },
+        {
+          "key": "mc_fx_shadow_2",
+          "file": "fx_shadow/02.png",
+          "w": 633,
+          "h": 625,
+          "px": 321.0,
+          "py": 320.0
+        },
+        {
+          "key": "mc_fx_shadow_3",
+          "file": "fx_shadow/03.png",
+          "w": 598,
+          "h": 526,
+          "px": 302.0,
+          "py": 244.0
+        }
+      ],
+      "referenceHeight": 419,
+      "referenceWidth": 428,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_shadow.png",
+      "microframes": 4
+    },
+    "fx_rift": {
+      "id": "fx_rift",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_rift_0",
+          "file": "fx_rift/00.png",
+          "w": 288,
+          "h": 630,
+          "px": 119.0,
+          "py": 323.0
+        },
+        {
+          "key": "mc_fx_rift_1",
+          "file": "fx_rift/01.png",
+          "w": 370,
+          "h": 652,
+          "px": 191.0,
+          "py": 326.0
+        },
+        {
+          "key": "mc_fx_rift_2",
+          "file": "fx_rift/02.png",
+          "w": 492,
+          "h": 647,
+          "px": 229.0,
+          "py": 326.0
+        },
+        {
+          "key": "mc_fx_rift_3",
+          "file": "fx_rift/03.png",
+          "w": 315,
+          "h": 620,
+          "px": 140.0,
+          "py": 321.0
+        }
+      ],
+      "referenceHeight": 546,
+      "referenceWidth": 184,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_rift.png",
+      "microframes": 4
+    },
+    "fx_flare": {
+      "id": "fx_flare",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_flare_0",
+          "file": "fx_flare/00.png",
+          "w": 372,
+          "h": 302,
+          "px": 184.0,
+          "py": 156.0
+        },
+        {
+          "key": "mc_fx_flare_1",
+          "file": "fx_flare/01.png",
+          "w": 584,
+          "h": 472,
+          "px": 301.0,
+          "py": 253.0
+        },
+        {
+          "key": "mc_fx_flare_2",
+          "file": "fx_flare/02.png",
+          "w": 620,
+          "h": 574,
+          "px": 307.0,
+          "py": 316.0
+        },
+        {
+          "key": "mc_fx_flare_3",
+          "file": "fx_flare/03.png",
+          "w": 507,
+          "h": 447,
+          "px": 265.0,
+          "py": 239.0
+        }
+      ],
+      "referenceHeight": 96,
+      "referenceWidth": 150,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_flare.png",
+      "microframes": 4
+    },
+    "fx_clock": {
+      "id": "fx_clock",
+      "kind": "fx",
+      "frames": [
+        {
+          "key": "mc_fx_clock_0",
+          "file": "fx_clock/00.png",
+          "w": 625,
+          "h": 624,
+          "px": 311.0,
+          "py": 317.0
+        },
+        {
+          "key": "mc_fx_clock_1",
+          "file": "fx_clock/01.png",
+          "w": 625,
+          "h": 624,
+          "px": 313.5,
+          "py": 317.0
+        },
+        {
+          "key": "mc_fx_clock_2",
+          "file": "fx_clock/02.png",
+          "w": 624,
+          "h": 625,
+          "px": 313.5,
+          "py": 321.5
+        },
+        {
+          "key": "mc_fx_clock_3",
+          "file": "fx_clock/03.png",
+          "w": 624,
+          "h": 625,
+          "px": 310.0,
+          "py": 322.5
+        }
+      ],
+      "referenceHeight": 574,
+      "referenceWidth": 584,
+      "sourceMaster": "assets_src\\prologue\\masters\\fx_clock.png",
+      "microframes": 4
+    },
+    "kiba_boots": {
+      "id": "kiba_boots",
+      "kind": "actor",
+      "frames": [
+        {
+          "key": "mc_kiba_boots_0",
+          "file": "kiba_boots/00.png",
+          "w": 403,
+          "h": 691,
+          "px": 201.0,
+          "py": 677
+        },
+        {
+          "key": "mc_kiba_boots_1",
+          "file": "kiba_boots/01.png",
+          "w": 454,
+          "h": 691,
+          "px": 217.5,
+          "py": 677
+        },
+        {
+          "key": "mc_kiba_boots_2",
+          "file": "kiba_boots/02.png",
+          "w": 477,
+          "h": 691,
+          "px": 238.0,
+          "py": 677
+        },
+        {
+          "key": "mc_kiba_boots_3",
+          "file": "kiba_boots/03.png",
+          "w": 427,
+          "h": 691,
+          "px": 218.5,
+          "py": 677
+        }
+      ],
+      "referenceHeight": 663,
+      "referenceWidth": 373,
+      "sourceMaster": "assets_src\\prologue\\masters\\kiba_boots.png",
+      "microframes": 4
+    }
+  }
+}

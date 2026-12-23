@@ -1,0 +1,293 @@
+.vv-glyph {
+  display: inline-block;
+  flex-shrink: 0;
+  aspect-ratio: 1;
+  background-color: currentColor;
+  mask: var(--glyph) center / contain no-repeat;
+}
+#vividity-tree {
+  --ink: #0a0e16;
+  --paper: #f3ead9;
+  --gold: #f6d58b;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  color: var(--paper);
+  background: radial-gradient(ellipse at 48% 65%, #1c2c46 0%, #0d1525 46%, #090b12 86%);
+  font: 15px system-ui, sans-serif;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: max(18px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+  box-sizing: border-box;
+  animation: vividity-enter .29s cubic-bezier(.2,.7,.2,1) both;
+}
+#vividity-tree::before {
+  content: "";
+  inset: 0;
+  position: fixed;
+  pointer-events: none;
+  background: repeating-linear-gradient(126deg,transparent 0 63px,#7787990c 64px 65px,transparent 67px 139px);
+}
+#vividity-tree * { box-sizing: border-box; }
+#vividity-tree button { font: inherit; color: inherit; cursor: pointer; }
+#vividity-tree button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+#vividity-tree button:disabled { cursor: default; opacity: .52; }
+#vividity-tree .vv-shell { max-width: 1500px; margin: auto; position: relative; }
+#vividity-tree header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 7px 20px;
+  padding: 8px 0 15px;
+  border-bottom: 1px solid #e8c58854;
+}
+#vividity-tree h1, #vividity-tree h2 { margin: 0; font-family: Georgia, serif; font-weight: normal; }
+#vividity-tree h1 { font-size: clamp(30px,5vw,66px); letter-spacing: -.042em; line-height: 1; }
+#vividity-tree .vv-return, #vividity-tree .vv-act {
+  border: 1px solid #e5b76991;
+  background: linear-gradient(115deg,#e9ad5425,#141b29 73%);
+  min-height: 42px;
+  padding: 8px 18px;
+  text-transform: uppercase;
+  font-size: .75rem;
+  font-weight: 730;
+  letter-spacing: .12em;
+}
+#vividity-tree .vv-return:hover, #vividity-tree .vv-act:not(:disabled):hover { background: #725329; }
+#vividity-tree .vv-wallet { color: var(--gold); display: flex; gap: 8px; align-items: center; font-weight: 650; }
+#vividity-tree .vv-wallet .vv-glyph { width: 24px; }
+#vividity-tree .vv-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; color: #bcc7d7; }
+#vividity-tree .vv-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 28%); gap: 24px; margin-top: 18px; }
+#vividity-tree .vv-viewport { overflow: auto; min-height: 320px; border-bottom: 1px solid #e8c58838; scrollbar-color: #e8c58870 #171d29; }
+#vividity-tree .vv-map { display: grid; grid-template-columns: repeat(5, 1fr); min-width: 620px; position: relative; height: clamp(325px, 61vh, 625px); }
+#vividity-tree .vv-wire { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#vividity-tree .vv-branch { text-align: center; padding: 13px 8px 0; z-index: 1; color: var(--branch); font-size: clamp(.58rem,1.1vw,.96rem); font-weight: 700; align-self: start; }
+#vividity-tree .vv-node {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: clamp(39px,4.25vw,62px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: #151d2c;
+  border: 1px solid #647188;
+  transform: translate(-50%, -50%) rotate(45deg);
+  color: var(--branch);
+  box-shadow: 0 0 0 4px #0e1422, inset 0 0 12px #0b1021;
+  transition: border-color .16s, box-shadow .16s, scale .16s;
+}
+#vividity-tree .vv-node > .vv-glyph { width: 78%; transform: rotate(-45deg); }
+#vividity-tree .vv-node[data-state=locked] > .vv-glyph { opacity: .52; }
+#vividity-tree .vv-node[data-state=available] { border-color: var(--branch); background: #26344a; }
+#vividity-tree .vv-node[data-state=owned], #vividity-tree .vv-node[data-state=equipped] {
+  border-color: var(--branch);
+  background: color-mix(in srgb,var(--branch),#0d1420 74%);
+}
+#vividity-tree .vv-node[data-state=equipped] { box-shadow: 0 0 0 4px #0e1422, 0 0 18px var(--branch); }
+#vividity-tree .vv-node:hover, #vividity-tree .vv-node[aria-pressed=true] {
+  border-color: white;
+  scale: 1.1;
+  z-index: 3;
+}
+#vividity-tree .vv-state-mark {
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+  width: 19px;
+  height: 19px;
+  background: #121b2c;
+  border: 1px solid #536077;
+  transform: rotate(-45deg);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+#vividity-tree .vv-state-mark .vv-glyph { width: 14px; }
+#vividity-tree .vv-detail {
+  --branch: #f6d58b;
+  background: linear-gradient(147deg,#1e2638,#111723 70%);
+  border: 1px solid #d8b87969;
+  border-top: 3px solid var(--branch);
+  padding: clamp(13px,2vw,24px);
+  min-width: 0;
+  min-height: 350px;
+  position: relative;
+}
+#vividity-tree .vv-detail h2 { font-size: clamp(24px,3vw,37px); line-height: 1.07; }
+#vividity-tree .vv-kicker, #vividity-tree .vv-binding {
+  color: var(--branch);
+  font-size: .68rem;
+  font-weight: 720;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+#vividity-tree .vv-detail p { line-height: 1.5; margin: .65em 0; }
+#vividity-tree .vv-req { color: #c8cfdc; font-size: .85em; }
+#vividity-tree .vv-act { width: 100%; margin-top: 8px; }
+#vividity-tree .vv-preview {
+  height: clamp(80px,19vh,190px);
+  border-bottom: 1px solid #e8c58838;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 78%,color-mix(in srgb,var(--branch),transparent 76%),transparent 70%);
+}
+#vividity-tree .vv-preview canvas { height: 100%; width: 100%; object-fit: contain; }
+#vividity-tree .vv-preview .vv-sigil { width: 65px; height: 65px; position: absolute; inset: 0; margin: auto; color: var(--branch); }
+#vividity-tree .vv-preview .vv-sigil .vv-glyph { width: 100%; height: 100%; }
+#vividity-tree .vv-detail.vv-awaken { animation: vividity-awaken .64s ease-out both; }
+#vividity-tree .vv-node.vv-awaken { animation: vividity-awaken .64s ease-out both; }
+#vividity-tree .vv-detail.vv-ascend { animation: vividity-ascend .95s ease-out both; }
+#vividity-tree .vv-notice { min-height: 1.6em; color: var(--gold); font-size: .85rem; }
+@keyframes vividity-enter { from { opacity: 0; translate: 0 10px; } to { opacity: 1; translate: 0 0; } }
+@keyframes vividity-awaken { from { box-shadow: 0 0 32px 5px var(--branch); filter: brightness(1.45); } to { box-shadow: 0 0 0 0 transparent; } }
+@keyframes vividity-ascend {
+  0% { box-shadow: inset 0 0 90px #fff5ae, 0 0 70px 20px #7facff; }
+  35% { box-shadow: inset 0 0 24px #fff5ae, 0 0 45px 10px #f6d58b; }
+  100% { box-shadow: inset 0 0 0 transparent, 0 0 0 transparent; }
+}
+@media(max-width: 850px) {
+  #vividity-tree .vv-body { grid-template-columns: 1fr; gap: 12px; }
+  #vividity-tree .vv-map { height: 340px; }
+  #vividity-tree .vv-detail { min-height: 0; }
+}
+@media(prefers-reduced-motion:reduce) { #vividity-tree, #vividity-tree * { animation-duration: 1ms !important; transition-duration: 1ms !important; } }
+
+#vividity-tree .vv-unlock-form {
+  width: min(570px, calc(100vw - 28px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  color: #fff0d1;
+  border: 1px solid #f6d58b;
+  padding: clamp(15px, 3vw, 30px);
+  background: radial-gradient(ellipse at 50% 42%, #3a4860, #121a2a 57%, #090e19 90%);
+  box-shadow: 0 22px 110px #03050c, 0 0 40px #d591481f, inset 0 0 64px #6883b420;
+  text-align: center;
+  animation: vividity-unlock .55s ease-out both;
+}
+#vividity-tree .vv-unlock-form::backdrop { background: #03050adc; }
+#vividity-tree .vv-unlock-emblem { width: 48px; height: 48px; margin: 0 auto 5px; color: #ffdc8e; }
+#vividity-tree .vv-unlock-emblem .vv-glyph { width: 100%; }
+#vividity-tree .vv-unlock-form h2 { font-size: clamp(24px, 6vw, 42px); }
+#vividity-tree .vv-unlock-art { position: relative; height: clamp(150px, 38dvh, 330px); isolation: isolate; }
+#vividity-tree .vv-unlock-art::before,
+#vividity-tree .vv-unlock-art::after {
+  content: "";
+  position: absolute;
+  inset: 14% 25%;
+  z-index: -1;
+  border: 1px solid #f6d58b66;
+  transform: rotate(45deg);
+  box-shadow: 0 0 20px #cc9d4830;
+  animation: vividity-gate 1.4s ease-out both;
+}
+#vividity-tree .vv-unlock-art::after { inset: 21% 31%; border-color: #9cbdff56; animation-delay: 90ms; }
+#vividity-tree .vv-unlock-art canvas { width: 100%; height: 100%; object-fit: contain; }
+#vividity-tree .vv-unlock-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+#vividity-tree .vv-unlock-actions button { width: auto; margin: 0; color: inherit; }
+#vividity-tree .vv-unlock-actions .vv-act { color: #19130e; background: linear-gradient(110deg, #f8e3ae, #cc9649); }
+#vividity-tree .vv-unlock-actions .vv-act:hover { background: #ffdf99; }
+@keyframes vividity-unlock { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+@keyframes vividity-gate { from { opacity: 0; scale: .74; } 47% { opacity: 1; } to { opacity: .58; scale: 1; } }
+
+#vividity-tree {
+  background: linear-gradient(115deg,#070a12cf,#0b17236b 50%,#080b13c5), var(--vv-sanctuary) center / cover fixed;
+}
+#vividity-tree::before {
+  background: linear-gradient(0deg,#070912ca,transparent 35%);
+}
+#vividity-tree header {
+  padding: 11px 0 19px;
+  border-image: linear-gradient(90deg,#e7cb91,#a3814460 50%,transparent) 1;
+}
+#vividity-tree h1, #vividity-tree h2 {
+  font-family: "Arial Black", system-ui, sans-serif;
+  font-weight: 850;
+  color: #f8edda;
+  text-shadow: 0 2px 1px #06070a, 0 12px 26px #000a;
+}
+#vividity-tree h1 { text-transform: uppercase; letter-spacing: -.055em; }
+#vividity-tree.vv-leave { animation: vividity-leave .18s ease-in both; pointer-events: none; }
+@keyframes vividity-leave { to { opacity: 0; translate: 0 4px; } }
+#vividity-tree .vv-return, #vividity-tree .vv-act {
+  border: 0;
+  background: var(--vv-plaque) center / 100% 100% no-repeat;
+  color: #fbebc9;
+  padding: 12px 25px;
+  min-height: 49px;
+  transition: filter .15s, scale .15s;
+}
+#vividity-tree .vv-return:hover, #vividity-tree .vv-act:not(:disabled):hover {
+  background: var(--vv-plaque) center / 100% 100% no-repeat;
+  filter: brightness(1.35);
+}
+#vividity-tree .vv-return:active, #vividity-tree .vv-act:not(:disabled):active { scale: .97; }
+#vividity-tree .ui-art { width: 100%; height: 100%; object-fit: contain; display: block; }
+#vividity-tree .vv-wallet .ui-art { width: 30px; height: 30px; }
+#vividity-tree .vv-progress { display: grid; gap: 3px; min-width: 105px; }
+#vividity-tree .vv-progress-track { width: 100%; height: 4px; accent-color: #e6c17c; }
+#vividity-tree .vv-viewport { border-bottom-color: #d1b07865; }
+#vividity-tree .vv-branch {
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  text-shadow: 0 2px 3px #000;
+}
+#vividity-tree .vv-node {
+  transform: translate(-50%, -50%);
+  border-radius: 22% 22% 16% 16%;
+  border-color: color-mix(in srgb,var(--branch),#1a1d26 50%);
+  background: radial-gradient(ellipse at 60% 26%, color-mix(in srgb,var(--branch),#0c1020 76%), #0c111c 80%);
+  box-shadow: 0 0 0 3px #080b15cc, inset 0 0 12px #060811;
+}
+#vividity-tree .vv-node > .ui-art { width: 84%; height: 84%; position: absolute; inset: 8%; }
+#vividity-tree .vv-node[data-state=locked] > .ui-art { opacity: .56; filter: grayscale(.85); }
+#vividity-tree .vv-node[data-state=owned] { border-color: color-mix(in srgb,var(--branch),#0e1320 25%); }
+#vividity-tree .vv-node[data-state=equipped] { box-shadow: 0 0 19px color-mix(in srgb,var(--branch),transparent 42%), inset 0 0 12px #000; }
+#vividity-tree .vv-state-mark {
+  border: 0;
+  background: #101521;
+  box-shadow: 0 1px 5px #000;
+  transform: none;
+  right: -8px;
+  bottom: -7px;
+  width: 23px;
+  height: 23px;
+}
+#vividity-tree .vv-state-mark .ui-art { width: 85%; height: 85%; }
+#vividity-tree .vv-detail {
+  background: linear-gradient(150deg,#172335df,#090d17f5 75%);
+  box-shadow: 0 20px 45px #0006;
+  border: 1px solid #ba9c665e;
+  border-top: 3px solid var(--branch);
+}
+#vividity-tree .vv-preview {
+  background: radial-gradient(ellipse at 50% 77%,color-mix(in srgb,var(--branch),transparent 78%),transparent 70%);
+}
+#vividity-tree .vv-preview .vv-sigil { width: 78px; height: 78px; }
+#vividity-tree .vv-unlock-skill { text-align: center; border-top: 3px solid var(--branch); }
+#vividity-tree .vv-skill-medallion {
+  width: 130px;
+  height: 130px;
+  padding: 10px;
+  margin: 0 auto 13px;
+  filter: drop-shadow(0 0 17px var(--branch));
+  animation: vv-medallion .60s cubic-bezier(.15,.8,.2,1) both;
+}
+#vividity-tree .vv-unlock-ascension .vv-unlock-art::before {
+  content: "";
+  position: absolute;
+  inset: 1% 16% 3%;
+  background: var(--vv-halo) center / contain no-repeat;
+  opacity: .72;
+  animation: vv-ascension-halo 1.5s cubic-bezier(.13,.9,.26,1) both;
+  pointer-events: none;
+}
+#vividity-tree .vv-unlock-art canvas { position: relative; }
+#vividity-tree .vv-unlock-emblem .ui-art { max-width: 58px; margin: auto; }
+@keyframes vv-medallion { from { opacity: 0; scale: .74; } to { opacity: 1; scale: 1; } }
+@keyframes vv-ascension-halo { from { scale: .62; opacity: 0; rotate: -27deg; } 45% { opacity: .96; } to { scale: 1; opacity: .72; rotate: 0deg; } }
+@media (max-width: 850px) {
+  #vividity-tree .vv-body { gap: 15px; }
+  #vividity-tree .vv-return { min-height: 44px; }
+}

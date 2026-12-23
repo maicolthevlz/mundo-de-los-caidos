@@ -1,0 +1,4870 @@
+{
+  "assets": {
+    "cloud_anvil": {
+      "key": "l2_cloud_anvil",
+      "file": "l2/cloud_anvil.png",
+      "w": 759,
+      "h": 318,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_clouds.png",
+      "sourceRect": [
+        9,
+        93,
+        768,
+        411
+      ],
+      "native": true,
+      "sha256": "b54042040b977558c8db21e4a6543f87a0df7c4a87697baa84fcf2fa7765fe6a"
+    },
+    "cloud_mist": {
+      "key": "l2_cloud_mist",
+      "file": "l2/cloud_mist.png",
+      "w": 768,
+      "h": 255,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_clouds.png",
+      "sourceRect": [
+        768,
+        162,
+        1536,
+        417
+      ],
+      "native": true,
+      "sha256": "d4f75211c477c8a1427284b3f7b865358469f086a14e731f733fed8e6c4de794"
+    },
+    "cloud_rim": {
+      "key": "l2_cloud_rim",
+      "file": "l2/cloud_rim.png",
+      "w": 768,
+      "h": 341,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_clouds.png",
+      "sourceRect": [
+        0,
+        589,
+        768,
+        930
+      ],
+      "native": true,
+      "sha256": "2291a1b8c1a7e5634b4a56c857915700f5e568e0150ce15a924c67e1c98a4923"
+    },
+    "cloud_electric": {
+      "key": "l2_cloud_electric",
+      "file": "l2/cloud_electric.png",
+      "w": 759,
+      "h": 292,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_clouds.png",
+      "sourceRect": [
+        777,
+        614,
+        1536,
+        906
+      ],
+      "native": true,
+      "sha256": "d87ca342aa3790509b9850b10c8c26948552e7efb5b8e5c57c52b3000ef157e7"
+    },
+    "mountain_far": {
+      "key": "l2_mountain_far",
+      "file": "l2/mountain_far.png",
+      "w": 608,
+      "h": 167,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/mountain_ridges.png",
+      "sourceRect": [
+        7,
+        252,
+        615,
+        419
+      ],
+      "native": true,
+      "sha256": "21a5e673148cb939f7c4862ee0b4fb56203a291218c631b23269e0bdfe96784a"
+    },
+    "mountain_alpine": {
+      "key": "l2_mountain_alpine",
+      "file": "l2/mountain_alpine.png",
+      "w": 610,
+      "h": 213,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/mountain_ridges.png",
+      "sourceRect": [
+        637,
+        208,
+        1247,
+        421
+      ],
+      "native": true,
+      "sha256": "a56235011179a1bf70e71b043437c5554443a693142da96f95659826ff9d6232"
+    },
+    "mountain_saddle": {
+      "key": "l2_mountain_saddle",
+      "file": "l2/mountain_saddle.png",
+      "w": 616,
+      "h": 226,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/mountain_ridges.png",
+      "sourceRect": [
+        4,
+        863,
+        620,
+        1089
+      ],
+      "native": true,
+      "sha256": "17e5ba9160c5157cd883640d034906dda28d48b9e497d7525cfbb99f03d795da"
+    },
+    "mountain_peak": {
+      "key": "l2_mountain_peak",
+      "file": "l2/mountain_peak.png",
+      "w": 618,
+      "h": 339,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/mountain_ridges.png",
+      "sourceRect": [
+        634,
+        756,
+        1252,
+        1095
+      ],
+      "native": true,
+      "sha256": "d751a0755466d8f7e83e07b71faeff5eb96e40ad18d536ba926bee91464fbd80"
+    },
+    "boulder_snow": {
+      "key": "l2_boulder_snow",
+      "file": "l2/boulder_snow.png",
+      "w": 608,
+      "h": 274,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/frozen_geology.png",
+      "sourceRect": [
+        6,
+        213,
+        614,
+        487
+      ],
+      "native": true,
+      "sha256": "0b8a12afab6b8c3400404f1b3f7c58fc12a6ffe08d4fd1370bfc0bd852fcdd42"
+    },
+    "ice_cluster": {
+      "key": "l2_ice_cluster",
+      "file": "l2/ice_cluster.png",
+      "w": 605,
+      "h": 334,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/frozen_geology.png",
+      "sourceRect": [
+        640,
+        145,
+        1245,
+        479
+      ],
+      "native": true,
+      "sha256": "5245fd42ccfaf790fb277c282a2051c0d3dfdc48ee9946fc38f1470a4edd7121"
+    },
+    "cliff_step": {
+      "key": "l2_cliff_step",
+      "file": "l2/cliff_step.png",
+      "w": 610,
+      "h": 560,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/frozen_geology.png",
+      "sourceRect": [
+        8,
+        559,
+        618,
+        1119
+      ],
+      "native": true,
+      "sha256": "d66769e99577acf08fb6a18f62c86bf3c27b1004438557b96d8ad6e28d787e38"
+    },
+    "cliff_ice": {
+      "key": "l2_cliff_ice",
+      "file": "l2/cliff_ice.png",
+      "w": 615,
+      "h": 556,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/frozen_geology.png",
+      "sourceRect": [
+        639,
+        559,
+        1254,
+        1115
+      ],
+      "native": true,
+      "sha256": "97725712f0776dec900eea4d3b379db0796e9330d1036d9b6306ec1b48388a3a"
+    },
+    "column": {
+      "key": "l2_column",
+      "file": "l2/column.png",
+      "w": 449,
+      "h": 577,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/nordic_ruins.png",
+      "sourceRect": [
+        178,
+        20,
+        627,
+        597
+      ],
+      "native": true,
+      "sha256": "b99c3d2ff613ea5eccc94c3c975facc8122c9a0982c20becbd6cb43613e2fd81"
+    },
+    "arch": {
+      "key": "l2_arch",
+      "file": "l2/arch.png",
+      "w": 616,
+      "h": 583,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/nordic_ruins.png",
+      "sourceRect": [
+        627,
+        14,
+        1243,
+        597
+      ],
+      "native": true,
+      "sha256": "6ea23ea4280885e46c7934a5a8ba5f5fa766e38841a56b6fe86ae63587002efc"
+    },
+    "wall": {
+      "key": "l2_wall",
+      "file": "l2/wall.png",
+      "w": 615,
+      "h": 357,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/nordic_ruins.png",
+      "sourceRect": [
+        12,
+        763,
+        627,
+        1120
+      ],
+      "native": true,
+      "sha256": "09ce591736a4277202d79078a46b7124c90b83b5fac4f23d51a88293374a210a"
+    },
+    "stairs": {
+      "key": "l2_stairs",
+      "file": "l2/stairs.png",
+      "w": 616,
+      "h": 346,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/nordic_ruins.png",
+      "sourceRect": [
+        627,
+        774,
+        1243,
+        1120
+      ],
+      "native": true,
+      "sha256": "5dfeebce04011a1adcae88b49755d1214dd8d3acbfa0454277bfb4f40ba9957c"
+    },
+    "ground_snow": {
+      "key": "l2_ground_snow",
+      "file": "l2/ground_snow.png",
+      "w": 1254,
+      "h": 1254,
+      "kind": "material",
+      "source": "assets_src/level2/masters/snow_surface.png",
+      "sourceRect": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "native": true,
+      "sha256": "e7ba87edd7c2edc90263fe3bc46aa1db3c2ec150213d534406081794f506fd5d"
+    },
+    "snow_patch": {
+      "key": "l2_snow_patch",
+      "file": "l2/snow_patch.png",
+      "w": 822,
+      "h": 303,
+      "kind": "decal_sheet",
+      "source": "assets_src/level2/masters/snow_decals.png",
+      "sourceRect": [
+        45,
+        93,
+        867,
+        396
+      ],
+      "native": true,
+      "sha256": "1675f2ab6de959546dd7f7a211f4bef43e4a0e74ea32b30e155bf60b5c763e41"
+    },
+    "snow_crack": {
+      "key": "l2_snow_crack",
+      "file": "l2/snow_crack.png",
+      "w": 815,
+      "h": 154,
+      "kind": "decal_sheet",
+      "source": "assets_src/level2/masters/snow_decals.png",
+      "sourceRect": [
+        917,
+        169,
+        1732,
+        323
+      ],
+      "native": true,
+      "sha256": "812c027dd4ad90df793b33a9061877f2c79c321e070c090db8dc341519948d4a"
+    },
+    "ice_patch": {
+      "key": "l2_ice_patch",
+      "file": "l2/ice_patch.png",
+      "w": 805,
+      "h": 294,
+      "kind": "decal_sheet",
+      "source": "assets_src/level2/masters/snow_decals.png",
+      "sourceRect": [
+        44,
+        528,
+        849,
+        822
+      ],
+      "native": true,
+      "sha256": "b0b20084a076d5b06b4e02338905991e2fd3347df5007300110a28a1811d9df2"
+    },
+    "rune_patch": {
+      "key": "l2_rune_patch",
+      "file": "l2/rune_patch.png",
+      "w": 835,
+      "h": 385,
+      "kind": "decal_sheet",
+      "source": "assets_src/level2/masters/snow_decals.png",
+      "sourceRect": [
+        911,
+        468,
+        1746,
+        853
+      ],
+      "native": true,
+      "sha256": "083521fc171e79b6bdc3e98549b21d9fd3e1d562cbc2457b9c6046a1c880f6f9"
+    },
+    "banner": {
+      "key": "l2_banner",
+      "file": "l2/banner.png",
+      "w": 389,
+      "h": 620,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_details.png",
+      "sourceRect": [
+        144,
+        4,
+        533,
+        624
+      ],
+      "native": true,
+      "sha256": "2de0c5598c18a53942755a91fd04e2c1beec3fd17225ef2cb1919c81b221ffb5"
+    },
+    "chain": {
+      "key": "l2_chain",
+      "file": "l2/chain.png",
+      "w": 318,
+      "h": 617,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_details.png",
+      "sourceRect": [
+        774,
+        4,
+        1092,
+        621
+      ],
+      "native": true,
+      "sha256": "a4bf1f84a4db744af3fde60399c54c8be16327d7a0d9525c1302f219b064d7e3"
+    },
+    "brazier": {
+      "key": "l2_brazier",
+      "file": "l2/brazier.png",
+      "w": 535,
+      "h": 553,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_details.png",
+      "sourceRect": [
+        95,
+        664,
+        630,
+        1217
+      ],
+      "native": true,
+      "sha256": "a32b54ecae808b5ae19b271dea4107e4d4ed5c1aea6ae7b5fc2da0d6b08fab3f"
+    },
+    "weapons": {
+      "key": "l2_weapons",
+      "file": "l2/weapons.png",
+      "w": 613,
+      "h": 433,
+      "kind": "module_sheet",
+      "source": "assets_src/level2/masters/storm_details.png",
+      "sourceRect": [
+        630,
+        768,
+        1243,
+        1201
+      ],
+      "native": true,
+      "sha256": "f2b0729da320f3e50e798eeea297e7a88cb57cf7b6e73fbfd5a496801b1701d1"
+    },
+    "prop_log_broken_intact": {
+      "key": "l2_env_prop_log_broken_intact",
+      "file": "l2/prop_log_broken_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        0,
+        0,
+        591,
+        444
+      ],
+      "native": true,
+      "sha256": "3e74a7be76a603fb4a4d6ba36c595460edb204e9fc6d332da9ac0a6e3fac78dc",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8854539659288194,
+      "kindDetail": "destructible",
+      "family": "log_broken",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "registration": [
+        89,
+        353
+      ]
+    },
+    "prop_log_broken_damage1": {
+      "key": "l2_env_prop_log_broken_damage1",
+      "file": "l2/prop_log_broken_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        591,
+        0,
+        1183,
+        444
+      ],
+      "native": true,
+      "sha256": "7732ee355a478df2adacb652578c52d345d4e13a70e695110392debceca638df",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8864881727430556,
+      "kindDetail": "destructible",
+      "family": "log_broken",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "registration": [
+        92,
+        353
+      ]
+    },
+    "prop_log_broken_damage2": {
+      "key": "l2_env_prop_log_broken_damage2",
+      "file": "l2/prop_log_broken_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        1183,
+        0,
+        1774,
+        444
+      ],
+      "native": true,
+      "sha256": "cb1cf6034c3cab8c0024585b849e1dba6025e41ccb058dbdd135532a0ae68c8c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8873240152994791,
+      "kindDetail": "destructible",
+      "family": "log_broken",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "registration": [
+        89,
+        353
+      ]
+    },
+    "prop_log_broken_critical": {
+      "key": "l2_env_prop_log_broken_critical",
+      "file": "l2/prop_log_broken_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        0,
+        444,
+        591,
+        887
+      ],
+      "native": true,
+      "sha256": "3b9f10cc5bab1270600ef35f438a8eb4dc45adb39e1b84f180bc54a3b21390af",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8936377631293403,
+      "kindDetail": "destructible",
+      "family": "log_broken",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "registration": [
+        88,
+        346
+      ]
+    },
+    "prop_log_broken_destroyed": {
+      "key": "l2_env_prop_log_broken_destroyed",
+      "file": "l2/prop_log_broken_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        591,
+        444,
+        1183,
+        887
+      ],
+      "native": true,
+      "sha256": "aa8936c4f1279ff6b4a8560e55fb9f3f1729b2eee5c0030074c5073f9cfe1234",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9364437527126737,
+      "kindDetail": "destructible",
+      "family": "log_broken",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "registration": [
+        90,
+        351
+      ]
+    },
+    "prop_log_broken_debris": {
+      "key": "l2_env_prop_log_broken_debris",
+      "file": "l2/prop_log_broken_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        1183,
+        444,
+        1774,
+        887
+      ],
+      "native": true,
+      "sha256": "867be65efcc67c78e8cf211e0567c99adbe17494b4d6d850348446fb67ecaddd",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9631466335720487,
+      "kindDetail": "destructible",
+      "family": "log_broken",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "registration": [
+        92,
+        354
+      ]
+    },
+    "prop_column_ruin_intact": {
+      "key": "l2_env_prop_column_ruin_intact",
+      "file": "l2/prop_column_ruin_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native": true,
+      "sha256": "9686a3288515e14edc70d295fd0fd4cbf8e433186fce2e045d1b59c4cea85ed4",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8942362467447916,
+      "kindDetail": "destructible",
+      "family": "column_ruin",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "registration": [
+        100,
+        207
+      ]
+    },
+    "prop_column_ruin_damage1": {
+      "key": "l2_env_prop_column_ruin_damage1",
+      "file": "l2/prop_column_ruin_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "native": true,
+      "sha256": "93d2d8eac3c1caccd2e2508e5b16d01dfaef70c4bf62a21bc141797d043bdb8a",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8948737250434028,
+      "kindDetail": "destructible",
+      "family": "column_ruin",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "registration": [
+        120,
+        207
+      ]
+    },
+    "prop_column_ruin_damage2": {
+      "key": "l2_env_prop_column_ruin_damage2",
+      "file": "l2/prop_column_ruin_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "native": true,
+      "sha256": "322c74844d7e5bd88f6749748a18d8d13bf309a070d04ee97005f8007473a845",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8947228325737847,
+      "kindDetail": "destructible",
+      "family": "column_ruin",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "registration": [
+        139,
+        206
+      ]
+    },
+    "prop_column_ruin_critical": {
+      "key": "l2_env_prop_column_ruin_critical",
+      "file": "l2/prop_column_ruin_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "native": true,
+      "sha256": "602b0a69154145a31eab89d87d1c347d0476a2f93955cf66fced0860472cb2d2",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8938988579644097,
+      "kindDetail": "destructible",
+      "family": "column_ruin",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "registration": [
+        113,
+        203
+      ]
+    },
+    "prop_column_ruin_destroyed": {
+      "key": "l2_env_prop_column_ruin_destroyed",
+      "file": "l2/prop_column_ruin_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "native": true,
+      "sha256": "2604625cc78511946d01f1167cbd9fe98fc0adbc26394f87455ea7f991b332d5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9134334988064237,
+      "kindDetail": "destructible",
+      "family": "column_ruin",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "registration": [
+        129,
+        214
+      ]
+    },
+    "prop_column_ruin_debris": {
+      "key": "l2_env_prop_column_ruin_debris",
+      "file": "l2/prop_column_ruin_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "native": true,
+      "sha256": "f5a073104098a9f5dd951868fc51cd3ceaef3e66983837fffedfc6d36bda45c4",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9619072808159722,
+      "kindDetail": "destructible",
+      "family": "column_ruin",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "registration": [
+        144,
+        221
+      ]
+    },
+    "prop_statue_ruin_intact": {
+      "key": "l2_env_prop_statue_ruin_intact",
+      "file": "l2/prop_statue_ruin_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native": true,
+      "sha256": "0d54e6fcccbb7ab7a3b7cbd750bed38377c53f696dbf35c28c0ead1fccc88bc7",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8648562961154513,
+      "kindDetail": "destructible",
+      "family": "statue_ruin",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "registration": [
+        118,
+        205
+      ]
+    },
+    "prop_statue_ruin_damage1": {
+      "key": "l2_env_prop_statue_ruin_damage1",
+      "file": "l2/prop_statue_ruin_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "native": true,
+      "sha256": "2946a636d008c9276c2fb93cb50727e19dd0b3d3669a865ef2a2722d02c25861",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8649512396918403,
+      "kindDetail": "destructible",
+      "family": "statue_ruin",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "registration": [
+        127,
+        205
+      ]
+    },
+    "prop_statue_ruin_damage2": {
+      "key": "l2_env_prop_statue_ruin_damage2",
+      "file": "l2/prop_statue_ruin_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "native": true,
+      "sha256": "059f6f44b72cdf6a649d0fe6c17be6f928321cd3547547480217d03b233d1947",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8642154269748263,
+      "kindDetail": "destructible",
+      "family": "statue_ruin",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "registration": [
+        132,
+        204
+      ]
+    },
+    "prop_statue_ruin_critical": {
+      "key": "l2_env_prop_statue_ruin_critical",
+      "file": "l2/prop_statue_ruin_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "native": true,
+      "sha256": "83beb681503b295248822b00771450a6cf363ecb8622ad7cd1946839c473e03c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8621978759765625,
+      "kindDetail": "destructible",
+      "family": "statue_ruin",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "registration": [
+        132,
+        203
+      ]
+    },
+    "prop_statue_ruin_destroyed": {
+      "key": "l2_env_prop_statue_ruin_destroyed",
+      "file": "l2/prop_statue_ruin_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "native": true,
+      "sha256": "f96dae368b9460c063ad28688c823cf08ae356deccffcb2aaa1fcf549aaab81a",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9266849093967013,
+      "kindDetail": "destructible",
+      "family": "statue_ruin",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "registration": [
+        126,
+        202
+      ]
+    },
+    "prop_statue_ruin_debris": {
+      "key": "l2_env_prop_statue_ruin_debris",
+      "file": "l2/prop_statue_ruin_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "native": true,
+      "sha256": "ebfdb6e0f83240059dfb1714ec7068a48067128e67cfd51044eb81e7150c6a04",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9637366400824653,
+      "kindDetail": "destructible",
+      "family": "statue_ruin",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "registration": [
+        134,
+        204
+      ]
+    },
+    "sky": {
+      "key": "l2_sky",
+      "file": "l2/sky.png",
+      "w": 3840,
+      "h": 1080,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/02_sky/lvl2_sky_storm_base_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "13367d38ab8573ed8a4174d48cc38c0532f4b210f098562c56a23b446360f83d"
+    },
+    "tree_dead_1": {
+      "key": "l2_tree_dead_1",
+      "file": "l2/tree_dead_1.png",
+      "w": 757,
+      "h": 1032,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/06_dead_forest/lvl2_dead_tree_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "ae0404e5e28b436622d80e506064834e6cdad28d0d95daf4cf6c3a3e4674d408"
+    },
+    "tree_dead_2": {
+      "key": "l2_tree_dead_2",
+      "file": "l2/tree_dead_2.png",
+      "w": 781,
+      "h": 1020,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/06_dead_forest/lvl2_dead_tree_02.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "79946a75a303290ba097a7764e51f7f9e88dde5accadc67c261907750296abae"
+    },
+    "ground_rock": {
+      "key": "l2_ground_rock",
+      "file": "l2/ground_rock.png",
+      "w": 2048,
+      "h": 2048,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/01_textures/lvl2_tex_rock_dark_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "546073b3a9062ca2e2b3f50817b09290eba0dd8c86c97a2c58b9758aef6acec9"
+    },
+    "ground_wet": {
+      "key": "l2_ground_wet",
+      "file": "l2/ground_wet.png",
+      "w": 1536,
+      "h": 1536,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/01_textures/lvl2_tex_rock_wet_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "ddf34eca1b4c4f6a30efda0817f3a440afad4585804987a485c6d716d6f334ff"
+    },
+    "ground_mud": {
+      "key": "l2_ground_mud",
+      "file": "l2/ground_mud.png",
+      "w": 2048,
+      "h": 2048,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/01_textures/lvl2_tex_dead_earth_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "e2bfdfe9e93e4e59181b5997028006a598230c9d276e4a2e2b0dbecff73a833c"
+    },
+    "ground_tiles": {
+      "key": "l2_ground_tiles",
+      "file": "l2/ground_tiles.png",
+      "w": 2048,
+      "h": 2048,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/01_textures/lvl2_tex_ancient_tiles_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "c247fb88651271094dec54ef2e9d5ffa2d15f51a8522b410bd5fcf06dd4dce8b"
+    },
+    "ground_cracked": {
+      "key": "l2_ground_cracked",
+      "file": "l2/ground_cracked.png",
+      "w": 2048,
+      "h": 2048,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/01_textures/lvl2_tex_ancient_tiles_cracked_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "66f1186eb0fbd9c331431a75dbe3f604ff7d6901150cdb16f2d10ce6c9fb3883"
+    },
+    "ground_scorched": {
+      "key": "l2_ground_scorched",
+      "file": "l2/ground_scorched.png",
+      "w": 2048,
+      "h": 2048,
+      "kind": "existing ZIP",
+      "source": "assets_src/level2/original-pack/level2_assets_final/01_textures/lvl2_tex_storm_scorched_rock_01.png",
+      "native": false,
+      "provenance": "Existing delivered file; original pack documents upsampling/material variants.",
+      "sha256": "a394e52262a2a3c8a7aa5dbc2ddd128b53cb9ca349b29253dbca13ab26ad7d84"
+    },
+    "pine_snow": {
+      "key": "l2_pine_snow",
+      "file": "l2/pine_snow.png",
+      "w": 569,
+      "h": 671,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/alpine_nature.png",
+      "sourceRect": [
+        27,
+        7,
+        596,
+        678
+      ],
+      "native": true,
+      "sha256": "0c39f37205460b50f38cd657ca40ab5b2f9979367e78fc99de8c9ded5e2b5727",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.6076521939554582,
+      "generation": "alpine_nature",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "pine_broken": {
+      "key": "l2_pine_broken",
+      "file": "l2/pine_broken.png",
+      "w": 450,
+      "h": 617,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/alpine_nature.png",
+      "sourceRect": [
+        744,
+        28,
+        1194,
+        645
+      ],
+      "native": true,
+      "sha256": "e13a2cd790a819ea312893b50c2ffa5001002b11e5ec20cf08abbc6c437ec8d5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8029029353502611,
+      "generation": "alpine_nature",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "fallen_trunk": {
+      "key": "l2_fallen_trunk",
+      "file": "l2/fallen_trunk.png",
+      "w": 648,
+      "h": 403,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/alpine_nature.png",
+      "sourceRect": [
+        10,
+        766,
+        658,
+        1169
+      ],
+      "native": true,
+      "sha256": "00a2779be16907b1a91e9182452bf7b216233ac9d4b0df9b9704ea529ad40978",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.634764727506663,
+      "generation": "alpine_nature",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "frozen_shrub": {
+      "key": "l2_frozen_shrub",
+      "file": "l2/frozen_shrub.png",
+      "w": 540,
+      "h": 361,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/alpine_nature.png",
+      "sourceRect": [
+        680,
+        795,
+        1220,
+        1156
+      ],
+      "native": true,
+      "sha256": "dc96bb03f70dc3686461695f27431e6698aa2d156079c9c0e026b8c539a9ac00",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.6822406894429055,
+      "generation": "alpine_nature",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "warrior_statue": {
+      "key": "l2_warrior_statue",
+      "file": "l2/warrior_statue.png",
+      "w": 499,
+      "h": 656,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/thor_architecture_v2.png",
+      "sourceRect": [
+        58,
+        581,
+        557,
+        1237
+      ],
+      "native": true,
+      "sha256": "825bb147c60581a982b435c78cd8a8a3b008851f87aea4836808a3466439132f",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.42359108460824085,
+      "generation": "thor_architecture_v2",
+      "seamlessProcessed": false,
+      "visualReview": "upper two cells require individual replacement: artwork touches boundary"
+    },
+    "monolith": {
+      "key": "l2_monolith",
+      "file": "l2/monolith.png",
+      "w": 479,
+      "h": 652,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/thor_architecture_v2.png",
+      "sourceRect": [
+        687,
+        580,
+        1166,
+        1232
+      ],
+      "native": true,
+      "sha256": "85f7b40b6e7d65510931c1cfd9b1b67c37c8080c23980d0c2166669cfa2b6ad4",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.540876314407572,
+      "generation": "thor_architecture_v2",
+      "seamlessProcessed": false,
+      "visualReview": "upper two cells require individual replacement: artwork touches boundary"
+    },
+    "prop_barrel_wood_intact": {
+      "key": "l2_env_prop_barrel_wood_intact",
+      "file": "l2/prop_barrel_wood_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native": true,
+      "sha256": "df126aeb897e60b4720472e0fc1ef7cb5778539b6ac66c2a07d10a6322580c6c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8340640597873263,
+      "kindDetail": "destructible",
+      "family": "barrel_wood",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "registration": [
+        124,
+        237
+      ]
+    },
+    "prop_barrel_wood_damage1": {
+      "key": "l2_env_prop_barrel_wood_damage1",
+      "file": "l2/prop_barrel_wood_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "native": true,
+      "sha256": "0ea9a473381b21847ac6ef5ee342e91bd243fea40e403fc0f7f427d49e79aced",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8338216145833334,
+      "kindDetail": "destructible",
+      "family": "barrel_wood",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "registration": [
+        131,
+        237
+      ]
+    },
+    "prop_barrel_wood_damage2": {
+      "key": "l2_env_prop_barrel_wood_damage2",
+      "file": "l2/prop_barrel_wood_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "native": true,
+      "sha256": "a33c3e748f4d5b6cd2d0c6c2824a6345c12a3fa8d41d458035d9f6356d233f4b",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8318752712673612,
+      "kindDetail": "destructible",
+      "family": "barrel_wood",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "registration": [
+        134,
+        237
+      ]
+    },
+    "prop_barrel_wood_critical": {
+      "key": "l2_env_prop_barrel_wood_critical",
+      "file": "l2/prop_barrel_wood_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "native": true,
+      "sha256": "8af05539e74561fc41bdb72aae573bf0f8b443e85f9f7a047ba68823c4bd4244",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8340216742621528,
+      "kindDetail": "destructible",
+      "family": "barrel_wood",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "registration": [
+        129,
+        243
+      ]
+    },
+    "prop_barrel_wood_destroyed": {
+      "key": "l2_env_prop_barrel_wood_destroyed",
+      "file": "l2/prop_barrel_wood_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "native": true,
+      "sha256": "d2347c8acaf03f6536df7ccf8e110a885a40013bf29d98e41d1da549e72b7457",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9014078776041666,
+      "kindDetail": "destructible",
+      "family": "barrel_wood",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "registration": [
+        130,
+        244
+      ]
+    },
+    "prop_barrel_wood_debris": {
+      "key": "l2_env_prop_barrel_wood_debris",
+      "file": "l2/prop_barrel_wood_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "native": true,
+      "sha256": "b008b26bbb203bab5db5fd1b31d0457d3934d6ae79f0e65610a0cab979d48bcd",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9793718126085069,
+      "kindDetail": "destructible",
+      "family": "barrel_wood",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "registration": [
+        134,
+        256
+      ]
+    },
+    "prop_barricade_wood_intact": {
+      "key": "l2_env_prop_barricade_wood_intact",
+      "file": "l2/prop_barricade_wood_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        0,
+        0,
+        572,
+        458
+      ],
+      "native": true,
+      "sha256": "2fd913c3448358ab076500a9719d5360bdfbe6257b1357e541caa3fbbe89dc3e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8305291069878472,
+      "kindDetail": "destructible",
+      "family": "barricade_wood",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "registration": [
+        96,
+        319
+      ]
+    },
+    "prop_barricade_wood_damage1": {
+      "key": "l2_env_prop_barricade_wood_damage1",
+      "file": "l2/prop_barricade_wood_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        572,
+        0,
+        1145,
+        458
+      ],
+      "native": true,
+      "sha256": "913dcb236dea4a7dd29f5bd26f8dbe1fa290a6c06b9efe77fc9351c352e95a94",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8331722683376737,
+      "kindDetail": "destructible",
+      "family": "barricade_wood",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "registration": [
+        96,
+        319
+      ]
+    },
+    "prop_barricade_wood_damage2": {
+      "key": "l2_env_prop_barricade_wood_damage2",
+      "file": "l2/prop_barricade_wood_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        1145,
+        0,
+        1717,
+        458
+      ],
+      "native": true,
+      "sha256": "c566affa9d89ca4952fb5741610dc9b9af5d4238083bda205feb15f9e6d12e7c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8448944091796875,
+      "kindDetail": "destructible",
+      "family": "barricade_wood",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "registration": [
+        96,
+        319
+      ]
+    },
+    "prop_barricade_wood_critical": {
+      "key": "l2_env_prop_barricade_wood_critical",
+      "file": "l2/prop_barricade_wood_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        0,
+        458,
+        572,
+        916
+      ],
+      "native": true,
+      "sha256": "0d39b27e640935e27be1af33d59071cedb8225be5590c6a36b62e6bd59294b61",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8714718288845487,
+      "kindDetail": "destructible",
+      "family": "barricade_wood",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "registration": [
+        96,
+        305
+      ]
+    },
+    "prop_barricade_wood_destroyed": {
+      "key": "l2_env_prop_barricade_wood_destroyed",
+      "file": "l2/prop_barricade_wood_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        572,
+        458,
+        1145,
+        916
+      ],
+      "native": true,
+      "sha256": "393671588b103f0cb2014c257e3d4b12d9dcd2419f3491642cca679afc383395",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9152543809678819,
+      "kindDetail": "destructible",
+      "family": "barricade_wood",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "registration": [
+        95,
+        305
+      ]
+    },
+    "prop_barricade_wood_debris": {
+      "key": "l2_env_prop_barricade_wood_debris",
+      "file": "l2/prop_barricade_wood_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        1145,
+        458,
+        1717,
+        916
+      ],
+      "native": true,
+      "sha256": "8326aba93ffbf4a938d89dccdcd198610b1e5ca4b75daf9c4c2ee606c5c65277",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9758860270182291,
+      "kindDetail": "destructible",
+      "family": "barricade_wood",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "registration": [
+        93,
+        321
+      ]
+    },
+    "prop_totem_intact": {
+      "key": "l2_env_prop_totem_intact",
+      "file": "l2/prop_totem_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native": true,
+      "sha256": "695e7c845b72d64b1c372de1133317607cbfbc5a72cf86b72e0cb713ae84fc15",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9096391465928819,
+      "kindDetail": "destructible",
+      "family": "totem",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "registration": [
+        94,
+        208
+      ]
+    },
+    "prop_totem_damage1": {
+      "key": "l2_env_prop_totem_damage1",
+      "file": "l2/prop_totem_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "native": true,
+      "sha256": "9046e173db8ba8d5ea8c5a41b24945aec99a8754af9f5c6e7f3ebd9b3f56d250",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9095679389105903,
+      "kindDetail": "destructible",
+      "family": "totem",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "registration": [
+        126,
+        208
+      ]
+    },
+    "prop_totem_damage2": {
+      "key": "l2_env_prop_totem_damage2",
+      "file": "l2/prop_totem_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "native": true,
+      "sha256": "f68521f33ab46b7079b8a3f2978a4fa2e8e44ea01f8ac23d02788f3c79f54238",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9117601182725694,
+      "kindDetail": "destructible",
+      "family": "totem",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "registration": [
+        158,
+        208
+      ]
+    },
+    "prop_totem_critical": {
+      "key": "l2_env_prop_totem_critical",
+      "file": "l2/prop_totem_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "native": true,
+      "sha256": "fb8e5e02d274a38a7bd2b03a313abda7a2170422b85bc6d4f09507e19d639447",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9161512586805556,
+      "kindDetail": "destructible",
+      "family": "totem",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "registration": [
+        94,
+        209
+      ]
+    },
+    "prop_totem_destroyed": {
+      "key": "l2_env_prop_totem_destroyed",
+      "file": "l2/prop_totem_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "native": true,
+      "sha256": "7f3ecb91846a16af67c0f4fc23750a1b98dcb2af3d927c8005309e72444d222d",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9612409803602431,
+      "kindDetail": "destructible",
+      "family": "totem",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "registration": [
+        126,
+        209
+      ]
+    },
+    "prop_totem_debris": {
+      "key": "l2_env_prop_totem_debris",
+      "file": "l2/prop_totem_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "native": true,
+      "sha256": "facd697585e7b350349bbccf6cac27848d58c82fd20f3b416b025faa83e8566e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9792056613498263,
+      "kindDetail": "destructible",
+      "family": "totem",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "registration": [
+        157,
+        223
+      ]
+    },
+    "prop_wood_struct_intact": {
+      "key": "l2_env_prop_wood_struct_intact",
+      "file": "l2/prop_wood_struct_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        0,
+        0,
+        447,
+        586
+      ],
+      "native": true,
+      "sha256": "9eb845365157ccc69919f765a142003794f2c2eea7b49c320dceb29acb6ada30",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8607991536458334,
+      "kindDetail": "destructible",
+      "family": "wood_struct",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "registration": [
+        136,
+        195
+      ]
+    },
+    "prop_wood_struct_damage1": {
+      "key": "l2_env_prop_wood_struct_damage1",
+      "file": "l2/prop_wood_struct_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        447,
+        0,
+        894,
+        586
+      ],
+      "native": true,
+      "sha256": "37da17da661500d699b39ffc49256b886a04305b20825cd56119e145e934b7a5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8598412407769097,
+      "kindDetail": "destructible",
+      "family": "wood_struct",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "registration": [
+        164,
+        195
+      ]
+    },
+    "prop_wood_struct_damage2": {
+      "key": "l2_env_prop_wood_struct_damage2",
+      "file": "l2/prop_wood_struct_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        894,
+        0,
+        1341,
+        586
+      ],
+      "native": true,
+      "sha256": "61db5482debe0b20e429a43aa44a7b8e0eeb6f52a06e9cc8298abc82a7b7dfff",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8600870768229166,
+      "kindDetail": "destructible",
+      "family": "wood_struct",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "registration": [
+        194,
+        196
+      ]
+    },
+    "prop_wood_struct_critical": {
+      "key": "l2_env_prop_wood_struct_critical",
+      "file": "l2/prop_wood_struct_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        0,
+        586,
+        447,
+        1173
+      ],
+      "native": true,
+      "sha256": "bd1452aefaefeb35b93c3441fea6467f356e01d38b4329c3800fe10bd55fe998",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8723839653862847,
+      "kindDetail": "destructible",
+      "family": "wood_struct",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "registration": [
+        147,
+        199
+      ]
+    },
+    "prop_wood_struct_destroyed": {
+      "key": "l2_env_prop_wood_struct_destroyed",
+      "file": "l2/prop_wood_struct_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        447,
+        586,
+        894,
+        1173
+      ],
+      "native": true,
+      "sha256": "c21f6be360f403a3bd72953681d4695121d96af8da1114840a03c29e404782b5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9369930691189237,
+      "kindDetail": "destructible",
+      "family": "wood_struct",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "registration": [
+        168,
+        203
+      ]
+    },
+    "prop_wood_struct_debris": {
+      "key": "l2_env_prop_wood_struct_debris",
+      "file": "l2/prop_wood_struct_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        894,
+        586,
+        1341,
+        1173
+      ],
+      "native": true,
+      "sha256": "e766f47f814ce23a1fcb4fb2d5f71a628fc1e9be941c825b7ecd63a29d840c47",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9708099365234375,
+      "kindDetail": "destructible",
+      "family": "wood_struct",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "registration": [
+        188,
+        203
+      ]
+    },
+    "temple": {
+      "key": "l2_temple",
+      "file": "l2/temple.png",
+      "w": 1435,
+      "h": 826,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/temple_full.png",
+      "sourceRect": [
+        51,
+        106,
+        1486,
+        932
+      ],
+      "native": true,
+      "sha256": "0c1ea52372ea34f8a8d8b64e0cf666ee3b85c1247a463b150c4c171ccb28213a",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4130742168715357,
+      "generation": "temple_full",
+      "seamlessProcessed": false,
+      "visualReview": "complete silhouette; replaces clipped first attempt"
+    },
+    "gate": {
+      "key": "l2_gate",
+      "file": "l2/gate.png",
+      "w": 1236,
+      "h": 1085,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/gate_full.png",
+      "sourceRect": [
+        9,
+        78,
+        1245,
+        1163
+      ],
+      "native": true,
+      "sha256": "f31c4c35c077014b4aad339f312a8707762645bb8d6fcc8580f8c309d0b545e5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4624051123737939,
+      "generation": "gate_full",
+      "seamlessProcessed": false,
+      "visualReview": "complete gate frame and transparent entrance"
+    },
+    "gate_leaf_left": {
+      "key": "l2_gate_leaf_left",
+      "file": "l2/gate_leaf_left.png",
+      "w": 227,
+      "h": 501,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/nordic_components.png",
+      "sourceRect": [
+        174,
+        18,
+        401,
+        519
+      ],
+      "native": true,
+      "sha256": "564bf2446ebc598e3ca9e8a6d8bed63b836ed2d0d96da34fdda1b1b3cefa321f",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.11049267104557405,
+      "generation": "nordic_components",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "gate_leaf_right": {
+      "key": "l2_gate_leaf_right",
+      "file": "l2/gate_leaf_right.png",
+      "w": 223,
+      "h": 500,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/nordic_components.png",
+      "sourceRect": [
+        616,
+        18,
+        839,
+        518
+      ],
+      "native": true,
+      "sha256": "cedc10327bc9c741097fb4a4618ba81d6bc0798333e836d2a1a4ce9c1a6b578b",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.11254708520179373,
+      "generation": "nordic_components",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_pole": {
+      "key": "l2_banner_pole",
+      "file": "l2/banner_pole.png",
+      "w": 275,
+      "h": 509,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/nordic_components.png",
+      "sourceRect": [
+        1125,
+        15,
+        1400,
+        524
+      ],
+      "native": true,
+      "sha256": "5ad813dda052024a0c3586ad37fddb1b0c81d814aa63c802fa1914003992cf2b",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8240114306126094,
+      "generation": "nordic_components",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "brazier_support": {
+      "key": "l2_brazier_support",
+      "file": "l2/brazier_support.png",
+      "w": 322,
+      "h": 369,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/nordic_components.png",
+      "sourceRect": [
+        99,
+        637,
+        421,
+        1006
+      ],
+      "native": true,
+      "sha256": "7ffd4b7f3059f1ce0a1e519a19f8c635defa70a39e7bcf9e9787316a46265f90",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3777710447911933,
+      "generation": "nordic_components",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "torch_support": {
+      "key": "l2_torch_support",
+      "file": "l2/torch_support.png",
+      "w": 415,
+      "h": 419,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/nordic_components.png",
+      "sourceRect": [
+        609,
+        579,
+        1024,
+        998
+      ],
+      "native": true,
+      "sha256": "89132c997c9c6a0abd182caf8b945c8258615f8eeae134c0e3a10a94bf394e07",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.6539091928573483,
+      "generation": "nordic_components",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "altar_nordic": {
+      "key": "l2_altar_nordic",
+      "file": "l2/altar_nordic.png",
+      "w": 495,
+      "h": 313,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/nordic_components.png",
+      "sourceRect": [
+        1024,
+        654,
+        1519,
+        967
+      ],
+      "native": true,
+      "sha256": "3a2a6b2a4c3cde7f5e190fafb042eb4eb865f5a54376ea871b358ce66f8a7ef9",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.1361603252977055,
+      "generation": "nordic_components",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "longhouse": {
+      "key": "l2_longhouse",
+      "file": "l2/longhouse.png",
+      "w": 602,
+      "h": 501,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/village.png",
+      "sourceRect": [
+        15,
+        15,
+        617,
+        516
+      ],
+      "native": true,
+      "sha256": "fee6aedd210c29d218857f703b26f84bf20aa6bfdb45049ee5db09c06fe034bd",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3564233658927991,
+      "generation": "village",
+      "seamlessProcessed": false,
+      "visualReview": "family inspected; tower lowest snow fringe touches source boundary; no upscale"
+    },
+    "house_ruined": {
+      "key": "l2_house_ruined",
+      "file": "l2/house_ruined.png",
+      "w": 593,
+      "h": 441,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/village.png",
+      "sourceRect": [
+        652,
+        77,
+        1245,
+        518
+      ],
+      "native": true,
+      "sha256": "9c263041b70af6e28b6bb68fa40f39b5f5275bb2f51676f2c71e574b2d5a3186",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4363224772764643,
+      "generation": "village",
+      "seamlessProcessed": false,
+      "visualReview": "family inspected; tower lowest snow fringe touches source boundary; no upscale"
+    },
+    "watchtower": {
+      "key": "l2_watchtower",
+      "file": "l2/watchtower.png",
+      "w": 422,
+      "h": 627,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/village.png",
+      "sourceRect": [
+        88,
+        603,
+        510,
+        1230
+      ],
+      "native": true,
+      "sha256": "0191925f1e57c8b986488ae721d2c04b09186280bc88fa59859f2dd024e92b4e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3973030378617807,
+      "generation": "village",
+      "seamlessProcessed": false,
+      "visualReview": "family inspected; tower lowest snow fringe touches source boundary; no upscale"
+    },
+    "village_wall": {
+      "key": "l2_village_wall",
+      "file": "l2/village_wall.png",
+      "w": 611,
+      "h": 336,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/village.png",
+      "sourceRect": [
+        631,
+        795,
+        1242,
+        1131
+      ],
+      "native": true,
+      "sha256": "86e5cd94846125d6ac20f929621c053dcbabb24643bc8946adb26c4fcec1f931",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3785314862442522,
+      "generation": "village",
+      "seamlessProcessed": false,
+      "visualReview": "family inspected; tower lowest snow fringe touches source boundary; no upscale"
+    },
+    "banner_cloth_0": {
+      "key": "l2_banner_cloth_0",
+      "file": "l2/banner_cloth_0.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        0,
+        0,
+        444,
+        444
+      ],
+      "native": true,
+      "sha256": "97d5b239c8d5b870f0ba20f0f4e63489296f7caec31732fdfe4a0150edc04763",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7240959463400408,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_cloth_1": {
+      "key": "l2_banner_cloth_1",
+      "file": "l2/banner_cloth_1.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        444,
+        0,
+        887,
+        444
+      ],
+      "native": true,
+      "sha256": "db4cb67e0dc117ce6ff9c0353261379fc2ae9666d5fa6b9c2bbf39914ed07449",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7239173228346457,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_cloth_2": {
+      "key": "l2_banner_cloth_2",
+      "file": "l2/banner_cloth_2.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        887,
+        0,
+        1330,
+        444
+      ],
+      "native": true,
+      "sha256": "b47d210cc1f2df1ff178c466ce649aafd1a69e4ace5573a566a243894d6ab49e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7220034995625547,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_cloth_3": {
+      "key": "l2_banner_cloth_3",
+      "file": "l2/banner_cloth_3.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        1330,
+        0,
+        1774,
+        444
+      ],
+      "native": true,
+      "sha256": "31792041ba229c75a41c4324b74a65d3c1c6a9d989dbf6999b32d15dc0f6f142",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7225685331000291,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_cloth_4": {
+      "key": "l2_banner_cloth_4",
+      "file": "l2/banner_cloth_4.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        0,
+        444,
+        444,
+        887
+      ],
+      "native": true,
+      "sha256": "f001a21cb81a3b2eac8dcb1d1ee5506903affc99a7914492886111b946c64317",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7178732866724993,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_cloth_5": {
+      "key": "l2_banner_cloth_5",
+      "file": "l2/banner_cloth_5.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        444,
+        444,
+        887,
+        887
+      ],
+      "native": true,
+      "sha256": "7a225d400ea49cf2f597951e5f77c133285024495cb69237df8b1c6dbe278734",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7171332750072907,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_cloth_6": {
+      "key": "l2_banner_cloth_6",
+      "file": "l2/banner_cloth_6.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        887,
+        444,
+        1330,
+        887
+      ],
+      "native": true,
+      "sha256": "7d396a8809642739c536fd5abb8970f00f70459f67bf3448d386e617411935af",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7209098862642169,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "banner_cloth_7": {
+      "key": "l2_banner_cloth_7",
+      "file": "l2/banner_cloth_7.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/banner_cloth.png",
+      "sourceRect": [
+        1330,
+        444,
+        1774,
+        887
+      ],
+      "native": true,
+      "sha256": "d0ef4b3782a0e55e0ba07a37c0301562f3099b9a01f7c3497fb73c2e71696ec9",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7250656167979003,
+      "generation": "banner_cloth",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_0": {
+      "key": "l2_flame_0",
+      "file": "l2/flame_0.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        0,
+        0,
+        444,
+        444
+      ],
+      "native": true,
+      "sha256": "d0ccf87025db5438c1e5a998bffa00060cbfa2797df989a8a12298cab851af64",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9471092155147274,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_1": {
+      "key": "l2_flame_1",
+      "file": "l2/flame_1.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        444,
+        0,
+        887,
+        444
+      ],
+      "native": true,
+      "sha256": "d1799e3235fd2880d32df990bd09d6e79d10d0855332216b86e107b2ce5edc08",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9406277340332458,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_2": {
+      "key": "l2_flame_2",
+      "file": "l2/flame_2.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        887,
+        0,
+        1330,
+        444
+      ],
+      "native": true,
+      "sha256": "ff87af6186a174e87e0a87d3fc5c8aecf3a4aeb66a9540dacc4eabf26f99cdd5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9295494313210849,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_3": {
+      "key": "l2_flame_3",
+      "file": "l2/flame_3.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        1330,
+        0,
+        1774,
+        444
+      ],
+      "native": true,
+      "sha256": "0823b034f31b046ca58c51c6319c39bb3519a03cf5aa4b5a5dbc5e9eb16db34d",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8988480606590843,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_4": {
+      "key": "l2_flame_4",
+      "file": "l2/flame_4.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        0,
+        444,
+        444,
+        887
+      ],
+      "native": true,
+      "sha256": "c892551353b16af9bf82b85a0bb9b5f24e80e47029dcd7a19b5eebf63b7694c1",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9418343540390784,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_5": {
+      "key": "l2_flame_5",
+      "file": "l2/flame_5.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        444,
+        444,
+        887,
+        887
+      ],
+      "native": true,
+      "sha256": "222efdc8586f00ad440a19dc5e4c585c6b93bf1b39dede394601e8ff736c41d7",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9326953922426363,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_6": {
+      "key": "l2_flame_6",
+      "file": "l2/flame_6.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        887,
+        444,
+        1330,
+        887
+      ],
+      "native": true,
+      "sha256": "c393bd9538e7aee9a9a91556819d611bfeefa14d03f476a4db06b1352d388306",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9295056867891514,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "flame_7": {
+      "key": "l2_flame_7",
+      "file": "l2/flame_7.png",
+      "w": 508,
+      "h": 540,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/torch_flame.png",
+      "sourceRect": [
+        1330,
+        444,
+        1774,
+        887
+      ],
+      "native": true,
+      "sha256": "2a8dc49413e84b78a8337f3a470ff01e8f8ab28c46fdf216235eac279b560838",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9363954505686789,
+      "generation": "torch_flame",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "prop_urn_old_intact": {
+      "key": "l2_env_prop_urn_old_intact",
+      "file": "l2/prop_urn_old_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native": true,
+      "sha256": "1e02829ac9e87fa4e349e9749984f0be0342c417fa6c203133424b70b27a236e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7645941840277778,
+      "kindDetail": "destructible",
+      "family": "urn_old",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "registration": [
+        130,
+        237
+      ]
+    },
+    "prop_urn_old_damage1": {
+      "key": "l2_env_prop_urn_old_damage1",
+      "file": "l2/prop_urn_old_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "native": true,
+      "sha256": "827d55ed05f523d82a4151b9ec24fb0c412eac8c3dcb6a77f02388ddce42e0cb",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7648824055989584,
+      "kindDetail": "destructible",
+      "family": "urn_old",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "registration": [
+        128,
+        236
+      ]
+    },
+    "prop_urn_old_damage2": {
+      "key": "l2_env_prop_urn_old_damage2",
+      "file": "l2/prop_urn_old_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "native": true,
+      "sha256": "7ece03b6222bded9b797fd897c12de498a6501e1d23c27e0fa0c8714f32ef3de",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7646382649739584,
+      "kindDetail": "destructible",
+      "family": "urn_old",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "registration": [
+        126,
+        235
+      ]
+    },
+    "prop_urn_old_critical": {
+      "key": "l2_env_prop_urn_old_critical",
+      "file": "l2/prop_urn_old_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "native": true,
+      "sha256": "bab0a99650297e43526ba5c05b7cba1db49fc625abcf7270db06a3224c42d3d0",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7783949110243056,
+      "kindDetail": "destructible",
+      "family": "urn_old",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "registration": [
+        132,
+        236
+      ]
+    },
+    "prop_urn_old_destroyed": {
+      "key": "l2_env_prop_urn_old_destroyed",
+      "file": "l2/prop_urn_old_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "native": true,
+      "sha256": "cf6587b29d1d360ce199388c7fedf9f33202a5a6dec9b36cbefe3dfc9326d0cd",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8863847520616319,
+      "kindDetail": "destructible",
+      "family": "urn_old",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "registration": [
+        128,
+        237
+      ]
+    },
+    "prop_urn_old_debris": {
+      "key": "l2_env_prop_urn_old_debris",
+      "file": "l2/prop_urn_old_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "native": true,
+      "sha256": "42daacb28d79e3fca80d2e3f21c14e5f3fdbe43f410291974e354249cae148e0",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8715905083550347,
+      "kindDetail": "destructible",
+      "family": "urn_old",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "registration": [
+        130,
+        255
+      ]
+    },
+    "prop_cart_intact": {
+      "key": "l2_env_prop_cart_intact",
+      "file": "l2/prop_cart_intact.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native": true,
+      "sha256": "77ea696a2ccd9a93e1387ef676f3f2177c3f1fd7100df64324883eeda1e2a878",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8602006700303819,
+      "kindDetail": "destructible",
+      "family": "cart",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "registration": [
+        128,
+        286
+      ]
+    },
+    "prop_cart_damage1": {
+      "key": "l2_env_prop_cart_damage1",
+      "file": "l2/prop_cart_damage1.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "native": true,
+      "sha256": "ab272a19d009ec6d1998827c79e7c09b403719c9dbdf79f5159243eb4ca325c5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.861419677734375,
+      "kindDetail": "destructible",
+      "family": "cart",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "registration": [
+        124,
+        287
+      ]
+    },
+    "prop_cart_damage2": {
+      "key": "l2_env_prop_cart_damage2",
+      "file": "l2/prop_cart_damage2.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "native": true,
+      "sha256": "29f881b5d7e12e6c2cf7e66ba8da83adce26496d1ef4ea68cea0c5bfea61c98d",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8680402967664931,
+      "kindDetail": "destructible",
+      "family": "cart",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "registration": [
+        126,
+        286
+      ]
+    },
+    "prop_cart_critical": {
+      "key": "l2_env_prop_cart_critical",
+      "file": "l2/prop_cart_critical.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "native": true,
+      "sha256": "8c3e5ff4dfe1cbd478917029f55dceaa665ad609415b64a2786f6acaf84e54cc",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.8712378607855903,
+      "kindDetail": "destructible",
+      "family": "cart",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "registration": [
+        136,
+        296
+      ]
+    },
+    "prop_cart_destroyed": {
+      "key": "l2_env_prop_cart_destroyed",
+      "file": "l2/prop_cart_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "native": true,
+      "sha256": "84985b39afa9ffee827741e9c6f5570a90f69cc3714cd35e0698c87041ffb1f9",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9074232313368056,
+      "kindDetail": "destructible",
+      "family": "cart",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "registration": [
+        132,
+        293
+      ]
+    },
+    "prop_cart_debris": {
+      "key": "l2_env_prop_cart_debris",
+      "file": "l2/prop_cart_debris.png",
+      "w": 768,
+      "h": 768,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "native": true,
+      "sha256": "84aea025a97a102fccbb7c7af97a51cd9717a9f30d0be9f52716cc5d16b46013",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.9320017496744791,
+      "kindDetail": "destructible",
+      "family": "cart",
+      "state": "debris",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "registration": [
+        130,
+        312
+      ]
+    },
+    "ground_divine": {
+      "key": "l2_ground_divine",
+      "file": "l2/ground_divine.png",
+      "w": 1254,
+      "h": 1254,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/arena_ground.png",
+      "sourceRect": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "native": true,
+      "sha256": "c5e994145c0e1bceadafe28ad7bafe2fad483f8a672ad7ca54c3ed54f8f99333",
+      "alphaRange": [
+        255,
+        255
+      ],
+      "transparentPixelFraction": 0.0,
+      "generation": "arena_ground",
+      "seamlessProcessed": true,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "ground_frozen_trail": {
+      "key": "l2_ground_frozen_trail",
+      "file": "l2/ground_frozen_trail.png",
+      "w": 1254,
+      "h": 1254,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/frozen_trail_ground.png",
+      "sourceRect": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "native": true,
+      "sha256": "27b8625a52859d3c4d7bbd1e75ba1f45a4d7c86df991cc9a4ecafb9420551418",
+      "alphaRange": [
+        255,
+        255
+      ],
+      "transparentPixelFraction": 0.0,
+      "generation": "frozen_trail_ground",
+      "seamlessProcessed": true,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "ground_temple": {
+      "key": "l2_ground_temple",
+      "file": "l2/ground_temple.png",
+      "w": 1254,
+      "h": 1254,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/temple_ground.png",
+      "sourceRect": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "native": true,
+      "sha256": "e5aa427cfbecd03db3d2c6ab17b01e7063b6f6e22a02b212d61b0c88050ade33",
+      "alphaRange": [
+        255,
+        255
+      ],
+      "transparentPixelFraction": 0.0,
+      "generation": "temple_ground",
+      "seamlessProcessed": true,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "mountain_hd_1": {
+      "key": "l2_mountain_hd_1",
+      "file": "l2/mountain_hd_1.png",
+      "w": 1755,
+      "h": 729,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/mountain_hd_1.png",
+      "sourceRect": [
+        9,
+        88,
+        1764,
+        817
+      ],
+      "native": true,
+      "sha256": "cf2625fd61150b2fce2137cc66dd8a04c31f97efa4bd7c63624564f51197e64b",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.44901769977215794,
+      "generation": "mountain_hd_1",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "mountain_hd_2": {
+      "key": "l2_mountain_hd_2",
+      "file": "l2/mountain_hd_2.png",
+      "w": 1773,
+      "h": 858,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/mountain_hd_2.png",
+      "sourceRect": [
+        1,
+        14,
+        1774,
+        872
+      ],
+      "native": true,
+      "sha256": "c8b0236a321fc2f5f846139806ff829133132283bb976ca6159f25bbcc17fc05",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3971335113467093,
+      "generation": "mountain_hd_2",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "mountain_hd_3": {
+      "key": "l2_mountain_hd_3",
+      "file": "l2/mountain_hd_3.png",
+      "w": 1724,
+      "h": 843,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/mountain_hd_3.png",
+      "sourceRect": [
+        25,
+        22,
+        1749,
+        865
+      ],
+      "native": true,
+      "sha256": "c83fa316a5f02eb892339fd0f06422b2451fcdab492b2f9d078997b26d618500",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5237502511470195,
+      "generation": "mountain_hd_3",
+      "seamlessProcessed": false,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "fragment_log_broken_0": {
+      "key": "l2_fragment_log_broken_0",
+      "file": "l2/fragment_log_broken_0.png",
+      "w": 120,
+      "h": 90,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        1245,
+        646,
+        1365,
+        736
+      ],
+      "native": true,
+      "sha256": "10d987b248a7889900193b82673db3089926c592b5f4801697c256f4f494c52b",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4565740740740741,
+      "kindDetail": "individual debris",
+      "family": "log_broken"
+    },
+    "fragment_log_broken_1": {
+      "key": "l2_fragment_log_broken_1",
+      "file": "l2/fragment_log_broken_1.png",
+      "w": 179,
+      "h": 90,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        1460,
+        638,
+        1639,
+        728
+      ],
+      "native": true,
+      "sha256": "4cceb28afc4800535255db6c11d9823d390bb5cf16461183264a409d64b7b493",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.6229671011793917,
+      "kindDetail": "individual debris",
+      "family": "log_broken"
+    },
+    "fragment_log_broken_2": {
+      "key": "l2_fragment_log_broken_2",
+      "file": "l2/fragment_log_broken_2.png",
+      "w": 141,
+      "h": 59,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        1536,
+        729,
+        1677,
+        788
+      ],
+      "native": true,
+      "sha256": "f83b1493abeba77861b59653e403fd0f8bfed5b08fb741f530a1c8f9df9a7416",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.47265296309652605,
+      "kindDetail": "individual debris",
+      "family": "log_broken"
+    },
+    "fragment_log_broken_3": {
+      "key": "l2_fragment_log_broken_3",
+      "file": "l2/fragment_log_broken_3.png",
+      "w": 121,
+      "h": 45,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        1305,
+        743,
+        1426,
+        788
+      ],
+      "native": true,
+      "sha256": "1e309413a641241dcfdd8cb7b336fe803b87f2601b7a5d32e3084651a8975208",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5379247015610652,
+      "kindDetail": "individual debris",
+      "family": "log_broken"
+    },
+    "fragment_log_broken_4": {
+      "key": "l2_fragment_log_broken_4",
+      "file": "l2/fragment_log_broken_4.png",
+      "w": 71,
+      "h": 45,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_log_broken.png",
+      "sourceRect": [
+        1379,
+        682,
+        1450,
+        727
+      ],
+      "native": true,
+      "sha256": "301430d9bf8fc953559db61ccad70b85e2ead906ee2ce1717734341d877a904c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5796557120500783,
+      "kindDetail": "individual debris",
+      "family": "log_broken"
+    },
+    "fragment_column_ruin_0": {
+      "key": "l2_fragment_column_ruin_0",
+      "file": "l2/fragment_column_ruin_0.png",
+      "w": 95,
+      "h": 81,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        1113,
+        912,
+        1208,
+        993
+      ],
+      "native": true,
+      "sha256": "e04e1908af82cbaa21c3729c3137db9f5f49245471f5fa9a40face9f71b7720f",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3707602339181287,
+      "kindDetail": "individual debris",
+      "family": "column_ruin"
+    },
+    "fragment_column_ruin_1": {
+      "key": "l2_fragment_column_ruin_1",
+      "file": "l2/fragment_column_ruin_1.png",
+      "w": 92,
+      "h": 79,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        1330,
+        827,
+        1422,
+        906
+      ],
+      "native": true,
+      "sha256": "0495ec0bb857752f8da1e6f971faf13f47a8ef739808ae86ad3c7062c33812bb",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.389515685195377,
+      "kindDetail": "individual debris",
+      "family": "column_ruin"
+    },
+    "fragment_column_ruin_2": {
+      "key": "l2_fragment_column_ruin_2",
+      "file": "l2/fragment_column_ruin_2.png",
+      "w": 112,
+      "h": 58,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        1268,
+        920,
+        1380,
+        978
+      ],
+      "native": true,
+      "sha256": "b3bd99e3d8d89abe07baf0965bc02d1cc450580ad6c9aba270924e9d9e962200",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3954741379310345,
+      "kindDetail": "individual debris",
+      "family": "column_ruin"
+    },
+    "fragment_column_ruin_3": {
+      "key": "l2_fragment_column_ruin_3",
+      "file": "l2/fragment_column_ruin_3.png",
+      "w": 81,
+      "h": 68,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        1210,
+        863,
+        1291,
+        931
+      ],
+      "native": true,
+      "sha256": "40940422ae2a025675c39fde520556735259408e2532bfde88b65f3f71a54628",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.45987654320987653,
+      "kindDetail": "individual debris",
+      "family": "column_ruin"
+    },
+    "fragment_column_ruin_4": {
+      "key": "l2_fragment_column_ruin_4",
+      "file": "l2/fragment_column_ruin_4.png",
+      "w": 86,
+      "h": 55,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_column_ruin.png",
+      "sourceRect": [
+        1148,
+        819,
+        1234,
+        874
+      ],
+      "native": true,
+      "sha256": "33697734d9d3ce7e027835c3c86689438223eecc4a989480ce6087fbd164afce",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4126849894291755,
+      "kindDetail": "individual debris",
+      "family": "column_ruin"
+    },
+    "fragment_statue_ruin_0": {
+      "key": "l2_fragment_statue_ruin_0",
+      "file": "l2/fragment_statue_ruin_0.png",
+      "w": 125,
+      "h": 100,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        1237,
+        858,
+        1362,
+        958
+      ],
+      "native": true,
+      "sha256": "3993f67e5022aaef44d8d45697b23c8dc76a802a47a0b3e54af0165cd9ac732c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.38256,
+      "kindDetail": "individual debris",
+      "family": "statue_ruin"
+    },
+    "fragment_statue_ruin_1": {
+      "key": "l2_fragment_statue_ruin_1",
+      "file": "l2/fragment_statue_ruin_1.png",
+      "w": 105,
+      "h": 60,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        1310,
+        950,
+        1415,
+        1010
+      ],
+      "native": true,
+      "sha256": "c75f8852596b69d3fba1687ff637450bd6ac3aef8b3b3a83f5df9c9fe0872646",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3825396825396825,
+      "kindDetail": "individual debris",
+      "family": "statue_ruin"
+    },
+    "fragment_statue_ruin_2": {
+      "key": "l2_fragment_statue_ruin_2",
+      "file": "l2/fragment_statue_ruin_2.png",
+      "w": 91,
+      "h": 62,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        1118,
+        929,
+        1209,
+        991
+      ],
+      "native": true,
+      "sha256": "d5eb0b80bdbe24ee7970dedb7d2e0b56b344ce6512601b4d72ecead0724cebb1",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.35253456221198154,
+      "kindDetail": "individual debris",
+      "family": "statue_ruin"
+    },
+    "fragment_statue_ruin_3": {
+      "key": "l2_fragment_statue_ruin_3",
+      "file": "l2/fragment_statue_ruin_3.png",
+      "w": 80,
+      "h": 56,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        1145,
+        856,
+        1225,
+        912
+      ],
+      "native": true,
+      "sha256": "b79ab985c2dc5e01c9cd1682e69609286db72eb99d1a75ebf92ea85dbc2ff82c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3513392857142857,
+      "kindDetail": "individual debris",
+      "family": "statue_ruin"
+    },
+    "fragment_statue_ruin_4": {
+      "key": "l2_fragment_statue_ruin_4",
+      "file": "l2/fragment_statue_ruin_4.png",
+      "w": 63,
+      "h": 50,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_statue_ruin.png",
+      "sourceRect": [
+        1382,
+        905,
+        1445,
+        955
+      ],
+      "native": true,
+      "sha256": "2633365cf37d96df5d713d91270fe33531cdc39c843f89e3f7b183e3e90a5a45",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.37142857142857144,
+      "kindDetail": "individual debris",
+      "family": "statue_ruin"
+    },
+    "fragment_barricade_wood_0": {
+      "key": "l2_fragment_barricade_wood_0",
+      "file": "l2/fragment_barricade_wood_0.png",
+      "w": 136,
+      "h": 68,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        1198,
+        755,
+        1334,
+        823
+      ],
+      "native": true,
+      "sha256": "e53dacdccd4feafe3ed51146d3796502f2b17b4ad6ab6e760b4afeb141a7a49f",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5311418685121108,
+      "kindDetail": "individual debris",
+      "family": "barricade_wood"
+    },
+    "fragment_barricade_wood_1": {
+      "key": "l2_fragment_barricade_wood_1",
+      "file": "l2/fragment_barricade_wood_1.png",
+      "w": 129,
+      "h": 61,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        1398,
+        738,
+        1527,
+        799
+      ],
+      "native": true,
+      "sha256": "050de20e67ccd523f2e143dccea8ba6a04fad598b7a800306283fa917354eee0",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5209048163680264,
+      "kindDetail": "individual debris",
+      "family": "barricade_wood"
+    },
+    "fragment_barricade_wood_2": {
+      "key": "l2_fragment_barricade_wood_2",
+      "file": "l2/fragment_barricade_wood_2.png",
+      "w": 98,
+      "h": 31,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        1301,
+        800,
+        1399,
+        831
+      ],
+      "native": true,
+      "sha256": "708c787199f8486cc68913a0885f4c52dcecba1bd8f20ca37f14d814019b29c6",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4397630019749835,
+      "kindDetail": "individual debris",
+      "family": "barricade_wood"
+    },
+    "fragment_barricade_wood_3": {
+      "key": "l2_fragment_barricade_wood_3",
+      "file": "l2/fragment_barricade_wood_3.png",
+      "w": 160,
+      "h": 48,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        1495,
+        762,
+        1655,
+        810
+      ],
+      "native": true,
+      "sha256": "4ec7d849178602c1645259f98b30a6ee0b015c8f97a9e5ccbf8ef0e3ec8db37c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.6716145833333333,
+      "kindDetail": "individual debris",
+      "family": "barricade_wood"
+    },
+    "fragment_barricade_wood_4": {
+      "key": "l2_fragment_barricade_wood_4",
+      "file": "l2/fragment_barricade_wood_4.png",
+      "w": 93,
+      "h": 29,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_barricade_wood.png",
+      "sourceRect": [
+        1581,
+        794,
+        1674,
+        823
+      ],
+      "native": true,
+      "sha256": "7fc3aec4d39acddb4e2970a28272d698dd465ba0c15517cca0e12cc6142b7501",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4649610678531702,
+      "kindDetail": "individual debris",
+      "family": "barricade_wood"
+    },
+    "fragment_totem_0": {
+      "key": "l2_fragment_totem_0",
+      "file": "l2/fragment_totem_0.png",
+      "w": 115,
+      "h": 66,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        1220,
+        889,
+        1335,
+        955
+      ],
+      "native": true,
+      "sha256": "0fce21d55742e1993ee824357fcade8c8456015d102394d625ec41acc1b95ae7",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3508563899868248,
+      "kindDetail": "individual debris",
+      "family": "totem"
+    },
+    "fragment_totem_1": {
+      "key": "l2_fragment_totem_1",
+      "file": "l2/fragment_totem_1.png",
+      "w": 85,
+      "h": 65,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        1163,
+        866,
+        1248,
+        931
+      ],
+      "native": true,
+      "sha256": "31967aa9704b0ea0c7aa0b1743e9997d8934b2577ee41e6793a100ec4eb2b84c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4501357466063348,
+      "kindDetail": "individual debris",
+      "family": "totem"
+    },
+    "fragment_totem_2": {
+      "key": "l2_fragment_totem_2",
+      "file": "l2/fragment_totem_2.png",
+      "w": 103,
+      "h": 37,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        1174,
+        954,
+        1277,
+        991
+      ],
+      "native": true,
+      "sha256": "1fb0eedc768d1deea8735594bae9abfd508b145a5fe699b8845c519c996d2028",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.541065337181842,
+      "kindDetail": "individual debris",
+      "family": "totem"
+    },
+    "fragment_totem_3": {
+      "key": "l2_fragment_totem_3",
+      "file": "l2/fragment_totem_3.png",
+      "w": 63,
+      "h": 34,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        1142,
+        933,
+        1205,
+        967
+      ],
+      "native": true,
+      "sha256": "bcc2595cb489359b7ca7c0f16e6c06816660584d58830e8bba8fa4f3d790a4fb",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5210084033613446,
+      "kindDetail": "individual debris",
+      "family": "totem"
+    },
+    "fragment_totem_4": {
+      "key": "l2_fragment_totem_4",
+      "file": "l2/fragment_totem_4.png",
+      "w": 51,
+      "h": 32,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_totem.png",
+      "sourceRect": [
+        1341,
+        918,
+        1392,
+        950
+      ],
+      "native": true,
+      "sha256": "5dc968b24df7721504e23f1ea261d114b7c64563a06ae56985448cfb80c5ad5e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.48590686274509803,
+      "kindDetail": "individual debris",
+      "family": "totem"
+    },
+    "fragment_wood_struct_0": {
+      "key": "l2_fragment_wood_struct_0",
+      "file": "l2/fragment_wood_struct_0.png",
+      "w": 123,
+      "h": 92,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        1154,
+        969,
+        1277,
+        1061
+      ],
+      "native": true,
+      "sha256": "e526c3a5cbe6f082bfdc86e67de86ceb59938f655612faf5ef12161874719180",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4932838458819371,
+      "kindDetail": "individual debris",
+      "family": "wood_struct"
+    },
+    "fragment_wood_struct_1": {
+      "key": "l2_fragment_wood_struct_1",
+      "file": "l2/fragment_wood_struct_1.png",
+      "w": 119,
+      "h": 73,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        904,
+        978,
+        1023,
+        1051
+      ],
+      "native": true,
+      "sha256": "6abb3e912f3a26aa4fcb5c6286e93373df6eeb4e12c072d34208b290938c52c6",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4246575342465753,
+      "kindDetail": "individual debris",
+      "family": "wood_struct"
+    },
+    "fragment_wood_struct_2": {
+      "key": "l2_fragment_wood_struct_2",
+      "file": "l2/fragment_wood_struct_2.png",
+      "w": 98,
+      "h": 56,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        1038,
+        973,
+        1136,
+        1029
+      ],
+      "native": true,
+      "sha256": "da0a8114c3f40c47555fb1f820e8ff4dc2cc34eb88a47293e95d1fe25ba5c0bb",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.4947157434402332,
+      "kindDetail": "individual debris",
+      "family": "wood_struct"
+    },
+    "fragment_wood_struct_3": {
+      "key": "l2_fragment_wood_struct_3",
+      "file": "l2/fragment_wood_struct_3.png",
+      "w": 129,
+      "h": 54,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        991,
+        1031,
+        1120,
+        1085
+      ],
+      "native": true,
+      "sha256": "ecbc5387420d6694ed103a9122119817295e2667293c46dd17a4b5977557f47e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.7334194659776055,
+      "kindDetail": "individual debris",
+      "family": "wood_struct"
+    },
+    "fragment_wood_struct_4": {
+      "key": "l2_fragment_wood_struct_4",
+      "file": "l2/fragment_wood_struct_4.png",
+      "w": 66,
+      "h": 30,
+      "kind": "module",
+      "source": "assets_src/level2/masters/prop_wood_struct.png",
+      "sourceRect": [
+        1109,
+        1050,
+        1175,
+        1080
+      ],
+      "native": true,
+      "sha256": "54def9630db286fdc478b2db1d8387464a19d62c8ad91d5a37290e42d4163460",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.42373737373737375,
+      "kindDetail": "individual debris",
+      "family": "wood_struct"
+    },
+    "fragment_barrel_wood_0": {
+      "key": "l2_fragment_barrel_wood_0",
+      "file": "l2/fragment_barrel_wood_0.png",
+      "w": 127,
+      "h": 84,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        1086,
+        872,
+        1213,
+        956
+      ],
+      "native": true,
+      "sha256": "544543d625660f7d2c69abc2964159c7d0c161a6c7601ac271d189323f7e98cf",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.484251968503937,
+      "kindDetail": "individual debris",
+      "family": "barrel_wood"
+    },
+    "fragment_barrel_wood_1": {
+      "key": "l2_fragment_barrel_wood_1",
+      "file": "l2/fragment_barrel_wood_1.png",
+      "w": 137,
+      "h": 67,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        1224,
+        891,
+        1361,
+        958
+      ],
+      "native": true,
+      "sha256": "3caec750e73bcf5638645f894eb28246150c98750e795903c3c2da93b1f6e79e",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.49090314849112104,
+      "kindDetail": "individual debris",
+      "family": "barrel_wood"
+    },
+    "fragment_barrel_wood_2": {
+      "key": "l2_fragment_barrel_wood_2",
+      "file": "l2/fragment_barrel_wood_2.png",
+      "w": 82,
+      "h": 52,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_barrel_wood.png",
+      "sourceRect": [
+        1381,
+        904,
+        1463,
+        956
+      ],
+      "native": true,
+      "sha256": "e0482cce24ae56a190917d2783b6c2743f474a84af5be7b85ef46b8e60549ed5",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5328330206378987,
+      "kindDetail": "individual debris",
+      "family": "barrel_wood"
+    },
+    "ground_plains": {
+      "key": "l2_ground_plains",
+      "file": "l2/ground_plains.png",
+      "w": 1254,
+      "h": 1254,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/plains_ground.png",
+      "sourceRect": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "native": true,
+      "sha256": "33bff9c959880c11f5df4fc5f2388c27f8031ca5af322c6db348c7b902dff7b6",
+      "alphaRange": [
+        255,
+        255
+      ],
+      "transparentPixelFraction": 0.0,
+      "generation": "plains_ground",
+      "seamlessProcessed": true,
+      "visualReview": "inspected family; final composition review separate"
+    },
+    "fragment_cart_0": {
+      "key": "l2_fragment_cart_0",
+      "file": "l2/fragment_cart_0.png",
+      "w": 189,
+      "h": 201,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        1050,
+        701,
+        1239,
+        902
+      ],
+      "native": true,
+      "sha256": "264daefe103d937328a01c4eb788041dd1211ea4e800855ba7732108b1999035",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3938771749717023,
+      "kindDetail": "individual debris",
+      "family": "cart"
+    },
+    "fragment_cart_1": {
+      "key": "l2_fragment_cart_1",
+      "file": "l2/fragment_cart_1.png",
+      "w": 170,
+      "h": 153,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        1244,
+        729,
+        1414,
+        882
+      ],
+      "native": true,
+      "sha256": "cfe5df6393276d45bb8af76453d8bdd2b2fe0e767b2b16be48a721111d2ce457",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.5388312187620146,
+      "kindDetail": "individual debris",
+      "family": "cart"
+    },
+    "fragment_cart_2": {
+      "key": "l2_fragment_cart_2",
+      "file": "l2/fragment_cart_2.png",
+      "w": 122,
+      "h": 135,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_cart.png",
+      "sourceRect": [
+        1385,
+        747,
+        1507,
+        882
+      ],
+      "native": true,
+      "sha256": "29a55bab485b8f8e7a3cc5866bf9c95bfe8cea1856f69e719784db7cf85cc9f7",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.6010321797207043,
+      "kindDetail": "individual debris",
+      "family": "cart"
+    },
+    "fragment_urn_old_0": {
+      "key": "l2_fragment_urn_old_0",
+      "file": "l2/fragment_urn_old_0.png",
+      "w": 220,
+      "h": 154,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        1079,
+        628,
+        1299,
+        782
+      ],
+      "native": true,
+      "sha256": "66253586f5415b5f87bf4a26dce26e42ce2c62eb305f0dd634fe0d04d3b6d943",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3420897284533648,
+      "kindDetail": "individual debris",
+      "family": "urn_old"
+    },
+    "fragment_urn_old_1": {
+      "key": "l2_fragment_urn_old_1",
+      "file": "l2/fragment_urn_old_1.png",
+      "w": 208,
+      "h": 171,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        1064,
+        788,
+        1272,
+        959
+      ],
+      "native": true,
+      "sha256": "c6bba59a64730f539d35a1c229d187bec51fb7dfcb4da41462ce2819cae9e086",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.42181174089068824,
+      "kindDetail": "individual debris",
+      "family": "urn_old"
+    },
+    "fragment_urn_old_2": {
+      "key": "l2_fragment_urn_old_2",
+      "file": "l2/fragment_urn_old_2.png",
+      "w": 189,
+      "h": 168,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        1279,
+        655,
+        1468,
+        823
+      ],
+      "native": true,
+      "sha256": "4ae734ad52ee193ff5690d45daa5831982aaf5e0587492c5c6ed263080b0fbdb",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.39817964222726127,
+      "kindDetail": "individual debris",
+      "family": "urn_old"
+    },
+    "fragment_urn_old_3": {
+      "key": "l2_fragment_urn_old_3",
+      "file": "l2/fragment_urn_old_3.png",
+      "w": 203,
+      "h": 115,
+      "kind": "module",
+      "source": "assets_src/level2/expansion/masters/prop_urn_old.png",
+      "sourceRect": [
+        1289,
+        843,
+        1492,
+        958
+      ],
+      "native": true,
+      "sha256": "c9a8bba4a9a41bb9f06c48645e0376617938f1d31bf70e3982031da0838ccf7f",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixelFraction": 0.3861640608267295,
+      "kindDetail": "individual debris",
+      "family": "urn_old"
+    }
+  },
+  "props": {
+    "prop_log_broken_intact": {
+      "file": "l2/prop_log_broken_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "log_broken",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_log_broken_intact"
+    },
+    "prop_log_broken_damage1": {
+      "file": "l2/prop_log_broken_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "log_broken",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_log_broken_damage1"
+    },
+    "prop_log_broken_damage2": {
+      "file": "l2/prop_log_broken_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "log_broken",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_log_broken_damage2"
+    },
+    "prop_log_broken_critical": {
+      "file": "l2/prop_log_broken_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "log_broken",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_log_broken_critical"
+    },
+    "prop_log_broken_destroyed": {
+      "file": "l2/prop_log_broken_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "log_broken",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.46511627906976744,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_log_broken_destroyed"
+    },
+    "prop_column_ruin_intact": {
+      "file": "l2/prop_column_ruin_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "column_ruin",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_column_ruin_intact"
+    },
+    "prop_column_ruin_damage1": {
+      "file": "l2/prop_column_ruin_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "column_ruin",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_column_ruin_damage1"
+    },
+    "prop_column_ruin_damage2": {
+      "file": "l2/prop_column_ruin_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "column_ruin",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_column_ruin_damage2"
+    },
+    "prop_column_ruin_critical": {
+      "file": "l2/prop_column_ruin_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "column_ruin",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_column_ruin_critical"
+    },
+    "prop_column_ruin_destroyed": {
+      "file": "l2/prop_column_ruin_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "column_ruin",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.7068607068607069,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_column_ruin_destroyed"
+    },
+    "prop_statue_ruin_intact": {
+      "file": "l2/prop_statue_ruin_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "statue_ruin",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_statue_ruin_intact"
+    },
+    "prop_statue_ruin_damage1": {
+      "file": "l2/prop_statue_ruin_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "statue_ruin",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_statue_ruin_damage1"
+    },
+    "prop_statue_ruin_damage2": {
+      "file": "l2/prop_statue_ruin_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "statue_ruin",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_statue_ruin_damage2"
+    },
+    "prop_statue_ruin_critical": {
+      "file": "l2/prop_statue_ruin_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "statue_ruin",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_statue_ruin_critical"
+    },
+    "prop_statue_ruin_destroyed": {
+      "file": "l2/prop_statue_ruin_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "statue_ruin",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6185567010309279,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_statue_ruin_destroyed"
+    },
+    "prop_barrel_wood_intact": {
+      "file": "l2/prop_barrel_wood_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "barrel_wood",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barrel_wood_intact"
+    },
+    "prop_barrel_wood_damage1": {
+      "file": "l2/prop_barrel_wood_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "barrel_wood",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barrel_wood_damage1"
+    },
+    "prop_barrel_wood_damage2": {
+      "file": "l2/prop_barrel_wood_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "barrel_wood",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barrel_wood_damage2"
+    },
+    "prop_barrel_wood_critical": {
+      "file": "l2/prop_barrel_wood_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "barrel_wood",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barrel_wood_critical"
+    },
+    "prop_barrel_wood_destroyed": {
+      "file": "l2/prop_barrel_wood_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "barrel_wood",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3645833333333333,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barrel_wood_destroyed"
+    },
+    "prop_barricade_wood_intact": {
+      "file": "l2/prop_barricade_wood_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "barricade_wood",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barricade_wood_intact"
+    },
+    "prop_barricade_wood_damage1": {
+      "file": "l2/prop_barricade_wood_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "barricade_wood",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barricade_wood_damage1"
+    },
+    "prop_barricade_wood_damage2": {
+      "file": "l2/prop_barricade_wood_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "barricade_wood",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barricade_wood_damage2"
+    },
+    "prop_barricade_wood_critical": {
+      "file": "l2/prop_barricade_wood_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "barricade_wood",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barricade_wood_critical"
+    },
+    "prop_barricade_wood_destroyed": {
+      "file": "l2/prop_barricade_wood_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "barricade_wood",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3880597014925373,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_barricade_wood_destroyed"
+    },
+    "prop_totem_intact": {
+      "file": "l2/prop_totem_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "totem",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_totem_intact"
+    },
+    "prop_totem_damage1": {
+      "file": "l2/prop_totem_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "totem",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_totem_damage1"
+    },
+    "prop_totem_damage2": {
+      "file": "l2/prop_totem_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "totem",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_totem_damage2"
+    },
+    "prop_totem_critical": {
+      "file": "l2/prop_totem_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "totem",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_totem_critical"
+    },
+    "prop_totem_destroyed": {
+      "file": "l2/prop_totem_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "totem",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.5496828752642706,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_totem_destroyed"
+    },
+    "prop_wood_struct_intact": {
+      "file": "l2/prop_wood_struct_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "wood_struct",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_wood_struct_intact"
+    },
+    "prop_wood_struct_damage1": {
+      "file": "l2/prop_wood_struct_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "wood_struct",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_wood_struct_damage1"
+    },
+    "prop_wood_struct_damage2": {
+      "file": "l2/prop_wood_struct_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "wood_struct",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_wood_struct_damage2"
+    },
+    "prop_wood_struct_critical": {
+      "file": "l2/prop_wood_struct_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "wood_struct",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_wood_struct_critical"
+    },
+    "prop_wood_struct_destroyed": {
+      "file": "l2/prop_wood_struct_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "wood_struct",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.55,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_wood_struct_destroyed"
+    },
+    "prop_urn_old_intact": {
+      "file": "l2/prop_urn_old_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "urn_old",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_urn_old_intact"
+    },
+    "prop_urn_old_damage1": {
+      "file": "l2/prop_urn_old_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "urn_old",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_urn_old_damage1"
+    },
+    "prop_urn_old_damage2": {
+      "file": "l2/prop_urn_old_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "urn_old",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_urn_old_damage2"
+    },
+    "prop_urn_old_critical": {
+      "file": "l2/prop_urn_old_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "urn_old",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_urn_old_critical"
+    },
+    "prop_urn_old_destroyed": {
+      "file": "l2/prop_urn_old_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "urn_old",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.3023255813953488,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_urn_old_destroyed"
+    },
+    "prop_cart_intact": {
+      "file": "l2/prop_cart_intact.png",
+      "w": 768,
+      "h": 768,
+      "family": "cart",
+      "state": "intact",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_cart_intact"
+    },
+    "prop_cart_damage1": {
+      "file": "l2/prop_cart_damage1.png",
+      "w": 768,
+      "h": 768,
+      "family": "cart",
+      "state": "damage1",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_cart_damage1"
+    },
+    "prop_cart_damage2": {
+      "file": "l2/prop_cart_damage2.png",
+      "w": 768,
+      "h": 768,
+      "family": "cart",
+      "state": "damage2",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_cart_damage2"
+    },
+    "prop_cart_critical": {
+      "file": "l2/prop_cart_critical.png",
+      "w": 768,
+      "h": 768,
+      "family": "cart",
+      "state": "critical",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_cart_critical"
+    },
+    "prop_cart_destroyed": {
+      "file": "l2/prop_cart_destroyed.png",
+      "w": 768,
+      "h": 768,
+      "family": "cart",
+      "state": "destroyed",
+      "px": 384,
+      "py": 700,
+      "t": 1,
+      "pixelScale": 0.6137184115523465,
+      "kind": "prop",
+      "textureKey": "l2_env_prop_cart_destroyed"
+    }
+  },
+  "pending": [],
+  "destructibleChecks": [
+    {
+      "family": "log_broken",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.46511627906976744,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "column_ruin",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.7068607068607069,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "statue_ruin",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.6185567010309279,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "barricade_wood",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.3880597014925373,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "totem",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.5496828752642706,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "wood_struct",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.55,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "barrel_wood",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.3645833333333333,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "cart",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.6137184115523465,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    },
+    {
+      "family": "urn_old",
+      "states": 5,
+      "canvas": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        700
+      ],
+      "scale": 0.3023255813953488,
+      "processedPixelsAboveAlpha8Preserved": true,
+      "alphaCleanup": "opaque prop matte coverage remapped 130..220 to 0..255; original retained",
+      "visualReview": "sheet inspected; AI drawings may vary slightly across damage stages"
+    }
+  ],
+  "artStatus": "processed; runtime and visual acceptance recorded separately"
+}

@@ -1,0 +1,182 @@
+{
+  "canvas": [
+    520,
+    732
+  ],
+  "pivot": [
+    268,
+    707
+  ],
+  "scale": 0.714,
+  "sourceDensity": 1.34,
+  "frames": [
+    {
+      "file": "divine_rush_01.png",
+      "hand": {
+        "x": 360,
+        "y": 455
+      },
+      "bounds": [
+        134,
+        251,
+        389,
+        708
+      ],
+      "sha256": "dfbcc22a71a3a6b9babee0438ae534a11d0594c6a8cc2285d1c885afe2542ef2"
+    },
+    {
+      "file": "divine_rush_02.png",
+      "hand": {
+        "x": 368,
+        "y": 475
+      },
+      "bounds": [
+        108,
+        279,
+        388,
+        708
+      ],
+      "sha256": "c243f531051274ee422caa7133d391acda3725d689080a93c54b3c337bf47a21"
+    },
+    {
+      "file": "divine_rush_03.png",
+      "hand": {
+        "x": 378,
+        "y": 471
+      },
+      "bounds": [
+        83,
+        293,
+        395,
+        708
+      ],
+      "sha256": "287425ca5593a2f347683f06b3b82672256b5d06d51adda98248c80ba6701b06"
+    },
+    {
+      "file": "divine_rush_04.png",
+      "hand": {
+        "x": 376,
+        "y": 407
+      },
+      "bounds": [
+        76,
+        307,
+        401,
+        708
+      ],
+      "sha256": "cb5f3464794a5612907a820f9607c053c11aa5e38e23176313e4092f0e67108e"
+    },
+    {
+      "file": "divine_rush_05.png",
+      "hand": {
+        "x": 384,
+        "y": 395
+      },
+      "bounds": [
+        78,
+        302,
+        437,
+        708
+      ],
+      "sha256": "668a49c33845af18d4a9ba39dc5eba568c06d915a418f6360d3a222b3ab17d92"
+    },
+    {
+      "file": "divine_rush_06.png",
+      "hand": {
+        "x": 361,
+        "y": 437
+      },
+      "bounds": [
+        75,
+        308,
+        433,
+        708
+      ],
+      "sha256": "b5676a676e8d5f566e1fb74c8e6b0819c4e9edcd59f5094c30dd059d2d94c8fe"
+    },
+    {
+      "file": "divine_rush_07.png",
+      "hand": {
+        "x": 456,
+        "y": 380
+      },
+      "bounds": [
+        42,
+        317,
+        466,
+        708
+      ],
+      "sha256": "ebd58047b6c4023a5597eb9bc3ed2fbc4e879a33a713f04b796d385e205036cc"
+    },
+    {
+      "file": "divine_rush_08.png",
+      "hand": {
+        "x": 490,
+        "y": 378
+      },
+      "bounds": [
+        42,
+        317,
+        503,
+        708
+      ],
+      "sha256": "10c2bc38eaf07dcc51278adb1a814cb8539ec799711b9532952e4e45f315bbe4"
+    },
+    {
+      "file": "divine_rush_09.png",
+      "hand": {
+        "x": 478,
+        "y": 369
+      },
+      "bounds": [
+        64,
+        305,
+        489,
+        708
+      ],
+      "sha256": "1fb858594cf980d079999664e610319ad9cff20487fd2fe2db6012a76f22b2fd"
+    },
+    {
+      "file": "divine_rush_10.png",
+      "hand": {
+        "x": 441,
+        "y": 390
+      },
+      "bounds": [
+        113,
+        283,
+        460,
+        708
+      ],
+      "sha256": "7d0fd256ecba171f792ee5c48260fd38d6ddeae33182b7d2ecd352e4923313ab"
+    },
+    {
+      "file": "divine_rush_11.png",
+      "hand": {
+        "x": 393,
+        "y": 422
+      },
+      "bounds": [
+        119,
+        261,
+        416,
+        708
+      ],
+      "sha256": "d917715d69ff8ba6796fc6ac1191f530bc1d9ed767bc4529dc5d5262facc9394"
+    },
+    {
+      "file": "divine_rush_12.png",
+      "hand": {
+        "x": 378,
+        "y": 435
+      },
+      "bounds": [
+        126,
+        250,
+        399,
+        708
+      ],
+      "sha256": "052d4858e85a8822a249abebf9d1bb0acf503ee9addc98cb8ed37a8d0ac5de0e"
+    }
+  ]
+}

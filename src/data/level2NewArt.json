@@ -1,0 +1,221 @@
+{
+  "assets": {
+    "waystation": {
+      "key": "l2_waystation",
+      "file": "l2/authored-december/waystation.png",
+      "w": 749,
+      "h": 415,
+      "kind": "painted_module",
+      "px": 374,
+      "py": 412,
+      "source": "assets_src/level2/masters/l2-landmarks.png",
+      "sourceRect": [
+        3,
+        11,
+        752,
+        426
+      ],
+      "native": true,
+      "sha256": "c6f798c2c3e46df11c7d473691d637a54a7c2b59c4b4dd9996fc11a86f5d7943"
+    },
+    "gorge_spires": {
+      "key": "l2_gorge_spires",
+      "file": "l2/authored-december/gorge_spires.png",
+      "w": 765,
+      "h": 418,
+      "kind": "painted_module",
+      "px": 382,
+      "py": 415,
+      "source": "assets_src/level2/masters/l2-landmarks.png",
+      "sourceRect": [
+        769,
+        8,
+        1534,
+        426
+      ],
+      "native": true,
+      "sha256": "0b22d6dfc9cb279f8e846e45e31f06a651360965257bbcd8d9c13c0c8c0e98a3"
+    },
+    "raven_gate": {
+      "key": "l2_raven_gate",
+      "file": "l2/authored-december/raven_gate.png",
+      "w": 843,
+      "h": 448,
+      "kind": "painted_module",
+      "px": 421,
+      "py": 445,
+      "source": "assets_src/level2/masters/l2-landmarks.png",
+      "sourceRect": [
+        7,
+        517,
+        850,
+        965
+      ],
+      "native": true,
+      "sha256": "fabe4a5806929eeb79b186e41f58c8e8a7c644e7dfa9742c86e67019d8e9a202"
+    },
+    "frost_watchtower": {
+      "key": "l2_frost_watchtower",
+      "file": "l2/authored-december/frost_watchtower.png",
+      "w": 637,
+      "h": 466,
+      "kind": "painted_module",
+      "px": 318,
+      "py": 463,
+      "source": "assets_src/level2/masters/l2-landmarks.png",
+      "sourceRect": [
+        884,
+        499,
+        1521,
+        965
+      ],
+      "native": true,
+      "sha256": "9b105cdd52f2d2924b250052d04e2a2b09cb698916a0ec2e08e72784195f7fb0"
+    },
+    "frozen_stream": {
+      "key": "l2_frozen_stream",
+      "file": "l2/authored-december/frozen_stream.png",
+      "w": 699,
+      "h": 134,
+      "kind": "painted_module",
+      "px": 349,
+      "py": 131,
+      "source": "assets_src/level2/masters/l2-terrain.png",
+      "sourceRect": [
+        7,
+        254,
+        706,
+        388
+      ],
+      "native": true,
+      "sha256": "3b643d017a441e1fcf779fd653deaafd469d6c069823eab22512c35f574cb79e"
+    },
+    "glacier_shelf": {
+      "key": "l2_glacier_shelf",
+      "file": "l2/authored-december/glacier_shelf.png",
+      "w": 826,
+      "h": 233,
+      "kind": "painted_module",
+      "px": 413,
+      "py": 230,
+      "source": "assets_src/level2/masters/l2-terrain.png",
+      "sourceRect": [
+        710,
+        156,
+        1536,
+        389
+      ],
+      "native": true,
+      "sha256": "195c13020e4acf545007121f8805d7c6157ca18d19eefb5a35e615df2a4018ac"
+    },
+    "supply_cache": {
+      "key": "l2_supply_cache",
+      "file": "l2/authored-december/supply_cache.png",
+      "w": 671,
+      "h": 288,
+      "kind": "painted_module",
+      "px": 335,
+      "py": 285,
+      "source": "assets_src/level2/masters/l2-terrain.png",
+      "sourceRect": [
+        6,
+        612,
+        677,
+        900
+      ],
+      "native": true,
+      "sha256": "f7da711362737acbb01a1d93a9029d69125047c058c9bf1eeb39476d397d9132"
+    },
+    "slate_drift": {
+      "key": "l2_slate_drift",
+      "file": "l2/authored-december/slate_drift.png",
+      "w": 797,
+      "h": 202,
+      "kind": "painted_module",
+      "px": 398,
+      "py": 199,
+      "source": "assets_src/level2/masters/l2-terrain.png",
+      "sourceRect": [
+        731,
+        706,
+        1528,
+        908
+      ],
+      "native": true,
+      "sha256": "e8ba187d0a1f22e6170b0a9cd5aa16ce0faa50892f97fa8e720a76f88c768ea5"
+    },
+    "frozen_cascade": {
+      "key": "l2_frozen_cascade",
+      "file": "l2/authored-december/frozen_cascade.png",
+      "w": 459,
+      "h": 493,
+      "kind": "painted_module",
+      "px": 229,
+      "py": 490,
+      "source": "assets_src/level2/masters/l2-dressing.png",
+      "sourceRect": [
+        168,
+        7,
+        627,
+        500
+      ],
+      "native": true,
+      "sha256": "3323a86b26e95a6bf3040b8ee45212102c21ba9b2cab291af6713165e6e80f3b"
+    },
+    "boundary_stones": {
+      "key": "l2_boundary_stones",
+      "file": "l2/authored-december/boundary_stones.png",
+      "w": 657,
+      "h": 492,
+      "kind": "painted_module",
+      "px": 328,
+      "py": 489,
+      "source": "assets_src/level2/masters/l2-dressing.png",
+      "sourceRect": [
+        817,
+        7,
+        1474,
+        499
+      ],
+      "native": true,
+      "sha256": "bcec1873f597ec8e69a951b0953b05eaa413fc8a1925ee4e56981762f3ccfac8"
+    },
+    "snow_fence": {
+      "key": "l2_snow_fence",
+      "file": "l2/authored-december/snow_fence.png",
+      "w": 734,
+      "h": 412,
+      "kind": "painted_module",
+      "px": 367,
+      "py": 409,
+      "source": "assets_src/level2/masters/l2-dressing.png",
+      "sourceRect": [
+        8,
+        576,
+        742,
+        988
+      ],
+      "native": true,
+      "sha256": "19786ef84ca9f21b486c314ff14147502e33cbeddab1fe5ac37bee42d0a6d6c1"
+    },
+    "chain_bollards": {
+      "key": "l2_chain_bollards",
+      "file": "l2/authored-december/chain_bollards.png",
+      "w": 758,
+      "h": 278,
+      "kind": "painted_module",
+      "px": 379,
+      "py": 275,
+      "source": "assets_src/level2/masters/l2-dressing.png",
+      "sourceRect": [
+        771,
+        691,
+        1529,
+        969
+      ],
+      "native": true,
+      "sha256": "14120bdb1a89f02abfe89ccbe4e57e4cd14f3458abb3a0d5d10fd53ea521fa16"
+    }
+  },
+  "props": {}
+}

@@ -1,0 +1,20 @@
+{
+  "assets": "assets.json",
+  "env": "../env/env.json",
+  "kiba2": "kiba2.json",
+  "kiba3": "kiba3.json",
+  "roster": "roster.json",
+  "divineBosses": "divine_bosses.json",
+  "expansion": "expansion.json",
+  "sorenCanonical": "soren_canonical.json",
+  "production": "production.json",
+  "enemyTactics": "enemy_tactics.json",
+  "l1Expansion": "l1_expansion.json",
+  "l1Motion": "l1_motion.json",
+  "enemyRework": "enemy_rework.json",
+  "campaignEnemies": "campaign_enemies.json",
+  "bestiarioReactions": "bestiario_reactions.json",
+  "productionPlayables": "production_playables.json",
+  "sockets": "sockets.json",
+  "fxManifest": "../fx/fx-manifest.json"
+}

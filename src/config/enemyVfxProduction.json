@@ -1,0 +1,2382 @@
+{
+  "profiles": {
+    "demon": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_demon",
+      "normal": "prod_enemy_demon"
+    },
+    "stalker": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_stalker",
+      "normal": "prod_enemy_stalker"
+    },
+    "beast": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_beast",
+      "normal": "prod_enemy_beast"
+    },
+    "acolyte": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_acolyte",
+      "normal": "prod_enemy_acolyte",
+      "zone": "prod_enemy_cenith_zone"
+    },
+    "glacialRaider": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_glacial_raider",
+      "normal": "prod_enemy_glacial_raider"
+    },
+    "crimsonWarlock": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_crimson_warlock",
+      "normal": "prod_enemy_crimson_warlock"
+    },
+    "voidHerald": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_void_herald",
+      "normal": "prod_enemy_void_herald"
+    },
+    "brute": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_brute",
+      "ground": "prod_enemy_brute",
+      "normal": "prod_enemy_brute_strike"
+    },
+    "archer": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_archer",
+      "normal": "prod_enemy_archer"
+    },
+    "ashpriest": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_ashpriest",
+      "normal": "prod_enemy_ashpriest",
+      "zone": "bestiario_corona_infernal",
+      "strike": "prod_enemy_ashpriest_eruption"
+    },
+    "berserker": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_berserker",
+      "ground": "prod_enemy_berserker",
+      "normal": "prod_enemy_berserker_strike"
+    },
+    "chainwarden": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_chainwarden",
+      "ground": "prod_enemy_chainwarden",
+      "normal": "prod_enemy_chainwarden_strike"
+    },
+    "champion": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_champion",
+      "normal": "prod_enemy_champion"
+    },
+    "corrupted": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_corrupted",
+      "normal": "prod_enemy_corrupted"
+    },
+    "damned": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_damned",
+      "normal": "prod_enemy_damned"
+    },
+    "echo": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_echo",
+      "normal": "prod_enemy_echo"
+    },
+    "emberling": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_emberling",
+      "normal": "prod_enemy_emberling"
+    },
+    "fragment": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_fragment",
+      "normal": "prod_enemy_fragment"
+    },
+    "guardian": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_guardian",
+      "ground": "prod_enemy_guardian",
+      "normal": "prod_enemy_guardian_strike"
+    },
+    "harpy": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_harpy",
+      "normal": "prod_enemy_harpy"
+    },
+    "hellknight": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_hellknight",
+      "normal": "prod_enemy_hellknight"
+    },
+    "hound": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_hound",
+      "normal": "prod_enemy_hound"
+    },
+    "infernal": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_infernal",
+      "ground": "prod_enemy_infernal",
+      "normal": "prod_enemy_infernal_strike"
+    },
+    "jailer": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_jailer",
+      "normal": "prod_enemy_jailer"
+    },
+    "lancer": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_lancer",
+      "normal": "prod_enemy_lancer"
+    },
+    "legionary": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_legionary",
+      "normal": "prod_enemy_legionary"
+    },
+    "oracle": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_oracle",
+      "normal": "prod_enemy_oracle",
+      "strike": "prod_enemy_oracle_bolt"
+    },
+    "oracleVoid": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_oracle_void",
+      "normal": "prod_enemy_oracle_void",
+      "strike": "prod_enemy_oracle_void_bolt"
+    },
+    "priest": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_priest",
+      "normal": "prod_enemy_priest",
+      "buff": "prod_enemy_celestial_blessing"
+    },
+    "raider": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_raider",
+      "normal": "prod_enemy_raider"
+    },
+    "sentinel": {
+      "anchor": "weapon",
+      "guard": "bestiario_impacto_escudo",
+      "projectile": "prod_enemy_sentinel",
+      "normal": "prod_enemy_sentinel",
+      "strike": "prod_enemy_sentinel_bolt"
+    },
+    "shadow": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_shadow",
+      "normal": "prod_enemy_shadow"
+    },
+    "siren": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_siren",
+      "normal": "prod_enemy_siren"
+    },
+    "voidGuardian": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_void_guardian",
+      "ground": "prod_enemy_void_guardian",
+      "normal": "prod_enemy_void_guardian_strike"
+    },
+    "warden": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_warden",
+      "normal": "prod_enemy_warden",
+      "buff": "prod_enemy_warden_command",
+      "charge": "prod_enemy_warden_command"
+    },
+    "widow": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_widow",
+      "normal": "prod_enemy_widow"
+    },
+    "ascended": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_ascended",
+      "normal": "prod_enemy_ascended",
+      "pulse": "prod_enemy_ascended_ring"
+    },
+    "azael": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_azael",
+      "normal": "prod_enemy_azael",
+      "zone": "prod_enemy_azael_seal"
+    },
+    "azaelFinal": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_azael_final",
+      "normal": "prod_enemy_azael_final",
+      "zone": "prod_enemy_azael_final_rift"
+    },
+    "buda": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_buda",
+      "normal": "prod_enemy_buda",
+      "pulse": "prod_enemy_buda_ring"
+    },
+    "custodian": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_custodian",
+      "normal": "prod_enemy_custodian",
+      "pulse": "prod_enemy_custodian_burst"
+    },
+    "gatekeeper": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_gatekeeper",
+      "normal": "prod_enemy_gatekeeper"
+    },
+    "herald": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_herald",
+      "normal": "prod_enemy_herald",
+      "pulse": "prod_enemy_herald_discharge"
+    },
+    "hercules": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_hercules_punch",
+      "normal": "prod_enemy_hercules_punch"
+    },
+    "riftEcho": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_rift_echo",
+      "normal": "prod_enemy_rift_echo",
+      "summon": "prod_enemy_rift_summon"
+    },
+    "susanoo": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_susanoo",
+      "normal": "prod_enemy_susanoo",
+      "pulse": "prod_enemy_susanoo_cyclone"
+    },
+    "thor": {
+      "anchor": "weapon",
+      "projectile": "prod_enemy_thor",
+      "normal": "prod_enemy_thor",
+      "strike": "prod_enemy_thor_bolt"
+    },
+    "zeus": {
+      "anchor": "hand",
+      "projectile": "prod_enemy_zeus",
+      "normal": "prod_enemy_zeus",
+      "strike": "prod_enemy_zeus_bolt"
+    }
+  },
+  "definitions": {
+    "bestiario_corona_infernal": {
+      "key": "bestiario_corona_infernal",
+      "fps": 14,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [0.5, 0.875],
+      "anchoDeseado": 250,
+      "phaseSizes": {
+        "spawn": { "reference": "spawn", "width": 250 },
+        "loop": { "reference": "loop", "width": 250 }
+      },
+      "phases": { "spawn": [0, 0], "loop": [1, 2], "fade": [3, 3] }
+    },
+    "bestiario_impacto_escudo": {
+      "key": "bestiario_impacto_escudo",
+      "fps": 24,
+      "anchor": "center",
+      "blend": "normal",
+      "anchoDeseado": 150,
+      "holds": { "0": 2 },
+      "phases": { "impact": [0, 0] }
+    },
+    "prod_enemy_demon": {
+      "key": "prod_enemy_demon",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_stalker": {
+      "key": "prod_enemy_stalker",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_beast": {
+      "key": "prod_enemy_beast",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_acolyte": {
+      "key": "prod_enemy_acolyte",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_glacial_raider": {
+      "key": "prod_enemy_glacial_raider",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_crimson_warlock": {
+      "key": "prod_enemy_crimson_warlock",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_void_herald": {
+      "key": "prod_enemy_void_herald",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_brute": {
+      "key": "prod_enemy_brute",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 310
+    },
+    "prod_enemy_archer": {
+      "key": "prod_enemy_archer",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_ashpriest": {
+      "key": "prod_enemy_ashpriest",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_berserker": {
+      "key": "prod_enemy_berserker",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 310
+    },
+    "prod_enemy_chainwarden": {
+      "key": "prod_enemy_chainwarden",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 310
+    },
+    "prod_enemy_champion": {
+      "key": "prod_enemy_champion",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_corrupted": {
+      "key": "prod_enemy_corrupted",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_damned": {
+      "key": "prod_enemy_damned",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_echo": {
+      "key": "prod_enemy_echo",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_emberling": {
+      "key": "prod_enemy_emberling",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_fragment": {
+      "key": "prod_enemy_fragment",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_guardian": {
+      "key": "prod_enemy_guardian",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 310
+    },
+    "prod_enemy_harpy": {
+      "key": "prod_enemy_harpy",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_hellknight": {
+      "key": "prod_enemy_hellknight",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_hound": {
+      "key": "prod_enemy_hound",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_infernal": {
+      "key": "prod_enemy_infernal",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 310
+    },
+    "prod_enemy_jailer": {
+      "key": "prod_enemy_jailer",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_lancer": {
+      "key": "prod_enemy_lancer",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_legionary": {
+      "key": "prod_enemy_legionary",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_oracle": {
+      "key": "prod_enemy_oracle",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_oracle_void": {
+      "key": "prod_enemy_oracle_void",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_priest": {
+      "key": "prod_enemy_priest",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_raider": {
+      "key": "prod_enemy_raider",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_sentinel": {
+      "key": "prod_enemy_sentinel",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_shadow": {
+      "key": "prod_enemy_shadow",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_siren": {
+      "key": "prod_enemy_siren",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_void_guardian": {
+      "key": "prod_enemy_void_guardian",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 310
+    },
+    "prod_enemy_warden": {
+      "key": "prod_enemy_warden",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_widow": {
+      "key": "prod_enemy_widow",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_ascended": {
+      "key": "prod_enemy_ascended",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_azael": {
+      "key": "prod_enemy_azael",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_azael_final": {
+      "key": "prod_enemy_azael_final",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_buda": {
+      "key": "prod_enemy_buda",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_custodian": {
+      "key": "prod_enemy_custodian",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_gatekeeper": {
+      "key": "prod_enemy_gatekeeper",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_herald": {
+      "key": "prod_enemy_herald",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_hercules_punch": {
+      "key": "prod_enemy_hercules_punch",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_rift_echo": {
+      "key": "prod_enemy_rift_echo",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 90
+    },
+    "prod_enemy_susanoo": {
+      "key": "prod_enemy_susanoo",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_thor": {
+      "key": "prod_enemy_thor",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_zeus": {
+      "key": "prod_enemy_zeus",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 210
+    },
+    "prod_enemy_ascended_ring": {
+      "key": "prod_enemy_ascended_ring",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 640
+    },
+    "prod_enemy_ashen_zone": {
+      "key": "prod_enemy_ashen_zone",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 250
+    },
+    "prod_enemy_ashpriest_eruption": {
+      "key": "prod_enemy_ashpriest_eruption",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 310
+    },
+    "prod_enemy_azael_final_rift": {
+      "key": "prod_enemy_azael_final_rift",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 250
+    },
+    "prod_enemy_azael_seal": {
+      "key": "prod_enemy_azael_seal",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 250
+    },
+    "prod_enemy_berserker_strike": {
+      "key": "prod_enemy_berserker_strike",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_brute_strike": {
+      "key": "prod_enemy_brute_strike",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_buda_ring": {
+      "key": "prod_enemy_buda_ring",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 640
+    },
+    "prod_enemy_celestial_blessing": {
+      "key": "prod_enemy_celestial_blessing",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 160
+    },
+    "prod_enemy_cenith_zone": {
+      "key": "prod_enemy_cenith_zone",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 250
+    },
+    "prod_enemy_chainwarden_strike": {
+      "key": "prod_enemy_chainwarden_strike",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_custodian_burst": {
+      "key": "prod_enemy_custodian_burst",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 640
+    },
+    "prod_enemy_guardian_strike": {
+      "key": "prod_enemy_guardian_strike",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_herald_discharge": {
+      "key": "prod_enemy_herald_discharge",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 640
+    },
+    "prod_enemy_infernal_strike": {
+      "key": "prod_enemy_infernal_strike",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_oracle_bolt": {
+      "key": "prod_enemy_oracle_bolt",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 310
+    },
+    "prod_enemy_oracle_void_bolt": {
+      "key": "prod_enemy_oracle_void_bolt",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 310
+    },
+    "prod_enemy_rift_summon": {
+      "key": "prod_enemy_rift_summon",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 250
+    },
+    "prod_enemy_sentinel_bolt": {
+      "key": "prod_enemy_sentinel_bolt",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 310
+    },
+    "prod_enemy_susanoo_cyclone": {
+      "key": "prod_enemy_susanoo_cyclone",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "anchoDeseado": 640
+    },
+    "prod_enemy_thor_bolt": {
+      "key": "prod_enemy_thor_bolt",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 520
+    },
+    "prod_enemy_void_guardian_strike": {
+      "key": "prod_enemy_void_guardian_strike",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 125
+    },
+    "prod_enemy_warden_command": {
+      "key": "prod_enemy_warden_command",
+      "fps": 40,
+      "anchor": "center",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 160
+    },
+    "prod_enemy_zeus_bolt": {
+      "key": "prod_enemy_zeus_bolt",
+      "fps": 40,
+      "anchor": "ground",
+      "blend": "normal",
+      "origin": [
+        0.5,
+        0.8203125
+      ],
+      "phases": {
+        "spawn": [
+          0,
+          3
+        ],
+        "loop": [
+          4,
+          9
+        ],
+        "impact": [
+          10,
+          12
+        ],
+        "fade": [
+          13,
+          15
+        ]
+      },
+      "altoDeseado": 520
+    }
+  }
+}

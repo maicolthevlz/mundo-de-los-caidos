@@ -1,0 +1,22 @@
+{
+  "kiba": ["#F5FCFF", "#AAFCFF", "#40D8FF", "#1375FF", "#2530BE", "#E81754"],
+  "wolf": ["#F7FEFF", "#C3EEFF", "#78CFFF", "#405EE5", "#262273", "#EE395B"],
+  "allyVoid": ["#FFF1FE", "#E7B4FF", "#AB6BFF", "#6637E0", "#351A83", "#FF8DE9"],
+  "allyFire": ["#FFF8DA", "#FFDA79", "#FF9A37", "#E64620", "#A62128", "#FFE8A3"],
+  "allyDivine": ["#FFFEEC", "#FFF2A2", "#FFD347", "#F2A322", "#BD5513", "#FFF9CC"],
+  "enemyCenith": ["#FFE5FB", "#FF93E5", "#F439BF", "#B827A4", "#79176F", "#FF59A8"],
+  "enemyVoid": ["#F9E4FF", "#DB99FF", "#A444EC", "#681DB3", "#41136E", "#FA37C8"],
+  "enemyToxic": ["#F6FFD6", "#D6FA83", "#91EC35", "#43A617", "#24651B", "#F1E536"],
+  "enemyInfernal": ["#FFE8CE", "#FFA077", "#F74635", "#B81A42", "#6B1036", "#FF7843"],
+  "enemyStorm": ["#FFFAEA", "#FFA4A1", "#FF497C", "#D6277C", "#831A76", "#FFC15C"],
+  "enemyIce": ["#F2FFF1", "#AFF7DF", "#4BE3B5", "#239F89", "#19576F", "#B3FF90"],
+  "enemyThor": ["#FFF5EC", "#FFB4AD", "#FF6369", "#D73667", "#7B1C4D", "#FFC56D"],
+  "enemyZeus": ["#FFF1F9", "#FFD0ED", "#FF71CE", "#D83EA9", "#8B216D", "#FFD58D"],
+  "enemySusanoo": ["#FAFFE8", "#E0FFD2", "#ABF594", "#58BB63", "#286B53", "#F3E376"],
+  "enemyBuda": ["#FFF9DF", "#FFFFB1", "#E9EF54", "#B1A82D", "#776527", "#FBB47B"],
+  "enemyAzael": ["#FFEEF3", "#FF9ECF", "#F85F9E", "#CB346D", "#6B1F59", "#FFA48F"],
+  "enemyHercules": ["#FFF1DA", "#FFBC86", "#FF8252", "#D94034", "#831F2C", "#FFD789"],
+  "bossDivine": ["#FFECF7", "#FFABDC", "#FF57A2", "#DA2663", "#7B204E", "#FFAA66"],
+  "physical": ["#FFF7E3", "#FFE0A0", "#FFAA68", "#DD7243", "#7C3B37", "#FFF0B4"],
+  "dust": ["#FFF0D3", "#EECBA1", "#D5A173", "#A9765A", "#6D4A47", "#F9DB9B"]
+}

@@ -1,0 +1,383 @@
+{
+ "rule": "visible intact height = gameplay box h; visible width <= 1.4 x box w; one scale per family, all states",
+ "source": "tools/qa_pulido/scale_registry.py",
+ "props": {
+  "l3_prop_altar_intact": {
+   "family": "altar",
+   "level": 3,
+   "pixelScale": 0.6641,
+   "published": 0.5,
+   "visibleHeight": 170.0,
+   "visibleWidth": 259.6,
+   "box": [
+    200,
+    170
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_amphora_intact": {
+   "family": "amphora",
+   "level": 3,
+   "pixelScale": 0.6204,
+   "published": 0.5,
+   "visibleHeight": 170.0,
+   "visibleWidth": 107.3,
+   "box": [
+    90,
+    170
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_barricade_divine_intact": {
+   "family": "barricade_divine",
+   "level": 3,
+   "pixelScale": 0.5166,
+   "published": 0.5,
+   "visibleHeight": 140.0,
+   "visibleWidth": 226.3,
+   "box": [
+    270,
+    140
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_bench_marble_intact": {
+   "family": "bench_marble",
+   "level": 3,
+   "pixelScale": 0.5238,
+   "published": 0.5,
+   "visibleHeight": 110.0,
+   "visibleWidth": 238.3,
+   "box": [
+    240,
+    110
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_brazier_intact": {
+   "family": "brazier",
+   "level": 3,
+   "pixelScale": 0.7067,
+   "published": 0.5,
+   "visibleHeight": 200.0,
+   "visibleWidth": 151.2,
+   "box": [
+    110,
+    200
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_column_marble_intact": {
+   "family": "column_marble",
+   "level": 3,
+   "pixelScale": 0.5663,
+   "published": 0.5,
+   "visibleHeight": 380.0,
+   "visibleWidth": 160.3,
+   "box": [
+    150,
+    380
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_crystal_intact": {
+   "family": "crystal",
+   "level": 3,
+   "pixelScale": 0.7119,
+   "published": 0.5,
+   "visibleHeight": 170.1,
+   "visibleWidth": 168.0,
+   "box": [
+    120,
+    230
+   ],
+   "limitedBy": "width"
+  },
+  "l3_prop_planter_intact": {
+   "family": "planter",
+   "level": 3,
+   "pixelScale": 0.5159,
+   "published": 0.5,
+   "visibleHeight": 130.0,
+   "visibleWidth": 179.5,
+   "box": [
+    200,
+    130
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_relic_crate_intact": {
+   "family": "relic_crate",
+   "level": 3,
+   "pixelScale": 0.7165,
+   "published": 0.5,
+   "visibleHeight": 118.2,
+   "visibleWidth": 182.0,
+   "box": [
+    130,
+    120
+   ],
+   "limitedBy": "width"
+  },
+  "l3_prop_statue_marble_intact": {
+   "family": "statue_marble",
+   "level": 3,
+   "pixelScale": 0.5068,
+   "published": 0.5,
+   "visibleHeight": 260.0,
+   "visibleWidth": 104.4,
+   "box": [
+    120,
+    260
+   ],
+   "limitedBy": "height"
+  },
+  "l3_prop_urn_marble_intact": {
+   "family": "urn_marble",
+   "level": 3,
+   "pixelScale": 0.7035,
+   "published": 0.5,
+   "visibleHeight": 140.0,
+   "visibleWidth": 136.5,
+   "box": [
+    100,
+    140
+   ],
+   "limitedBy": "height"
+  },
+  "l4_prop_altar_intact": {
+   "family": "altar",
+   "level": 4,
+   "pixelScale": 0.7143,
+   "published": 0.5,
+   "visibleHeight": 153.6,
+   "visibleWidth": 280.0,
+   "box": [
+    200,
+    170
+   ],
+   "limitedBy": "width"
+  },
+  "l4_prop_barrel_wood_intact": {
+   "family": "barrel_wood",
+   "level": 4,
+   "pixelScale": 0.6061,
+   "published": 0.5,
+   "visibleHeight": 140.0,
+   "visibleWidth": 117.0,
+   "box": [
+    100,
+    140
+   ],
+   "limitedBy": "height"
+  },
+  "l4_prop_barricade_wood_intact": {
+   "family": "barricade_wood",
+   "level": 4,
+   "pixelScale": 0.5159,
+   "published": 0.5,
+   "visibleHeight": 130.0,
+   "visibleWidth": 194.5,
+   "box": [
+    260,
+    130
+   ],
+   "limitedBy": "height"
+  },
+  "l4_prop_brazier_intact": {
+   "family": "brazier",
+   "level": 4,
+   "pixelScale": 0.723,
+   "published": 0.5,
+   "visibleHeight": 139.5,
+   "visibleWidth": 154.0,
+   "box": [
+    110,
+    200
+   ],
+   "limitedBy": "width"
+  },
+  "l4_prop_column_ruin_intact": {
+   "family": "column_ruin",
+   "level": 4,
+   "pixelScale": 0.5724,
+   "published": 0.5,
+   "visibleHeight": 340.0,
+   "visibleWidth": 141.4,
+   "box": [
+    130,
+    340
+   ],
+   "limitedBy": "height"
+  },
+  "l4_prop_crystal_intact": {
+   "family": "crystal",
+   "level": 4,
+   "pixelScale": 0.7241,
+   "published": 0.5,
+   "visibleHeight": 178.9,
+   "visibleWidth": 168.0,
+   "box": [
+    120,
+    230
+   ],
+   "limitedBy": "width"
+  },
+  "l4_prop_relic_crate_intact": {
+   "family": "relic_crate",
+   "level": 4,
+   "pixelScale": 0.7137,
+   "published": 0.5,
+   "visibleHeight": 113.5,
+   "visibleWidth": 182.0,
+   "box": [
+    130,
+    120
+   ],
+   "limitedBy": "width"
+  },
+  "l4_prop_statue_ruin_intact": {
+   "family": "statue_ruin",
+   "level": 4,
+   "pixelScale": 0.6024,
+   "published": 0.5,
+   "visibleHeight": 300.0,
+   "visibleWidth": 139.2,
+   "box": [
+    120,
+    300
+   ],
+   "limitedBy": "height"
+  },
+  "l4_prop_totem_intact": {
+   "family": "totem",
+   "level": 4,
+   "pixelScale": 0.7143,
+   "published": 0.5,
+   "visibleHeight": 260.0,
+   "visibleWidth": 136.4,
+   "box": [
+    100,
+    260
+   ],
+   "limitedBy": "height"
+  },
+  "l4_prop_urn_old_intact": {
+   "family": "urn_old",
+   "level": 4,
+   "pixelScale": 0.6566,
+   "published": 0.5,
+   "visibleHeight": 130.0,
+   "visibleWidth": 114.2,
+   "box": [
+    90,
+    130
+   ],
+   "limitedBy": "height"
+  },
+  "l5_prop_altar_intact": {
+   "family": "altar",
+   "level": 5,
+   "pixelScale": 0.7143,
+   "published": 0.5,
+   "visibleHeight": 164.3,
+   "visibleWidth": 280.0,
+   "box": [
+    200,
+    170
+   ],
+   "limitedBy": "width"
+  },
+  "l5_prop_amphora_intact": {
+   "family": "amphora",
+   "level": 5,
+   "pixelScale": 0.7054,
+   "published": 0.5,
+   "visibleHeight": 170.0,
+   "visibleWidth": 122.0,
+   "box": [
+    90,
+    170
+   ],
+   "limitedBy": "height"
+  },
+  "l5_prop_bench_marble_intact": {
+   "family": "bench_marble",
+   "level": 5,
+   "pixelScale": 0.7134,
+   "published": 0.5,
+   "visibleHeight": 106.3,
+   "visibleWidth": 336.0,
+   "box": [
+    240,
+    110
+   ],
+   "limitedBy": "width"
+  },
+  "l5_prop_column_marble_intact": {
+   "family": "column_marble",
+   "level": 5,
+   "pixelScale": 0.5491,
+   "published": 0.5,
+   "visibleHeight": 380.0,
+   "visibleWidth": 156.5,
+   "box": [
+    150,
+    380
+   ],
+   "limitedBy": "height"
+  },
+  "l5_prop_crystal_intact": {
+   "family": "crystal",
+   "level": 5,
+   "pixelScale": 0.7241,
+   "published": 0.5,
+   "visibleHeight": 206.4,
+   "visibleWidth": 168.0,
+   "box": [
+    120,
+    230
+   ],
+   "limitedBy": "width"
+  },
+  "l5_prop_planter_intact": {
+   "family": "planter",
+   "level": 5,
+   "pixelScale": 0.5159,
+   "published": 0.5,
+   "visibleHeight": 130.0,
+   "visibleWidth": 173.3,
+   "box": [
+    200,
+    130
+   ],
+   "limitedBy": "height"
+  },
+  "l5_prop_relic_crate_intact": {
+   "family": "relic_crate",
+   "level": 5,
+   "pixelScale": 0.7101,
+   "published": 0.5,
+   "visibleHeight": 120.0,
+   "visibleWidth": 178.9,
+   "box": [
+    130,
+    120
+   ],
+   "limitedBy": "height"
+  },
+  "l5_prop_statue_marble_intact": {
+   "family": "statue_marble",
+   "level": 5,
+   "pixelScale": 0.5088,
+   "published": 0.5,
+   "visibleHeight": 260.0,
+   "visibleWidth": 113.5,
+   "box": [
+    120,
+    260
+   ],
+   "limitedBy": "height"
+  }
+ }
+}

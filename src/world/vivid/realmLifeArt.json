@@ -1,0 +1,1180 @@
+{
+  "assets": [
+    {
+      "id": "realm_ciervo_1",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        252
+      ],
+      "pivot": [
+        192,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_ciervo_1.png"
+    },
+    {
+      "id": "realm_ciervo_2",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        252
+      ],
+      "pivot": [
+        192,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_ciervo_2.png"
+    },
+    {
+      "id": "realm_ciervo_3",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        252
+      ],
+      "pivot": [
+        192,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_ciervo_3.png"
+    },
+    {
+      "id": "realm_ciervo_4",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        252
+      ],
+      "pivot": [
+        192,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_ciervo_4.png"
+    },
+    {
+      "id": "realm_aguila_1",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        154
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_aguila_1.png"
+    },
+    {
+      "id": "realm_aguila_2",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        154
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_aguila_2.png"
+    },
+    {
+      "id": "realm_aguila_3",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        154
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_aguila_3.png"
+    },
+    {
+      "id": "realm_aguila_4",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        154
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_aguila_4.png"
+    },
+    {
+      "id": "realm_centinela_1",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        260,
+        274
+      ],
+      "pivot": [
+        130,
+        252
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_centinela_1.png"
+    },
+    {
+      "id": "realm_centinela_2",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        260,
+        274
+      ],
+      "pivot": [
+        130,
+        252
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_centinela_2.png"
+    },
+    {
+      "id": "realm_centinela_3",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        260,
+        274
+      ],
+      "pivot": [
+        130,
+        252
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_centinela_3.png"
+    },
+    {
+      "id": "realm_centinela_4",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        260,
+        274
+      ],
+      "pivot": [
+        130,
+        252
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_centinela_4.png"
+    },
+    {
+      "id": "realm_sabueso_1",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        384,
+        250
+      ],
+      "pivot": [
+        192,
+        224
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_sabueso_1.png"
+    },
+    {
+      "id": "realm_sabueso_2",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        384,
+        250
+      ],
+      "pivot": [
+        192,
+        224
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_sabueso_2.png"
+    },
+    {
+      "id": "realm_sabueso_3",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        384,
+        250
+      ],
+      "pivot": [
+        192,
+        224
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_sabueso_3.png"
+    },
+    {
+      "id": "realm_sabueso_4",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        384,
+        250
+      ],
+      "pivot": [
+        192,
+        224
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_sabueso_4.png"
+    },
+    {
+      "id": "realm_manta_1",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        430,
+        292
+      ],
+      "pivot": [
+        294,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_manta_1.png"
+    },
+    {
+      "id": "realm_manta_2",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        430,
+        292
+      ],
+      "pivot": [
+        294,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_manta_2.png"
+    },
+    {
+      "id": "realm_manta_3",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        430,
+        292
+      ],
+      "pivot": [
+        294,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_manta_3.png"
+    },
+    {
+      "id": "realm_manta_4",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        430,
+        292
+      ],
+      "pivot": [
+        294,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_manta_4.png"
+    },
+    {
+      "id": "realm_cuervo_1",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        155
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cuervo_1.png"
+    },
+    {
+      "id": "realm_cuervo_2",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        155
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cuervo_2.png"
+    },
+    {
+      "id": "realm_cuervo_3",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        155
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cuervo_3.png"
+    },
+    {
+      "id": "realm_cuervo_4",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        400,
+        314
+      ],
+      "pivot": [
+        200,
+        155
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cuervo_4.png"
+    },
+    {
+      "id": "realm_cabra_1",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        270
+      ],
+      "pivot": [
+        192,
+        246
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cabra_1.png"
+    },
+    {
+      "id": "realm_cabra_2",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        270
+      ],
+      "pivot": [
+        192,
+        246
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cabra_2.png"
+    },
+    {
+      "id": "realm_cabra_3",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        270
+      ],
+      "pivot": [
+        192,
+        246
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cabra_3.png"
+    },
+    {
+      "id": "realm_cabra_4",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        384,
+        270
+      ],
+      "pivot": [
+        192,
+        246
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_cabra_4.png"
+    },
+    {
+      "id": "realm_zorro_1",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        336,
+        194
+      ],
+      "pivot": [
+        168,
+        173
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_zorro_1.png"
+    },
+    {
+      "id": "realm_zorro_2",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        336,
+        194
+      ],
+      "pivot": [
+        168,
+        173
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_zorro_2.png"
+    },
+    {
+      "id": "realm_zorro_3",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        336,
+        194
+      ],
+      "pivot": [
+        168,
+        173
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_zorro_3.png"
+    },
+    {
+      "id": "realm_zorro_4",
+      "level": 2,
+      "layer": "actor",
+      "canvas": [
+        336,
+        194
+      ],
+      "pivot": [
+        168,
+        173
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_zorro_4.png"
+    },
+    {
+      "id": "realm_leon_1",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        382,
+        250
+      ],
+      "pivot": [
+        191,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_leon_1.png"
+    },
+    {
+      "id": "realm_leon_2",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        382,
+        250
+      ],
+      "pivot": [
+        191,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_leon_2.png"
+    },
+    {
+      "id": "realm_leon_3",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        382,
+        250
+      ],
+      "pivot": [
+        191,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_leon_3.png"
+    },
+    {
+      "id": "realm_leon_4",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        382,
+        250
+      ],
+      "pivot": [
+        191,
+        226
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_leon_4.png"
+    },
+    {
+      "id": "realm_buho_1",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_buho_1.png"
+    },
+    {
+      "id": "realm_buho_2",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_buho_2.png"
+    },
+    {
+      "id": "realm_buho_3",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_buho_3.png"
+    },
+    {
+      "id": "realm_buho_4",
+      "level": 3,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_buho_4.png"
+    },
+    {
+      "id": "realm_salamandra_1",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        348,
+        168
+      ],
+      "pivot": [
+        174,
+        147
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_salamandra_1.png"
+    },
+    {
+      "id": "realm_salamandra_2",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        348,
+        168
+      ],
+      "pivot": [
+        174,
+        147
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_salamandra_2.png"
+    },
+    {
+      "id": "realm_salamandra_3",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        348,
+        168
+      ],
+      "pivot": [
+        174,
+        147
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_salamandra_3.png"
+    },
+    {
+      "id": "realm_salamandra_4",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        348,
+        168
+      ],
+      "pivot": [
+        174,
+        147
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_salamandra_4.png"
+    },
+    {
+      "id": "realm_murcielago_1",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_murcielago_1.png"
+    },
+    {
+      "id": "realm_murcielago_2",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_murcielago_2.png"
+    },
+    {
+      "id": "realm_murcielago_3",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_murcielago_3.png"
+    },
+    {
+      "id": "realm_murcielago_4",
+      "level": 4,
+      "layer": "actor",
+      "canvas": [
+        376,
+        282
+      ],
+      "pivot": [
+        188,
+        144
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_murcielago_4.png"
+    },
+    {
+      "id": "realm_medusa_1",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        320,
+        320
+      ],
+      "pivot": [
+        160,
+        110
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_medusa_1.png"
+    },
+    {
+      "id": "realm_medusa_2",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        320,
+        320
+      ],
+      "pivot": [
+        160,
+        110
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_medusa_2.png"
+    },
+    {
+      "id": "realm_medusa_3",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        320,
+        320
+      ],
+      "pivot": [
+        160,
+        110
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_medusa_3.png"
+    },
+    {
+      "id": "realm_medusa_4",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        320,
+        320
+      ],
+      "pivot": [
+        160,
+        110
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_medusa_4.png"
+    },
+    {
+      "id": "realm_koi_1",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        350,
+        224
+      ],
+      "pivot": [
+        175,
+        113
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_koi_1.png"
+    },
+    {
+      "id": "realm_koi_2",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        350,
+        224
+      ],
+      "pivot": [
+        175,
+        113
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_koi_2.png"
+    },
+    {
+      "id": "realm_koi_3",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        350,
+        224
+      ],
+      "pivot": [
+        175,
+        113
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_koi_3.png"
+    },
+    {
+      "id": "realm_koi_4",
+      "level": 5,
+      "layer": "actor",
+      "canvas": [
+        350,
+        224
+      ],
+      "pivot": [
+        175,
+        113
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_koi_4.png"
+    },
+    {
+      "id": "realm_dragon_1",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        488,
+        338
+      ],
+      "pivot": [
+        244,
+        172
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_dragon_1.png"
+    },
+    {
+      "id": "realm_dragon_2",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        488,
+        338
+      ],
+      "pivot": [
+        244,
+        172
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_dragon_2.png"
+    },
+    {
+      "id": "realm_dragon_3",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        488,
+        338
+      ],
+      "pivot": [
+        244,
+        172
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_dragon_3.png"
+    },
+    {
+      "id": "realm_dragon_4",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        488,
+        338
+      ],
+      "pivot": [
+        244,
+        172
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_dragon_4.png"
+    },
+    {
+      "id": "realm_escarabajo_1",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        280,
+        178
+      ],
+      "pivot": [
+        140,
+        157
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_escarabajo_1.png"
+    },
+    {
+      "id": "realm_escarabajo_2",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        280,
+        178
+      ],
+      "pivot": [
+        140,
+        157
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_escarabajo_2.png"
+    },
+    {
+      "id": "realm_escarabajo_3",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        280,
+        178
+      ],
+      "pivot": [
+        140,
+        157
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_escarabajo_3.png"
+    },
+    {
+      "id": "realm_escarabajo_4",
+      "level": 6,
+      "layer": "actor",
+      "canvas": [
+        280,
+        178
+      ],
+      "pivot": [
+        140,
+        157
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_escarabajo_4.png"
+    },
+    {
+      "id": "realm_land_2_1",
+      "level": 2,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_2_1.png"
+    },
+    {
+      "id": "realm_land_2_2",
+      "level": 2,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_2_2.png"
+    },
+    {
+      "id": "realm_land_2_3",
+      "level": 2,
+      "layer": "decal",
+      "canvas": [
+        514,
+        172
+      ],
+      "pivot": [
+        257,
+        86
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_2_3.png"
+    },
+    {
+      "id": "realm_land_2_4",
+      "level": 2,
+      "layer": "decal",
+      "canvas": [
+        414,
+        174
+      ],
+      "pivot": [
+        207,
+        87
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_2_4.png"
+    },
+    {
+      "id": "realm_land_3_1",
+      "level": 3,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_3_1.png"
+    },
+    {
+      "id": "realm_land_3_2",
+      "level": 3,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_3_2.png"
+    },
+    {
+      "id": "realm_land_3_3",
+      "level": 3,
+      "layer": "decal",
+      "canvas": [
+        514,
+        172
+      ],
+      "pivot": [
+        257,
+        86
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_3_3.png"
+    },
+    {
+      "id": "realm_land_3_4",
+      "level": 3,
+      "layer": "decal",
+      "canvas": [
+        414,
+        174
+      ],
+      "pivot": [
+        207,
+        87
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_3_4.png"
+    },
+    {
+      "id": "realm_land_4_1",
+      "level": 4,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_4_1.png"
+    },
+    {
+      "id": "realm_land_4_2",
+      "level": 4,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_4_2.png"
+    },
+    {
+      "id": "realm_land_4_3",
+      "level": 4,
+      "layer": "decal",
+      "canvas": [
+        514,
+        172
+      ],
+      "pivot": [
+        257,
+        86
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_4_3.png"
+    },
+    {
+      "id": "realm_land_4_4",
+      "level": 4,
+      "layer": "decal",
+      "canvas": [
+        414,
+        174
+      ],
+      "pivot": [
+        207,
+        87
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_4_4.png"
+    },
+    {
+      "id": "realm_land_5_1",
+      "level": 5,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_5_1.png"
+    },
+    {
+      "id": "realm_land_5_2",
+      "level": 5,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_5_2.png"
+    },
+    {
+      "id": "realm_land_5_3",
+      "level": 5,
+      "layer": "decal",
+      "canvas": [
+        514,
+        172
+      ],
+      "pivot": [
+        257,
+        86
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_5_3.png"
+    },
+    {
+      "id": "realm_land_5_4",
+      "level": 5,
+      "layer": "decal",
+      "canvas": [
+        414,
+        174
+      ],
+      "pivot": [
+        207,
+        87
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_5_4.png"
+    },
+    {
+      "id": "realm_land_6_1",
+      "level": 6,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_6_1.png"
+    },
+    {
+      "id": "realm_land_6_2",
+      "level": 6,
+      "layer": "prop",
+      "canvas": [
+        354,
+        348
+      ],
+      "pivot": [
+        177,
+        339
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_6_2.png"
+    },
+    {
+      "id": "realm_land_6_3",
+      "level": 6,
+      "layer": "decal",
+      "canvas": [
+        514,
+        172
+      ],
+      "pivot": [
+        257,
+        86
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_6_3.png"
+    },
+    {
+      "id": "realm_land_6_4",
+      "level": 6,
+      "layer": "decal",
+      "canvas": [
+        414,
+        174
+      ],
+      "pivot": [
+        207,
+        87
+      ],
+      "file": "assets/vivid/2.0/vida-reinos/realm_land_6_4.png"
+    }
+  ]
+}

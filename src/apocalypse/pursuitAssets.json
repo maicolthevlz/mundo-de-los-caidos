@@ -1,0 +1,364 @@
+{
+  "version": 4,
+  "complete": true,
+  "frames": {
+    "truck": {
+      "file": "assets/apocalypse/pursuit/truck.png",
+      "w": 875,
+      "h": 436,
+      "px": 437.5,
+      "py": 422,
+      "scale": 1,
+      "source": "player-truck"
+    },
+    "truck_damage": {
+      "file": "assets/apocalypse/pursuit/truck_damage.png",
+      "w": 875,
+      "h": 437,
+      "px": 437.5,
+      "py": 423,
+      "scale": 1,
+      "source": "player-truck"
+    },
+    "truck_break": {
+      "file": "assets/apocalypse/pursuit/truck_break.png",
+      "w": 866,
+      "h": 428,
+      "px": 433.0,
+      "py": 414,
+      "scale": 1,
+      "source": "player-truck"
+    },
+    "truck_wreck": {
+      "file": "assets/apocalypse/pursuit/truck_wreck.png",
+      "w": 869,
+      "h": 428,
+      "px": 434.5,
+      "py": 414,
+      "scale": 1,
+      "source": "player-truck"
+    },
+    "rammer": {
+      "file": "assets/apocalypse/pursuit/rammer.png",
+      "w": 736,
+      "h": 526,
+      "px": 259.0,
+      "py": 512,
+      "scale": 1,
+      "source": "bikers"
+    },
+    "rammer_hit": {
+      "file": "assets/apocalypse/pursuit/rammer_hit.png",
+      "w": 756,
+      "h": 528,
+      "px": 418.5,
+      "py": 514,
+      "scale": 1,
+      "source": "bikers"
+    },
+    "gunner": {
+      "file": "assets/apocalypse/pursuit/gunner.png",
+      "w": 760,
+      "h": 553,
+      "px": 450.0,
+      "py": 539,
+      "scale": 1,
+      "source": "bikers"
+    },
+    "bike_crash": {
+      "file": "assets/apocalypse/pursuit/bike_crash.png",
+      "w": 1485,
+      "h": 740,
+      "px": 742.5,
+      "py": 726,
+      "scale": 0.52,
+      "source": "bikers"
+    },
+    "kiba_brace": {
+      "file": "assets/apocalypse/pursuit/kiba_brace.png",
+      "w": 365,
+      "h": 494,
+      "px": 190.5,
+      "py": 480,
+      "scale": 0.6866952789699571,
+      "source": "ride-kiba",
+      "hand": {
+        "x": 306.59999999999997,
+        "y": 197.60000000000002
+      }
+    },
+    "kiba_charge": {
+      "file": "assets/apocalypse/pursuit/kiba_charge.png",
+      "w": 465,
+      "h": 498,
+      "px": 210.5,
+      "py": 484,
+      "scale": 0.6866952789699571,
+      "source": "ride-kiba",
+      "hand": {
+        "x": 390.59999999999997,
+        "y": 199.20000000000002
+      }
+    },
+    "kiba_shoot": {
+      "file": "assets/apocalypse/pursuit/kiba_shoot.png",
+      "w": 612,
+      "h": 508,
+      "px": 254.5,
+      "py": 494,
+      "scale": 0.6866952789699571,
+      "source": "ride-kiba",
+      "hand": {
+        "x": 440,
+        "y": 99
+      }
+    },
+    "kiba_duck": {
+      "file": "assets/apocalypse/pursuit/kiba_duck.png",
+      "w": 549,
+      "h": 404,
+      "px": 307.0,
+      "py": 390,
+      "scale": 0.6866952789699571,
+      "source": "ride-kiba",
+      "hand": {
+        "x": 461.15999999999997,
+        "y": 161.60000000000002
+      }
+    },
+    "bolt": {
+      "file": "assets/apocalypse/pursuit/bolt.png",
+      "w": 824,
+      "h": 234,
+      "px": 412.0,
+      "py": 220,
+      "scale": 1,
+      "source": "ride-fx"
+    },
+    "bolt_impact": {
+      "file": "assets/apocalypse/pursuit/bolt_impact.png",
+      "w": 670,
+      "h": 508,
+      "px": 335.0,
+      "py": 494,
+      "scale": 1,
+      "source": "ride-fx"
+    },
+    "tire_smoke": {
+      "file": "assets/apocalypse/pursuit/tire_smoke.png",
+      "w": 791,
+      "h": 345,
+      "px": 395.5,
+      "py": 331,
+      "scale": 1,
+      "source": "ride-fx"
+    },
+    "crash_sparks": {
+      "file": "assets/apocalypse/pursuit/crash_sparks.png",
+      "w": 731,
+      "h": 442,
+      "px": 365.5,
+      "py": 428,
+      "scale": 1,
+      "source": "ride-fx"
+    },
+    "human_face": {
+      "file": "assets/apocalypse/pursuit/human_face.png",
+      "w": 650,
+      "h": 600,
+      "px": 325.0,
+      "py": 586,
+      "scale": 1,
+      "source": "transform-cuts"
+    },
+    "bracer_crack": {
+      "file": "assets/apocalypse/pursuit/bracer_crack.png",
+      "w": 658,
+      "h": 613,
+      "px": 329.0,
+      "py": 599,
+      "scale": 1,
+      "source": "transform-cuts"
+    },
+    "titan_face": {
+      "file": "assets/apocalypse/pursuit/titan_face.png",
+      "w": 654,
+      "h": 615,
+      "px": 327.0,
+      "py": 601,
+      "scale": 1,
+      "source": "transform-cuts"
+    },
+    "titan_fist": {
+      "file": "assets/apocalypse/pursuit/titan_fist.png",
+      "w": 667,
+      "h": 620,
+      "px": 333.5,
+      "py": 606,
+      "scale": 1,
+      "source": "transform-cuts"
+    },
+    "herc_crouch": {
+      "file": "assets/apocalypse/pursuit/herc_crouch.png",
+      "w": 661,
+      "h": 492,
+      "px": 330.5,
+      "py": 478,
+      "scale": 1.5855855855855856,
+      "source": "herc-pursuit-actions"
+    },
+    "herc_leap": {
+      "file": "assets/apocalypse/pursuit/herc_leap.png",
+      "w": 618,
+      "h": 582,
+      "px": 309.0,
+      "py": 568,
+      "scale": 1.5855855855855856,
+      "source": "herc-pursuit-actions"
+    },
+    "herc_land": {
+      "file": "assets/apocalypse/pursuit/herc_land.png",
+      "w": 644,
+      "h": 559,
+      "px": 322.0,
+      "py": 545,
+      "scale": 1.5855855855855856,
+      "source": "herc-pursuit-actions"
+    },
+    "herc_throw": {
+      "file": "assets/apocalypse/pursuit/herc_throw.png",
+      "w": 677,
+      "h": 583,
+      "px": 338.5,
+      "py": 569,
+      "scale": 1.5855855855855856,
+      "source": "herc-pursuit-actions"
+    },
+    "rammer_windup": {
+      "file": "assets/apocalypse/pursuit/rammer_windup.png",
+      "w": 651,
+      "h": 529,
+      "px": 435.0,
+      "py": 515,
+      "scale": 1,
+      "source": "bike-pursuit-attacks"
+    },
+    "rammer_slash": {
+      "file": "assets/apocalypse/pursuit/rammer_slash.png",
+      "w": 742,
+      "h": 508,
+      "px": 554.0,
+      "py": 494,
+      "scale": 1,
+      "source": "bike-pursuit-attacks"
+    },
+    "gunner_aim": {
+      "file": "assets/apocalypse/pursuit/gunner_aim.png",
+      "w": 692,
+      "h": 535,
+      "px": 439.5,
+      "py": 521,
+      "scale": 1,
+      "source": "bike-pursuit-attacks"
+    },
+    "gunner_fire": {
+      "file": "assets/apocalypse/pursuit/gunner_fire.png",
+      "w": 762,
+      "h": 522,
+      "px": 451.0,
+      "py": 508,
+      "scale": 1,
+      "source": "bike-pursuit-attacks"
+    },
+    "wheel_front": {
+      "file": "assets/apocalypse/pursuit/wheel_front.png",
+      "w": 449,
+      "h": 450,
+      "px": 224.5,
+      "py": 436,
+      "scale": 1,
+      "source": "truck-pursuit-parts"
+    },
+    "wheel_rear": {
+      "file": "assets/apocalypse/pursuit/wheel_rear.png",
+      "w": 449,
+      "h": 450,
+      "px": 224.5,
+      "py": 436,
+      "scale": 1,
+      "source": "truck-pursuit-parts"
+    },
+    "truck_medium": {
+      "file": "assets/apocalypse/pursuit/truck_medium.png",
+      "w": 884,
+      "h": 426,
+      "px": 442.0,
+      "py": 412,
+      "scale": 0.9894859813084113,
+      "source": "truck-pursuit-parts"
+    },
+    "truck_critical": {
+      "file": "assets/apocalypse/pursuit/truck_critical.png",
+      "w": 884,
+      "h": 426,
+      "px": 442.0,
+      "py": 412,
+      "scale": 0.9894859813084113,
+      "source": "truck-pursuit-parts"
+    },
+    "heavy": {
+      "file": "assets/apocalypse/pursuit/heavy.png",
+      "w": 730,
+      "h": 573,
+      "px": 503.5,
+      "py": 559,
+      "scale": 1,
+      "source": "bike-extra-profiles"
+    },
+    "heavy_attack": {
+      "file": "assets/apocalypse/pursuit/heavy_attack.png",
+      "w": 759,
+      "h": 554,
+      "px": 533.5,
+      "py": 540,
+      "scale": 1,
+      "source": "bike-extra-profiles"
+    },
+    "interceptor": {
+      "file": "assets/apocalypse/pursuit/interceptor.png",
+      "w": 728,
+      "h": 524,
+      "px": 364.0,
+      "py": 510,
+      "scale": 1,
+      "source": "bike-interceptor-repair"
+    },
+    "interceptor_attack": {
+      "file": "assets/apocalypse/pursuit/interceptor_attack.png",
+      "w": 793,
+      "h": 520,
+      "px": 396.5,
+      "py": 506,
+      "scale": 1,
+      "source": "bike-interceptor-repair"
+    },
+    "motorcycle_intact": {
+      "file": "assets/apocalypse/pursuit/motorcycle_intact.png",
+      "w": 850,
+      "h": 492,
+      "px": 425.0,
+      "py": 478,
+      "scale": 1,
+      "source": "throwable-motorcycle"
+    },
+    "motorcycle_wreck": {
+      "file": "assets/apocalypse/pursuit/motorcycle_wreck.png",
+      "w": 841,
+      "h": 445,
+      "px": 420.5,
+      "py": 431,
+      "scale": 1,
+      "source": "throwable-motorcycle"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_doc": "UNA escala global de Kiba (kibaScale). 'norm' solo compensa diferencias de tama\u00f1o entre los packs de arte (medido por tama\u00f1o de cabeza); NO es una escala por animaci\u00f3n de dise\u00f1o. Los enemigos se definen por altura objetivo en pantalla.",
+  "kibaScale": 0.57,
+  "norm": {
+    "idle": 1.0,
+    "walk": 0.85,
+    "combo": 0.97,
+    "jump": 0.97,
+    "flash_fang": 0.88,
+    "thunder_rising": 0.92,
+    "volt_breaker": 0.87,
+    "raijin_dive": 0.9,
+    "lightning_execution": 0.92,
+    "wrath_of_the_storm": 1.11,
+    "kd": 0.89
+  },
+  "enemyDisplay": {
+    "demon": 1.17,
+    "stalker": 1.3
+  },
+  "oversample": 1.4,
+  "maxTexScale": {
+    "kiba": 1.0,
+    "enemy": 1.5,
+    "wolf": 1.2,
+    "soren": 1.0
+  },
+  "wolfScale": 0.63,
+  "sorenScale": 0.58,
+  "sorenNorm": {
+    "idle": 0.4245,
+    "walk": 1.0,
+    "jump": 1.08,
+    "attack": 1.3,
+    "pull": 1.3,
+    "mael": 0.46,
+    "dmg": 0.4
+  }
+}

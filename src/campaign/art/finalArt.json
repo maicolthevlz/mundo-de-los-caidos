@@ -1,0 +1,663 @@
+{
+  "_doc": "Arte definitivo de campaña. Cada entrada sustituye al recurso provisional del mismo ID sin tocar la lógica. Formas admitidas (mismo lienzo, pivote y línea de suelo que el contrato de provisional.ts / inventario-svg.md):",
+  "_single": {
+    "status": "raster-final",
+    "file": "assets/campaign/<id>.png"
+  },
+  "_states": {
+    "status": "raster-final",
+    "states": {
+      "<estado>": "assets/campaign/<id>_<estado>.png"
+    }
+  },
+  "_sequence": {
+    "status": "raster-final",
+    "frames": [
+      {
+        "file": "assets/campaign/<id>_01.png",
+        "ms": 80
+      }
+    ],
+    "loop": true
+  },
+  "_parts": {
+    "status": "raster-final",
+    "parts": {
+      "<pieza>": "assets/campaign/<id>_<pieza>.png"
+    }
+  },
+  "water_sewer": {
+    "file": "assets/campaign/genesis/water_sewer.png",
+    "status": "raster-candidato"
+  },
+  "water_foam": {
+    "file": "assets/campaign/genesis/water_foam.png",
+    "status": "raster-candidato"
+  },
+  "lamp_off": {
+    "file": "assets/campaign/genesis/lamp_off.png",
+    "status": "raster-candidato"
+  },
+  "lamp_on": {
+    "file": "assets/campaign/genesis/lamp_on.png",
+    "status": "raster-candidato"
+  },
+  "hint_sluice": {
+    "file": "assets/campaign/genesis/hint_sluice.png",
+    "status": "raster-candidato"
+  },
+  "sluice_frame": {
+    "file": "assets/campaign/genesis/sluice_frame.png",
+    "status": "raster-candidato"
+  },
+  "sluice_panel": {
+    "file": "assets/campaign/genesis/sluice_panel.png",
+    "status": "raster-candidato"
+  },
+  "valve_base": {
+    "file": "assets/campaign/genesis/valve_base.png",
+    "status": "raster-candidato"
+  },
+  "valve_wheel": {
+    "file": "assets/campaign/genesis/valve_wheel.png",
+    "status": "raster-candidato"
+  },
+  "rail_iron": {
+    "file": "assets/campaign/genesis/rail_iron.png",
+    "status": "raster-candidato"
+  },
+  "shaft_wall": {
+    "file": "assets/campaign/genesis/shaft_wall.png",
+    "status": "raster-candidato"
+  },
+  "shaft_floor": {
+    "file": "assets/campaign/genesis/shaft_floor.png",
+    "status": "raster-candidato"
+  },
+  "plat_top_concrete": {
+    "file": "assets/campaign/genesis/plat_top_concrete.png",
+    "status": "raster-candidato"
+  },
+  "plat_front_concrete": {
+    "file": "assets/campaign/genesis/plat_front_concrete.png",
+    "status": "raster-candidato"
+  },
+  "plat_top_iron": {
+    "file": "assets/campaign/genesis/plat_top_iron.png",
+    "status": "raster-candidato"
+  },
+  "plat_front_iron": {
+    "file": "assets/campaign/genesis/plat_front_iron.png",
+    "status": "raster-candidato"
+  },
+  "lava_flow": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/lava_flow_01.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/lava_flow_02.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/lava_flow_03.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/lava_flow_04.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/lava_flow_05.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/lava_flow_06.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/lava_flow_07.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/lava_flow_08.png",
+        "ms": 90
+      }
+    ],
+    "loop": true
+  },
+  "plat_top_obsidian": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_obsidian.png"
+  },
+  "plat_front_obsidian": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_front_obsidian.png"
+  },
+  "plat_top_obsidian_hot": {
+    "status": "raster-candidato",
+    "states": {
+      "caliente": "assets/campaign/genesis/plat_top_obsidian_hot_caliente.png",
+      "agrietada": "assets/campaign/genesis/plat_top_obsidian_hot_agrietada.png"
+    }
+  },
+  "plat_front_obsidian_hot": {
+    "status": "raster-candidato",
+    "states": {
+      "caliente": "assets/campaign/genesis/plat_front_obsidian_hot_caliente.png",
+      "agrietada": "assets/campaign/genesis/plat_front_obsidian_hot_agrietada.png"
+    }
+  },
+  "hellshaft_wall": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/hellshaft_wall.png"
+  },
+  "plat_top_stone": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_stone.png"
+  },
+  "plat_front_stone": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_front_stone.png"
+  },
+  "plat_top_marble": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_marble.png"
+  },
+  "plat_front_marble": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_front_marble.png"
+  },
+  "plat_top_ice": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_ice.png"
+  },
+  "plat_front_ice": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_front_ice.png"
+  },
+  "plat_top_void": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_void.png"
+  },
+  "plat_front_void": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_front_void.png"
+  },
+  "plat_top_wood": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_wood.png"
+  },
+  "plat_front_wood": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_front_wood.png"
+  },
+  "plat_top_ice_cracked": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_ice_cracked.png",
+    "states": {
+      "intacto": "assets/campaign/genesis/plat_top_ice_cracked_estado_0.png",
+      "agrietado": "assets/campaign/genesis/plat_top_ice_cracked_estado_1.png",
+      "debilitado": "assets/campaign/genesis/plat_top_ice_cracked_estado_2.png",
+      "fracturado": "assets/campaign/genesis/plat_top_ice_cracked_estado_3.png",
+      "hundido": "assets/campaign/genesis/plat_top_ice_cracked_estado_4.png"
+    }
+  },
+  "plat_top_ice_fractured": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/plat_top_ice_fractured.png",
+    "states": {
+      "intacto": "assets/campaign/genesis/plat_top_ice_fractured_estado_0.png",
+      "agrietado": "assets/campaign/genesis/plat_top_ice_fractured_estado_1.png",
+      "debilitado": "assets/campaign/genesis/plat_top_ice_fractured_estado_2.png",
+      "fracturado": "assets/campaign/genesis/plat_top_ice_fractured_estado_3.png",
+      "hundido": "assets/campaign/genesis/plat_top_ice_fractured_estado_4.png"
+    }
+  },
+  "beast_ice_body": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_ice_body.png",
+    "states": {
+      "acecho": "assets/campaign/genesis/beast_ice_body_estado_0.png",
+      "carga": "assets/campaign/genesis/beast_ice_body_estado_1.png",
+      "aturdida": "assets/campaign/genesis/beast_ice_body_estado_2.png",
+      "muerte": "assets/campaign/genesis/beast_ice_body_estado_3.png"
+    }
+  },
+  "beast_ice_head": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_ice_head.png"
+  },
+  "beast_ice_jaw": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_ice_jaw.png"
+  },
+  "beast_ice_leg": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_ice_leg.png"
+  },
+  "beast_ice_tail": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_ice_tail.png"
+  },
+  "ice_boulder": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/ice_boulder_01.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/ice_boulder_02.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/ice_boulder_03.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/ice_boulder_04.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/ice_boulder_05.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/ice_boulder_06.png",
+        "ms": 60
+      }
+    ],
+    "loop": false
+  },
+  "beast_hell_body": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_hell_body.png",
+    "states": {
+      "acecho": "assets/campaign/genesis/beast_hell_body_estado_0.png",
+      "furia (grietas brillan más)": "assets/campaign/genesis/beast_hell_body_estado_1.png",
+      "aturdida": "assets/campaign/genesis/beast_hell_body_estado_2.png",
+      "muerte": "assets/campaign/genesis/beast_hell_body_estado_3.png"
+    }
+  },
+  "beast_hell_head": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_hell_head.png"
+  },
+  "beast_hell_jaw": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_hell_jaw.png"
+  },
+  "beast_hell_leg": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_hell_leg.png"
+  },
+  "beast_hell_chain": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/beast_hell_chain.png"
+  },
+  "hint_counterweight": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/hint_counterweight.png",
+    "states": {
+      "apagada": "assets/campaign/genesis/hint_counterweight_estado_0.png",
+      "I": "assets/campaign/genesis/hint_counterweight_estado_1.png",
+      "I y II": "assets/campaign/genesis/hint_counterweight_estado_2.png"
+    }
+  },
+  "leviathan_head": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/leviathan_head.png",
+    "states": {
+      "acecho": "assets/campaign/genesis/leviathan_head_estado_0.png",
+      "rugido": "assets/campaign/genesis/leviathan_head_estado_1.png",
+      "mordida": "assets/campaign/genesis/leviathan_head_estado_2.png",
+      "aturdido": "assets/campaign/genesis/leviathan_head_estado_3.png"
+    }
+  },
+  "leviathan_jaw": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/leviathan_jaw.png"
+  },
+  "leviathan_segment": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/leviathan_segment.png"
+  },
+  "leviathan_fin": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/leviathan_fin.png"
+  },
+  "leviathan_tail": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/leviathan_tail.png"
+  },
+  "sky_orb": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/sky_orb_01.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/sky_orb_02.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/sky_orb_03.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/sky_orb_04.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/sky_orb_05.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/sky_orb_06.png",
+        "ms": 70
+      }
+    ],
+    "loop": true
+  },
+  "colossus_torso": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/colossus_torso.png"
+  },
+  "colossus_mask": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/colossus_mask.png",
+    "states": {
+      "dormido": "assets/campaign/genesis/colossus_mask_estado_0.png",
+      "mirada": "assets/campaign/genesis/colossus_mask_estado_1.png",
+      "rayo": "assets/campaign/genesis/colossus_mask_estado_2.png",
+      "roto": "assets/campaign/genesis/colossus_mask_estado_3.png"
+    }
+  },
+  "colossus_hand": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/colossus_hand.png",
+    "states": {
+      "alzada": "assets/campaign/genesis/colossus_hand_estado_0.png",
+      "golpe": "assets/campaign/genesis/colossus_hand_estado_1.png",
+      "apoyada (vulnerable)": "assets/campaign/genesis/colossus_hand_estado_2.png",
+      "rota": "assets/campaign/genesis/colossus_hand_estado_3.png"
+    }
+  },
+  "colossus_core": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/colossus_core_01.png",
+        "ms": 80
+      },
+      {
+        "file": "assets/campaign/genesis/colossus_core_02.png",
+        "ms": 80
+      },
+      {
+        "file": "assets/campaign/genesis/colossus_core_03.png",
+        "ms": 80
+      },
+      {
+        "file": "assets/campaign/genesis/colossus_core_04.png",
+        "ms": 80
+      },
+      {
+        "file": "assets/campaign/genesis/colossus_core_05.png",
+        "ms": 80
+      },
+      {
+        "file": "assets/campaign/genesis/colossus_core_06.png",
+        "ms": 80
+      },
+      {
+        "file": "assets/campaign/genesis/colossus_core_07.png",
+        "ms": 80
+      },
+      {
+        "file": "assets/campaign/genesis/colossus_core_08.png",
+        "ms": 80
+      }
+    ],
+    "loop": true
+  },
+  "void_rift": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/void_rift_01.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/void_rift_02.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/void_rift_03.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/void_rift_04.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/void_rift_05.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/void_rift_06.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/void_rift_07.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/void_rift_08.png",
+        "ms": 70
+      }
+    ],
+    "loop": true
+  },
+  "mirror_stand": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/mirror_stand.png",
+    "states": {
+      "0°": "assets/campaign/genesis/mirror_stand_estado_0.png",
+      "45°": "assets/campaign/genesis/mirror_stand_estado_1.png",
+      "90°": "assets/campaign/genesis/mirror_stand_estado_2.png",
+      "135°": "assets/campaign/genesis/mirror_stand_estado_3.png"
+    }
+  },
+  "lever_base": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/lever_base.png"
+  },
+  "lever_handle": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/lever_handle.png"
+  },
+  "hint_plate": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/hint_plate.png"
+  },
+  "crystal_pylon": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/crystal_pylon.png",
+    "states": {
+      "apagado": "assets/campaign/genesis/crystal_pylon_estado_0.png",
+      "azul": "assets/campaign/genesis/crystal_pylon_estado_1.png",
+      "ámbar": "assets/campaign/genesis/crystal_pylon_estado_2.png",
+      "violeta": "assets/campaign/genesis/crystal_pylon_estado_3.png"
+    }
+  },
+  "statue_hero": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/statue_hero.png",
+    "states": {
+      "norte": "assets/campaign/genesis/statue_hero_estado_0.png",
+      "este": "assets/campaign/genesis/statue_hero_estado_1.png",
+      "sur": "assets/campaign/genesis/statue_hero_estado_2.png",
+      "oeste": "assets/campaign/genesis/statue_hero_estado_3.png"
+    }
+  },
+  "rune_stone": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/rune_stone.png",
+    "states": {
+      "ceniza": "assets/campaign/genesis/rune_stone_estado_0.png",
+      "tormenta": "assets/campaign/genesis/rune_stone_estado_1.png",
+      "cielo": "assets/campaign/genesis/rune_stone_estado_2.png",
+      "infierno": "assets/campaign/genesis/rune_stone_estado_3.png",
+      "vacío": "assets/campaign/genesis/rune_stone_estado_4.png"
+    }
+  },
+  "lava_jet": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/lava_jet_01.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_02.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_03.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_04.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_05.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_06.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_07.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_08.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_09.png",
+        "ms": 60
+      },
+      {
+        "file": "assets/campaign/genesis/lava_jet_10.png",
+        "ms": 60
+      }
+    ],
+    "loop": false
+  },
+  "avalanche_front": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/avalanche_front_01.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_02.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_03.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_04.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_05.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_06.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_07.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_08.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_09.png",
+        "ms": 70
+      },
+      {
+        "file": "assets/campaign/genesis/avalanche_front_10.png",
+        "ms": 70
+      }
+    ],
+    "loop": true
+  },
+  "secret_wall": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/secret_wall.png",
+    "states": {
+      "intacto": "assets/campaign/genesis/secret_wall_estado_0.png",
+      "agrietado": "assets/campaign/genesis/secret_wall_estado_1.png",
+      "roto": "assets/campaign/genesis/secret_wall_estado_2.png",
+      "derrumbado": "assets/campaign/genesis/secret_wall_estado_3.png"
+    }
+  },
+  "void_flow": {
+    "status": "raster-candidato",
+    "frames": [
+      {
+        "file": "assets/campaign/genesis/void_flow_01.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/void_flow_02.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/void_flow_03.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/void_flow_04.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/void_flow_05.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/void_flow_06.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/void_flow_07.png",
+        "ms": 90
+      },
+      {
+        "file": "assets/campaign/genesis/void_flow_08.png",
+        "ms": 90
+      }
+    ],
+    "loop": true
+  },
+  "voidshaft_wall": {
+    "status": "raster-candidato",
+    "file": "assets/campaign/genesis/voidshaft_wall.png"
+  }
+}

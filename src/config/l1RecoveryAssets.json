@@ -1,0 +1,1651 @@
+{
+  "status": "reviewed_and_integrated",
+  "frames": {
+    "l1r_demon_fall_1": {
+      "file": "l1_recovery/demon/fall_01.png",
+      "w": 549,
+      "h": 544,
+      "px": 274.5,
+      "py": 530,
+      "t": 1,
+      "pack": "l1r_demon_fall",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        68,
+        11,
+        594,
+        532
+      ]
+    },
+    "l1r_demon_fall_2": {
+      "file": "l1_recovery/demon/fall_02.png",
+      "w": 736,
+      "h": 500,
+      "px": 368.0,
+      "py": 486,
+      "t": 1,
+      "pack": "l1r_demon_fall",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        721,
+        61,
+        1436,
+        538
+      ]
+    },
+    "l1r_demon_fall_3": {
+      "file": "l1_recovery/demon/fall_03.png",
+      "w": 707,
+      "h": 373,
+      "px": 353.5,
+      "py": 359,
+      "t": 1,
+      "pack": "l1r_demon_fall",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        15,
+        611,
+        700,
+        959
+      ]
+    },
+    "l1r_demon_fall_4": {
+      "file": "l1_recovery/demon/fall_04.png",
+      "w": 796,
+      "h": 266,
+      "px": 398.0,
+      "py": 252,
+      "t": 1,
+      "pack": "l1r_demon_fall",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        728,
+        721,
+        1503,
+        961
+      ]
+    },
+    "l1r_demon_getup_1": {
+      "file": "l1_recovery/demon/getup_01.png",
+      "w": 689,
+      "h": 219,
+      "px": 344.5,
+      "py": 205,
+      "t": 1,
+      "pack": "l1r_demon_getup",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        85,
+        169,
+        746,
+        360
+      ]
+    },
+    "l1r_demon_getup_2": {
+      "file": "l1_recovery/demon/getup_02.png",
+      "w": 696,
+      "h": 281,
+      "px": 348.0,
+      "py": 267,
+      "t": 1,
+      "pack": "l1r_demon_getup",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        784,
+        107,
+        1452,
+        360
+      ]
+    },
+    "l1r_demon_getup_3": {
+      "file": "l1_recovery/demon/getup_03.png",
+      "w": 496,
+      "h": 408,
+      "px": 248.0,
+      "py": 394,
+      "t": 1,
+      "pack": "l1r_demon_getup",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        182,
+        572,
+        650,
+        952
+      ]
+    },
+    "l1r_demon_getup_4": {
+      "file": "l1_recovery/demon/getup_04.png",
+      "w": 471,
+      "h": 577,
+      "px": 235.5,
+      "py": 563,
+      "t": 1,
+      "pack": "l1r_demon_getup",
+      "exactPivot": true,
+      "displayScale": 0.6421857923497267,
+      "sourceBox": [
+        875,
+        403,
+        1318,
+        952
+      ]
+    },
+    "l1r_stalker_fall_1": {
+      "file": "l1_recovery/stalker/fall_01.png",
+      "w": 549,
+      "h": 495,
+      "px": 274.5,
+      "py": 481,
+      "t": 1,
+      "pack": "l1r_stalker_fall",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        117,
+        30,
+        678,
+        533
+      ]
+    },
+    "l1r_stalker_fall_2": {
+      "file": "l1_recovery/stalker/fall_02.png",
+      "w": 653,
+      "h": 409,
+      "px": 326.5,
+      "py": 395,
+      "t": 1,
+      "pack": "l1r_stalker_fall",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        785,
+        79,
+        1458,
+        489
+      ]
+    },
+    "l1r_stalker_fall_3": {
+      "file": "l1_recovery/stalker/fall_03.png",
+      "w": 641,
+      "h": 245,
+      "px": 320.5,
+      "py": 231,
+      "t": 1,
+      "pack": "l1r_stalker_fall",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        41,
+        698,
+        701,
+        932
+      ]
+    },
+    "l1r_stalker_fall_4": {
+      "file": "l1_recovery/stalker/fall_04.png",
+      "w": 702,
+      "h": 192,
+      "px": 351.0,
+      "py": 178,
+      "t": 1,
+      "pack": "l1r_stalker_fall",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        759,
+        752,
+        1485,
+        928
+      ]
+    },
+    "l1r_stalker_getup_1": {
+      "file": "l1_recovery/stalker/getup_01.png",
+      "w": 754,
+      "h": 234,
+      "px": 377.0,
+      "py": 220,
+      "t": 1,
+      "pack": "l1r_stalker_getup",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        22,
+        204,
+        748,
+        410
+      ]
+    },
+    "l1r_stalker_getup_2": {
+      "file": "l1_recovery/stalker/getup_02.png",
+      "w": 748,
+      "h": 296,
+      "px": 374.0,
+      "py": 282,
+      "t": 1,
+      "pack": "l1r_stalker_getup",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        798,
+        114,
+        1518,
+        382
+      ]
+    },
+    "l1r_stalker_getup_3": {
+      "file": "l1_recovery/stalker/getup_03.png",
+      "w": 593,
+      "h": 416,
+      "px": 296.5,
+      "py": 402,
+      "t": 1,
+      "pack": "l1r_stalker_getup",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        101,
+        582,
+        666,
+        970
+      ]
+    },
+    "l1r_stalker_getup_4": {
+      "file": "l1_recovery/stalker/getup_04.png",
+      "w": 590,
+      "h": 497,
+      "px": 295.0,
+      "py": 483,
+      "t": 1,
+      "pack": "l1r_stalker_getup",
+      "exactPivot": true,
+      "displayScale": 0.8832977967306327,
+      "sourceBox": [
+        898,
+        508,
+        1460,
+        977
+      ]
+    },
+    "l1r_beast_fall_1": {
+      "file": "l1_recovery/beast/fall_01.png",
+      "w": 695,
+      "h": 485,
+      "px": 347.5,
+      "py": 471,
+      "t": 1,
+      "pack": "l1r_beast_fall",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        27,
+        27,
+        729,
+        508
+      ]
+    },
+    "l1r_beast_fall_2": {
+      "file": "l1_recovery/beast/fall_02.png",
+      "w": 577,
+      "h": 399,
+      "px": 288.5,
+      "py": 385,
+      "t": 1,
+      "pack": "l1r_beast_fall",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        808,
+        40,
+        1386,
+        430
+      ]
+    },
+    "l1r_beast_fall_3": {
+      "file": "l1_recovery/beast/fall_03.png",
+      "w": 684,
+      "h": 312,
+      "px": 342.0,
+      "py": 298,
+      "t": 1,
+      "pack": "l1r_beast_fall",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        28,
+        645,
+        718,
+        944
+      ]
+    },
+    "l1r_beast_fall_4": {
+      "file": "l1_recovery/beast/fall_04.png",
+      "w": 735,
+      "h": 252,
+      "px": 367.5,
+      "py": 238,
+      "t": 1,
+      "pack": "l1r_beast_fall",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        771,
+        704,
+        1515,
+        940
+      ]
+    },
+    "l1r_beast_getup_1": {
+      "file": "l1_recovery/beast/getup_01.png",
+      "w": 770,
+      "h": 301,
+      "px": 385.0,
+      "py": 287,
+      "t": 1,
+      "pack": "l1r_beast_getup",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        22,
+        139,
+        764,
+        412
+      ]
+    },
+    "l1r_beast_getup_2": {
+      "file": "l1_recovery/beast/getup_02.png",
+      "w": 742,
+      "h": 377,
+      "px": 371.0,
+      "py": 363,
+      "t": 1,
+      "pack": "l1r_beast_getup",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        795,
+        81,
+        1509,
+        430
+      ]
+    },
+    "l1r_beast_getup_3": {
+      "file": "l1_recovery/beast/getup_03.png",
+      "w": 721,
+      "h": 408,
+      "px": 360.5,
+      "py": 394,
+      "t": 1,
+      "pack": "l1r_beast_getup",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        45,
+        565,
+        738,
+        945
+      ]
+    },
+    "l1r_beast_getup_4": {
+      "file": "l1_recovery/beast/getup_04.png",
+      "w": 727,
+      "h": 440,
+      "px": 363.5,
+      "py": 426,
+      "t": 1,
+      "pack": "l1r_beast_getup",
+      "exactPivot": true,
+      "displayScale": 0.5097087378640777,
+      "sourceBox": [
+        805,
+        537,
+        1504,
+        949
+      ]
+    },
+    "l1r_acolyte_fall_1": {
+      "file": "l1_recovery/acolyte/fall_01.png",
+      "w": 466,
+      "h": 507,
+      "px": 233.0,
+      "py": 493,
+      "t": 1,
+      "pack": "l1r_acolyte_fall",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        173,
+        26,
+        611,
+        505
+      ]
+    },
+    "l1r_acolyte_fall_2": {
+      "file": "l1_recovery/acolyte/fall_02.png",
+      "w": 579,
+      "h": 381,
+      "px": 289.5,
+      "py": 367,
+      "t": 1,
+      "pack": "l1r_acolyte_fall",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        817,
+        98,
+        1368,
+        451
+      ]
+    },
+    "l1r_acolyte_fall_3": {
+      "file": "l1_recovery/acolyte/fall_03.png",
+      "w": 636,
+      "h": 311,
+      "px": 318.0,
+      "py": 297,
+      "t": 1,
+      "pack": "l1r_acolyte_fall",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        107,
+        673,
+        715,
+        956
+      ]
+    },
+    "l1r_acolyte_fall_4": {
+      "file": "l1_recovery/acolyte/fall_04.png",
+      "w": 709,
+      "h": 237,
+      "px": 354.5,
+      "py": 223,
+      "t": 1,
+      "pack": "l1r_acolyte_fall",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        811,
+        748,
+        1492,
+        957
+      ]
+    },
+    "l1r_acolyte_getup_1": {
+      "file": "l1_recovery/acolyte/getup_01.png",
+      "w": 715,
+      "h": 223,
+      "px": 357.5,
+      "py": 209,
+      "t": 1,
+      "pack": "l1r_acolyte_getup",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        40,
+        215,
+        734,
+        412
+      ]
+    },
+    "l1r_acolyte_getup_2": {
+      "file": "l1_recovery/acolyte/getup_02.png",
+      "w": 698,
+      "h": 326,
+      "px": 349.0,
+      "py": 312,
+      "t": 1,
+      "pack": "l1r_acolyte_getup",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        806,
+        101,
+        1483,
+        402
+      ]
+    },
+    "l1r_acolyte_getup_3": {
+      "file": "l1_recovery/acolyte/getup_03.png",
+      "w": 533,
+      "h": 410,
+      "px": 266.5,
+      "py": 396,
+      "t": 1,
+      "pack": "l1r_acolyte_getup",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        75,
+        584,
+        585,
+        970
+      ]
+    },
+    "l1r_acolyte_getup_4": {
+      "file": "l1_recovery/acolyte/getup_04.png",
+      "w": 399,
+      "h": 538,
+      "px": 199.5,
+      "py": 524,
+      "t": 1,
+      "pack": "l1r_acolyte_getup",
+      "exactPivot": true,
+      "displayScale": 0.667223382045929,
+      "sourceBox": [
+        962,
+        450,
+        1337,
+        965
+      ]
+    },
+    "l1r_brute_fall_1": {
+      "file": "l1_recovery/brute/fall_01.png",
+      "w": 584,
+      "h": 506,
+      "px": 292.0,
+      "py": 492,
+      "t": 1,
+      "pack": "l1r_brute_fall",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        87,
+        22,
+        643,
+        500
+      ]
+    },
+    "l1r_brute_fall_2": {
+      "file": "l1_recovery/brute/fall_02.png",
+      "w": 659,
+      "h": 473,
+      "px": 329.5,
+      "py": 459,
+      "t": 1,
+      "pack": "l1r_brute_fall",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        789,
+        49,
+        1420,
+        494
+      ]
+    },
+    "l1r_brute_fall_3": {
+      "file": "l1_recovery/brute/fall_03.png",
+      "w": 710,
+      "h": 399,
+      "px": 355.0,
+      "py": 385,
+      "t": 1,
+      "pack": "l1r_brute_fall",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        29,
+        590,
+        711,
+        961
+      ]
+    },
+    "l1r_brute_fall_4": {
+      "file": "l1_recovery/brute/fall_04.png",
+      "w": 763,
+      "h": 363,
+      "px": 381.5,
+      "py": 349,
+      "t": 1,
+      "pack": "l1r_brute_fall",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        778,
+        625,
+        1513,
+        960
+      ]
+    },
+    "l1r_brute_getup_1": {
+      "file": "l1_recovery/brute/getup_01.png",
+      "w": 731,
+      "h": 299,
+      "px": 365.5,
+      "py": 285,
+      "t": 1,
+      "pack": "l1r_brute_getup",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        28,
+        150,
+        739,
+        424
+      ]
+    },
+    "l1r_brute_getup_2": {
+      "file": "l1_recovery/brute/getup_02.png",
+      "w": 641,
+      "h": 402,
+      "px": 320.5,
+      "py": 388,
+      "t": 1,
+      "pack": "l1r_brute_getup",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        868,
+        48,
+        1488,
+        426
+      ]
+    },
+    "l1r_brute_getup_3": {
+      "file": "l1_recovery/brute/getup_03.png",
+      "w": 583,
+      "h": 451,
+      "px": 291.5,
+      "py": 437,
+      "t": 1,
+      "pack": "l1r_brute_getup",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        132,
+        545,
+        693,
+        973
+      ]
+    },
+    "l1r_brute_getup_4": {
+      "file": "l1_recovery/brute/getup_04.png",
+      "w": 500,
+      "h": 537,
+      "px": 250.0,
+      "py": 523,
+      "t": 1,
+      "pack": "l1r_brute_getup",
+      "exactPivot": true,
+      "displayScale": 0.7669456066945606,
+      "sourceBox": [
+        937,
+        465,
+        1414,
+        979
+      ]
+    },
+    "l1r_warden_fall_1": {
+      "file": "l1_recovery/warden/fall_01.png",
+      "w": 634,
+      "h": 507,
+      "px": 317.0,
+      "py": 493,
+      "t": 1,
+      "pack": "l1r_warden_fall",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        60,
+        39,
+        666,
+        518
+      ]
+    },
+    "l1r_warden_fall_2": {
+      "file": "l1_recovery/warden/fall_02.png",
+      "w": 616,
+      "h": 471,
+      "px": 308.0,
+      "py": 457,
+      "t": 1,
+      "pack": "l1r_warden_fall",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        816,
+        47,
+        1404,
+        490
+      ]
+    },
+    "l1r_warden_fall_3": {
+      "file": "l1_recovery/warden/fall_03.png",
+      "w": 724,
+      "h": 368,
+      "px": 362.0,
+      "py": 354,
+      "t": 1,
+      "pack": "l1r_warden_fall",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        45,
+        629,
+        741,
+        969
+      ]
+    },
+    "l1r_warden_fall_4": {
+      "file": "l1_recovery/warden/fall_04.png",
+      "w": 719,
+      "h": 244,
+      "px": 359.5,
+      "py": 230,
+      "t": 1,
+      "pack": "l1r_warden_fall",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        799,
+        749,
+        1490,
+        965
+      ]
+    },
+    "l1r_warden_getup_1": {
+      "file": "l1_recovery/warden/getup_01.png",
+      "w": 694,
+      "h": 205,
+      "px": 347.0,
+      "py": 191,
+      "t": 1,
+      "pack": "l1r_warden_getup",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        22,
+        233,
+        716,
+        417
+      ]
+    },
+    "l1r_warden_getup_2": {
+      "file": "l1_recovery/warden/getup_02.png",
+      "w": 706,
+      "h": 319,
+      "px": 353.0,
+      "py": 305,
+      "t": 1,
+      "pack": "l1r_warden_getup",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        794,
+        100,
+        1501,
+        403
+      ]
+    },
+    "l1r_warden_getup_3": {
+      "file": "l1_recovery/warden/getup_03.png",
+      "w": 571,
+      "h": 366,
+      "px": 285.5,
+      "py": 352,
+      "t": 1,
+      "pack": "l1r_warden_getup",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        102,
+        629,
+        668,
+        981
+      ]
+    },
+    "l1r_warden_getup_4": {
+      "file": "l1_recovery/warden/getup_04.png",
+      "w": 500,
+      "h": 538,
+      "px": 250.0,
+      "py": 524,
+      "t": 1,
+      "pack": "l1r_warden_getup",
+      "exactPivot": true,
+      "displayScale": 0.8045929018789144,
+      "sourceBox": [
+        893,
+        458,
+        1385,
+        989
+      ]
+    },
+    "l1r_widow_fall_1": {
+      "file": "l1_recovery/widow/fall_01.png",
+      "w": 588,
+      "h": 421,
+      "px": 294.0,
+      "py": 407,
+      "t": 1,
+      "pack": "l1r_widow_fall",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        37,
+        33,
+        671,
+        478
+      ]
+    },
+    "l1r_widow_fall_2": {
+      "file": "l1_recovery/widow/fall_02.png",
+      "w": 560,
+      "h": 398,
+      "px": 280.0,
+      "py": 384,
+      "t": 1,
+      "pack": "l1r_widow_fall",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        823,
+        29,
+        1425,
+        448
+      ]
+    },
+    "l1r_widow_fall_3": {
+      "file": "l1_recovery/widow/fall_03.png",
+      "w": 575,
+      "h": 341,
+      "px": 287.5,
+      "py": 327,
+      "t": 1,
+      "pack": "l1r_widow_fall",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        55,
+        588,
+        674,
+        943
+      ]
+    },
+    "l1r_widow_fall_4": {
+      "file": "l1_recovery/widow/fall_04.png",
+      "w": 657,
+      "h": 249,
+      "px": 328.5,
+      "py": 235,
+      "t": 1,
+      "pack": "l1r_widow_fall",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        790,
+        687,
+        1502,
+        937
+      ]
+    },
+    "l1r_widow_getup_1": {
+      "file": "l1_recovery/widow/getup_01.png",
+      "w": 688,
+      "h": 286,
+      "px": 344.0,
+      "py": 272,
+      "t": 1,
+      "pack": "l1r_widow_getup",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        47,
+        157,
+        707,
+        415
+      ]
+    },
+    "l1r_widow_getup_2": {
+      "file": "l1_recovery/widow/getup_02.png",
+      "w": 714,
+      "h": 364,
+      "px": 357.0,
+      "py": 350,
+      "t": 1,
+      "pack": "l1r_widow_getup",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        802,
+        77,
+        1488,
+        413
+      ]
+    },
+    "l1r_widow_getup_3": {
+      "file": "l1_recovery/widow/getup_03.png",
+      "w": 607,
+      "h": 408,
+      "px": 303.5,
+      "py": 394,
+      "t": 1,
+      "pack": "l1r_widow_getup",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        119,
+        573,
+        698,
+        953
+      ]
+    },
+    "l1r_widow_getup_4": {
+      "file": "l1_recovery/widow/getup_04.png",
+      "w": 695,
+      "h": 446,
+      "px": 347.5,
+      "py": 432,
+      "t": 1,
+      "pack": "l1r_widow_getup",
+      "exactPivot": true,
+      "displayScale": 0.4784688995215311,
+      "sourceBox": [
+        833,
+        548,
+        1500,
+        966
+      ]
+    },
+    "l1r_jailer_fall_1": {
+      "file": "l1_recovery/jailer/fall_01.png",
+      "w": 511,
+      "h": 521,
+      "px": 255.5,
+      "py": 507,
+      "t": 1,
+      "pack": "l1r_jailer_fall",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        148,
+        18,
+        668,
+        548
+      ]
+    },
+    "l1r_jailer_fall_2": {
+      "file": "l1_recovery/jailer/fall_02.png",
+      "w": 561,
+      "h": 473,
+      "px": 280.5,
+      "py": 459,
+      "t": 1,
+      "pack": "l1r_jailer_fall",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        837,
+        34,
+        1410,
+        513
+      ]
+    },
+    "l1r_jailer_fall_3": {
+      "file": "l1_recovery/jailer/fall_03.png",
+      "w": 594,
+      "h": 375,
+      "px": 297.0,
+      "py": 361,
+      "t": 1,
+      "pack": "l1r_jailer_fall",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        102,
+        614,
+        711,
+        987
+      ]
+    },
+    "l1r_jailer_fall_4": {
+      "file": "l1_recovery/jailer/fall_04.png",
+      "w": 686,
+      "h": 271,
+      "px": 343.0,
+      "py": 257,
+      "t": 1,
+      "pack": "l1r_jailer_fall",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        780,
+        710,
+        1488,
+        971
+      ]
+    },
+    "l1r_jailer_getup_1": {
+      "file": "l1_recovery/jailer/getup_01.png",
+      "w": 701,
+      "h": 301,
+      "px": 350.5,
+      "py": 287,
+      "t": 1,
+      "pack": "l1r_jailer_getup",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        70,
+        150,
+        743,
+        423
+      ]
+    },
+    "l1r_jailer_getup_2": {
+      "file": "l1_recovery/jailer/getup_02.png",
+      "w": 676,
+      "h": 340,
+      "px": 338.0,
+      "py": 326,
+      "t": 1,
+      "pack": "l1r_jailer_getup",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        834,
+        111,
+        1482,
+        423
+      ]
+    },
+    "l1r_jailer_getup_3": {
+      "file": "l1_recovery/jailer/getup_03.png",
+      "w": 458,
+      "h": 403,
+      "px": 229.0,
+      "py": 389,
+      "t": 1,
+      "pack": "l1r_jailer_getup",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        185,
+        623,
+        615,
+        998
+      ]
+    },
+    "l1r_jailer_getup_4": {
+      "file": "l1_recovery/jailer/getup_04.png",
+      "w": 455,
+      "h": 552,
+      "px": 227.5,
+      "py": 538,
+      "t": 1,
+      "pack": "l1r_jailer_getup",
+      "exactPivot": true,
+      "displayScale": 0.7156488549618321,
+      "sourceBox": [
+        907,
+        463,
+        1334,
+        987
+      ]
+    },
+    "l1r_siren_fall_1": {
+      "file": "l1_recovery/siren/fall_01.png",
+      "w": 655,
+      "h": 502,
+      "px": 327.5,
+      "py": 488,
+      "t": 1,
+      "pack": "l1r_siren_fall",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        61,
+        28,
+        712,
+        520
+      ]
+    },
+    "l1r_siren_fall_2": {
+      "file": "l1_recovery/siren/fall_02.png",
+      "w": 592,
+      "h": 448,
+      "px": 296.0,
+      "py": 434,
+      "t": 1,
+      "pack": "l1r_siren_fall",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        835,
+        57,
+        1421,
+        493
+      ]
+    },
+    "l1r_siren_fall_3": {
+      "file": "l1_recovery/siren/fall_03.png",
+      "w": 685,
+      "h": 333,
+      "px": 342.5,
+      "py": 319,
+      "t": 1,
+      "pack": "l1r_siren_fall",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        26,
+        636,
+        708,
+        953
+      ]
+    },
+    "l1r_siren_fall_4": {
+      "file": "l1_recovery/siren/fall_04.png",
+      "w": 716,
+      "h": 248,
+      "px": 358.0,
+      "py": 234,
+      "t": 1,
+      "pack": "l1r_siren_fall",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        788,
+        715,
+        1503,
+        943
+      ]
+    },
+    "l1r_siren_getup_1": {
+      "file": "l1_recovery/siren/getup_01.png",
+      "w": 722,
+      "h": 278,
+      "px": 361.0,
+      "py": 264,
+      "t": 1,
+      "pack": "l1r_siren_getup",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        49,
+        196,
+        743,
+        446
+      ]
+    },
+    "l1r_siren_getup_2": {
+      "file": "l1_recovery/siren/getup_02.png",
+      "w": 731,
+      "h": 338,
+      "px": 365.5,
+      "py": 324,
+      "t": 1,
+      "pack": "l1r_siren_getup",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        796,
+        122,
+        1499,
+        432
+      ]
+    },
+    "l1r_siren_getup_3": {
+      "file": "l1_recovery/siren/getup_03.png",
+      "w": 683,
+      "h": 425,
+      "px": 341.5,
+      "py": 411,
+      "t": 1,
+      "pack": "l1r_siren_getup",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        74,
+        583,
+        729,
+        980
+      ]
+    },
+    "l1r_siren_getup_4": {
+      "file": "l1_recovery/siren/getup_04.png",
+      "w": 672,
+      "h": 532,
+      "px": 336.0,
+      "py": 518,
+      "t": 1,
+      "pack": "l1r_siren_getup",
+      "exactPivot": true,
+      "displayScale": 0.6944444444444444,
+      "sourceBox": [
+        831,
+        493,
+        1475,
+        997
+      ]
+    }
+  },
+  "packs": {
+    "l1r_demon_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_demon_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_stalker_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_stalker_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_beast_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_beast_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_acolyte_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_acolyte_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_brute_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_brute_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_warden_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_warden_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_widow_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_widow_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_jailer_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_jailer_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_siren_fall": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    },
+    "l1r_siren_getup": {
+      "count": 4,
+      "t": 1,
+      "kind": "enemy"
+    }
+  },
+  "characters": {
+    "demon": {
+      "gameplayHeight": 352.56,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_demon_fall_1",
+            "l1r_demon_fall_2",
+            "l1r_demon_fall_3",
+            "l1r_demon_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_demon_getup_1",
+            "l1r_demon_getup_2",
+            "l1r_demon_getup_3",
+            "l1r_demon_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.6421857923497267,
+      "normalization": {
+        "fall": 0.9905182341650671,
+        "getup": 1.0
+      }
+    },
+    "stalker": {
+      "gameplayHeight": 414.2666666666667,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_stalker_fall_1",
+            "l1r_stalker_fall_2",
+            "l1r_stalker_fall_3",
+            "l1r_stalker_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_stalker_getup_1",
+            "l1r_stalker_getup_2",
+            "l1r_stalker_getup_3",
+            "l1r_stalker_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.8832977967306327,
+      "normalization": {
+        "fall": 0.9290489065606362,
+        "getup": 1.0
+      }
+    },
+    "beast": {
+      "gameplayHeight": 210,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_beast_fall_1",
+            "l1r_beast_fall_2",
+            "l1r_beast_fall_3",
+            "l1r_beast_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_beast_getup_1",
+            "l1r_beast_getup_2",
+            "l1r_beast_getup_3",
+            "l1r_beast_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.5097087378640777,
+      "normalization": {
+        "fall": 0.9500839916839916,
+        "getup": 1.0
+      }
+    },
+    "acolyte": {
+      "gameplayHeight": 340,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_acolyte_fall_1",
+            "l1r_acolyte_fall_2",
+            "l1r_acolyte_fall_3",
+            "l1r_acolyte_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_acolyte_getup_1",
+            "l1r_acolyte_getup_2",
+            "l1r_acolyte_getup_3",
+            "l1r_acolyte_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.667223382045929,
+      "normalization": {
+        "fall": 1.0,
+        "getup": 0.9894649865730221
+      }
+    },
+    "brute": {
+      "gameplayHeight": 390,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_brute_fall_1",
+            "l1r_brute_fall_2",
+            "l1r_brute_fall_3",
+            "l1r_brute_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_brute_getup_1",
+            "l1r_brute_getup_2",
+            "l1r_brute_getup_3",
+            "l1r_brute_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.7669456066945606,
+      "normalization": {
+        "fall": 1.0,
+        "getup": 0.9893203079725144
+      }
+    },
+    "warden": {
+      "gameplayHeight": 410,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_warden_fall_1",
+            "l1r_warden_fall_2",
+            "l1r_warden_fall_3",
+            "l1r_warden_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_warden_getup_1",
+            "l1r_warden_getup_2",
+            "l1r_warden_getup_3",
+            "l1r_warden_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.8045929018789144,
+      "normalization": {
+        "fall": 1.0,
+        "getup": 0.9596505990303322
+      }
+    },
+    "widow": {
+      "gameplayHeight": 200,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_widow_fall_1",
+            "l1r_widow_fall_2",
+            "l1r_widow_fall_3",
+            "l1r_widow_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_widow_getup_1",
+            "l1r_widow_getup_2",
+            "l1r_widow_getup_3",
+            "l1r_widow_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.4784688995215311,
+      "normalization": {
+        "fall": 0.8829662921348315,
+        "getup": 1.0
+      }
+    },
+    "jailer": {
+      "gameplayHeight": 375,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_jailer_fall_1",
+            "l1r_jailer_fall_2",
+            "l1r_jailer_fall_3",
+            "l1r_jailer_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_jailer_getup_1",
+            "l1r_jailer_getup_2",
+            "l1r_jailer_getup_3",
+            "l1r_jailer_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.7156488549618321,
+      "normalization": {
+        "fall": 0.9293584905660377,
+        "getup": 1.0
+      }
+    },
+    "siren": {
+      "gameplayHeight": 350,
+      "animations": {
+        "fall": {
+          "frames": [
+            "l1r_siren_fall_1",
+            "l1r_siren_fall_2",
+            "l1r_siren_fall_3",
+            "l1r_siren_fall_4"
+          ]
+        },
+        "getup": {
+          "frames": [
+            "l1r_siren_getup_1",
+            "l1r_siren_getup_2",
+            "l1r_siren_getup_3",
+            "l1r_siren_getup_4"
+          ]
+        }
+      },
+      "sharedDisplayScale": 0.6944444444444444,
+      "normalization": {
+        "fall": 0.9629268292682925,
+        "getup": 1.0
+      }
+    }
+  },
+  "masters": [
+    {
+      "id": "demon_fall",
+      "sha256": "f9d96a6583798322fea789bdc1d87f00485f09edb5e1d10a8c2d9465dad295f1",
+      "originalPreserved": true
+    },
+    {
+      "id": "demon_getup",
+      "sha256": "0004f70c03d50db1b0f7cb66a256e3bac16f7ae35fc115eb04eeee83ea010ac2",
+      "originalPreserved": true
+    },
+    {
+      "id": "stalker_fall",
+      "sha256": "f20258685befbdc3adfd2255f13f8d5a34a19fda8868a8ec9f814dca6523a5d1",
+      "originalPreserved": true
+    },
+    {
+      "id": "stalker_getup",
+      "sha256": "12b99af84ceda20a7c34e0eb512589441da528194ac3afe70df91fbf982cacaf",
+      "originalPreserved": true
+    },
+    {
+      "id": "beast_fall",
+      "sha256": "1109a7b54d32d8e118bdd7ac2f4135a79922d127c3f2e47ff32c83e9505894a5",
+      "originalPreserved": true
+    },
+    {
+      "id": "beast_getup",
+      "sha256": "3cd4076f4c766a21e95e31b6743b9a3f9383c043385f9a1486c1c1388633a26f",
+      "originalPreserved": true
+    },
+    {
+      "id": "acolyte_fall",
+      "sha256": "c29150fd026489e733109fc1373e2a3350b798af13855d2aba480a0316dee655",
+      "originalPreserved": true
+    },
+    {
+      "id": "acolyte_getup",
+      "sha256": "c3d3a180286f127fdf044f18937c75a0edf1a9d1937cef3afdd3776ba61e8831",
+      "originalPreserved": true
+    },
+    {
+      "id": "brute_fall",
+      "sha256": "5eb32accc617fb47de86b9d791b28a8a401ffa578c5823b9a72338b30b46ff03",
+      "originalPreserved": true
+    },
+    {
+      "id": "brute_getup",
+      "sha256": "c3587e9181863f1f74d0461b2f3e86ad88a7e1238f93f3650d116f2525000c48",
+      "originalPreserved": true
+    },
+    {
+      "id": "warden_fall",
+      "sha256": "e728a03d10b01f7ef7426d08652e063927fbdff9a64754d365e2eaaa3cfa25d2",
+      "originalPreserved": true
+    },
+    {
+      "id": "warden_getup",
+      "sha256": "da41b4102f4647355c74294360e560d669a36dbb41749031b0677e663239a46e",
+      "originalPreserved": true
+    },
+    {
+      "id": "widow_fall",
+      "sha256": "9fa220aa71299807dcd21246d2f007e4c774acdeda7de00a108d1b25ef99a716",
+      "originalPreserved": true
+    },
+    {
+      "id": "widow_getup",
+      "sha256": "734d4606655c15253bb8db51dffcdb99075411825f8f3451babdbfb5d641cddb",
+      "originalPreserved": true
+    },
+    {
+      "id": "jailer_fall",
+      "sha256": "177e21a798d88faad3bbab480a79b1c4574fd5276501058fa742b36d3ac18a9f",
+      "originalPreserved": true
+    },
+    {
+      "id": "jailer_getup",
+      "sha256": "61d0d832bb253ad30c6da9a91996d5b39ae8d130e09b90cd497d78ca50ef0fca",
+      "originalPreserved": true
+    },
+    {
+      "id": "siren_fall",
+      "sha256": "b2f1892a49a7b89b5393941e418658b5a75b0c04cad518443eff6393e0ae692f",
+      "originalPreserved": true
+    },
+    {
+      "id": "siren_getup",
+      "sha256": "2886c208058f2be1a957269be4823fb0b674d9642a92fa704e3eef231e8e9ee1",
+      "originalPreserved": true
+    }
+  ],
+  "errors": [],
+  "note": "Generated articulated falls and recoveries; per-master normalization only, one shared displayScale per enemy; no body config/hurtbox changes."
+}

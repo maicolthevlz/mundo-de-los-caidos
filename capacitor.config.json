@@ -1,0 +1,14 @@
+{
+  "appId": "com.elmundodeloscaidos.game",
+  "appName": "El Mundo de los Caídos",
+  "webDir": "dist",
+  "backgroundColor": "#000000",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#000000",
+    "webContentsDebuggingEnabled": true,
+    "captureInput": false,
+    "useLegacyBridge": false,
+    "adjustMarginsForEdgeToEdge": "disable"
+  }
+}
