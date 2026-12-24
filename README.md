@@ -1,8 +1,15 @@
 # El Mundo de los Caídos
 
-Beat 'em up 2D en HD: avanzas por la calle y peleas con combos, saltos y una barra de súper. Primer nivel jugable con Kiba.
+Beat 'em up 2D en HD con campaña de **6 mundos**, jefes y dos personajes jugables, **Kiba y Soren**.
 
 <img src="docs/screenshots/partida.png" alt="Partida en el primer nivel" width="720">
+
+## Contenido
+
+- **Campaña de 6 mundos**, cada uno con varias zonas: de la ciudad y el alcantarillado a las tierras de la tormenta, los jardines celestiales, el infierno, las ruinas suspendidas y el colapso final.
+- **Prólogo, jefes y escenas especiales:** La Bestia, la arena de Hércules, una persecución en moto, una avalancha, un ascensor y una huida de lava.
+- **Modos:** campaña, arcade con rangos y desbloqueos, y entrenamiento; además, galería y santuario.
+- **Controles táctiles** para el teléfono y soporte de mando.
 
 ## Controles
 
