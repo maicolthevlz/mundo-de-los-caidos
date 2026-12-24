@@ -1,6 +1,6 @@
 # El Mundo de los Caídos
 
-Beat 'em up 2D en HD con campaña de **6 mundos**, jefes y dos personajes jugables, **Kiba y Soren**.
+Beat 'em up 2D en HD con campaña de **6 mundos**, jefes y varios personajes jugables: **Kiba, Soren, Luna Luna y Azael**.
 
 <img src="docs/screenshots/partida.png" alt="Partida en el primer nivel" width="720">
 
